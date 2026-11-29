@@ -1,26 +1,54 @@
-# Gateway client proof — https://wearless-node-test.onrender.com
+# Wearless v0.3.0 gateway proof
 
-Date: 2026-11-24
-Deploy: `dep-dc2ibu15vhsc7388m5p0` (commit `a6dac16`) — confirmed `live`, `/health` returns `ok`.
+Date: 2026-11-29
+Commit: `9f2abf10848c855d7bf4e686d69ec89154356389`
+Render service: `srv-dc2i5oc0916s73a73d10` (`https://wearless-node-test.onrender.com`)
+Render deploy: `dep-dc68r9oae00c73fivhc0` — `live`, commit `9f2abf10848c855d7bf4e686d69ec89154356389`
+Protocol: WebSocket over TLS carrying TCP `CONNECT`; userspace exit; no server TUN.
+Render plan: `free`; autoDeploy enabled for `main`; no card, no paid provider.
 
-## Command attempted
+## Commands
+
+```powershell
+cd C:\Users\sakim\OneDrive\Desktop\wifi
+$r=Invoke-WebRequest -Uri 'https://wearless-node-test.onrender.com/health' -UseBasicParsing -TimeoutSec 30
+"STATUS=$($r.StatusCode)"
+"BODY=$($r.Content)"
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\userspace-proof.ps1
 ```
-WEARLESS_NODE_KEY=ref:wearless-key-1 scripts/gateway-client.sh wearless-node-test.onrender.com
-```
-(requires root for `/dev/net/tun`; host is Windows/MSYS with no Linux TUN device, so the mqvpn client cannot run locally. The Render container is the relevant server-side TUN surface.)
 
-## Server-side result (from Render logs)
-mqvpn server fails to create its TUN device on Render's free web service:
+## Health result
 
-```
-05:52:09.715 [ERR] TUN create failed
-05:52:09.715 [ERR] open /dev/net/tun: No such file or directory
+```text
+STATUS=200
+BODY=ok
 ```
 
-wstunnel server itself starts and listens on `127.0.0.1:18080`; nginx proxies `/health` and WSS on `$PORT`; `/health` returns `ok`. But without `/dev/net/tun` (no `CAP_NET_ADMIN` on Render free tier) the mqvpn server cannot bring up `mqvpn0`, so no real mqvpn session and no real traffic can be proven through this deploy.
+## Gateway proof output
+
+Saved at `qa/gateway-proof/latest.txt`.
+
+```text
+gateway wss://wearless-node-test.onrender.com/wearless/v1
+ICMP RESULT=NOT_MEASURED
+ICMP_REASON=unsupported by TCP CONNECT protocol
+PLAINTEXT RESULT=NOT_MEASURED
+PLAINTEXT_REASON=not measured; proof intentionally exercises TCP CONNECT over TLS only
+TLS_CONNECT_RTT_MS=357.489
+TLS_HANDSHAKE_MS=719.135
+TLS RESULT=PASS TLS_VERSION=0x0304 CIPHER=0x1301 HTTP_STATUS=200 BODY_BYTES=2262
+DOWNLOAD_RTT_MS=300.832
+DOWNLOAD_HANDSHAKE_MS=663.583
+DOWNLOAD RESULT=PASS TLS_VERSION=0x0304 CIPHER=0x1301 HTTP_STATUS=200 BODY_BYTES=3808 SHA256=da0bd9ed3f4ef6046ba391493911a36284db2515f9ee1771d4f02adeb2de8b05
+```
 
 ## Verdict
-BLOCKED on Render free tier — TUN device unavailable. Per standing rule, move the gateway to a provider from `PROVIDERS.md` that grants TUN. Only Fly.io documents real TUN/UDP support, and it requires a paid dedicated IPv4 (not available on the free plan) plus `flyctl` and a Fly token, neither of which is present in this environment.
 
-## Next step required from user
-Provide a Fly.io API token (and confirm paid dedicated IPv4 is acceptable) OR a host with `/dev/net/tun` + `CAP_NET_ADMIN` and `mqvpn`/`wstunnel` binaries, then re-run `scripts/gateway-client.sh` against the new URL and capture ping + download output.
+- Free Render node live on commit `9f2abf10848c855d7bf4e686d69ec89154356389`.
+- TLS 1.3 (`0x0304`), AES_128_GCM (`0x1301`).
+- HTTP `200` through the gateway.
+- Download `3,808` bytes; SHA-256 `da0bd9ed3f4ef6046ba391493911a36284db2515f9ee1771d4f02adeb2de8b05`.
+- Server TUN is not needed: gateway terminates WebSocket, translates TCP `CONNECT`, and dials ordinary sockets.
+- UDP cannot be carried by this TCP `CONNECT` protocol; `ICMP` and plaintext stay `NOT MEASURED`.
+- Earlier `WEARLESS_ALLOWED_HOSTS` environment variable is removed from `render.yaml` and from the live Render service. Live service environment contains only `WEARLESS_NODE_KEY`.

@@ -42,3 +42,117 @@
 - Every finished item gets live proof: deploy ID/URL/log line, command output, screenshot, or test result.
 - Unmeasured owner-phone gates stay `NOT MEASURED`.
 - No fake success, no invented numbers.
+
+## Final evidence (2026-11-29)
+
+### Go gateway tests
+
+Command:
+
+```powershell
+cd C:\Users\sakim\OneDrive\Desktop\wifi\node\gateway\userspace
+go test ./...
+```
+
+Output:
+
+```text
+ok  	github.com/baisakib534-hue/wearless/node/gateway/userspace
+?   	github.com/baisakib534-hue/wearless/node/gateway/userspace/cmd/userspace-proof	[no test files]
+?   	github.com/baisakib534-hue/wearless/node/gateway/userspace/proof-temp	[no test files]
+```
+
+### Android build and unit tests
+
+Command:
+
+```powershell
+cd C:\Users\sakim\OneDrive\Desktop\wifi\app
+.\gradlew.bat :app:assembleDebug :app:testDebugUnitTest --console=plain
+```
+
+Output:
+
+```text
+BUILD SUCCESSFUL
+39 actionable tasks: 39 up-to-date
+```
+
+### APK verification
+
+Command:
+
+```powershell
+& "$env:LOCALAPPDATA\Android\Sdk\build-tools\34.0.0\aapt.exe" dump badging .\apk\wearless-debug.apk
+```
+
+Output:
+
+```text
+package: name='com.wearless.app' versionCode='2' versionName='0.3.0'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+```
+
+APK size: `139,129,830` bytes.
+APK SHA-256: `817e7119e9976fdf80a949f9c43715d5670491c6f75d9efcd57d4706871a9cda`.
+
+### Render deployment and health
+
+Command:
+
+```powershell
+Invoke-WebRequest https://wearless-node-test.onrender.com/health
+```
+
+Output:
+
+```text
+STATUS=200
+BODY=ok
+```
+
+Deploy: `dep-dc68r9oae00c73fivhc0` — `live`, commit `9f2abf10848c855d7bf4e686d69ec89154356389`.
+
+### Emulator proof
+
+Commands:
+
+```powershell
+adb devices
+adb -s emulator-5554 shell dumpsys package com.wearless.app
+powershell -NoProfile -ExecutionPolicy Bypass -File .\.goal-traffic.ps1
+adb -s emulator-5554 logcat -d
+```
+
+Proof:
+
+- `emulator-5554` online.
+- `versionName=0.3.0`, `versionCode=2`.
+- `ENGINE_NOT_INSTALLED` absent.
+- `state=Running`, `TUN establish=true`, `userspace data plane started`.
+- Counters moved: `↓ 3.9 kB · ↑ 1.2 kB · 1 flows`.
+- One real TCP flow through gateway: `10.111.0.2:41686 <-> 172.67.167.49:443`.
+- `host not allowed` absent after allowlist removal.
+
+### Gateway proof
+
+Command:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\userspace-proof.ps1
+```
+
+Output:
+
+```text
+TLS RESULT=PASS TLS_VERSION=0x0304 CIPHER=0x1301 HTTP_STATUS=200 BODY_BYTES=2262
+DOWNLOAD RESULT=PASS TLS_VERSION=0x0304 CIPHER=0x1301 HTTP_STATUS=200 BODY_BYTES=3808 SHA256=da0bd9ed3f4ef6046ba391493911a36284db2515f9ee1771d4f02adeb2de8b05
+```
+
+ICMP and plaintext remain `NOT MEASURED`.
+
+### Release
+
+- APK stored via Git LFS because GitHub rejects blobs over 100 MB.
+- GitHub release `v0.3.0` publishes `wearless-debug.apk`.
+- Release asset size reported in final release verification.

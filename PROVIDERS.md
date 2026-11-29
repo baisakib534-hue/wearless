@@ -155,3 +155,25 @@ Additional relevant flags:
 - mqvpn (`github.com/mp0rta/mqvpn`) requires `/dev/net/tun` + `CAP_NET_ADMIN` on the server; its server mode calls `open("/dev/net/tun")` and fails with `TUN create failed / open /dev/net/tun: No such file or directory` on Render. No no-TUN or userspace-socket mode is documented in mqvpn's README or server config (`server.conf.example` uses `TunName`).
 - Surveyed equivalent MASQUE/QUIC stacks (cloudflare/quiche, msquic, quic-go, aioquic): all are QUIC libraries, not VPN exits. None terminate a multipath tunnel and dial real TCP/UDP sockets without a TUN device. A userspace exit would require reimplementing the entire MASQUE CONNECT-IP handler plus a TCP/IP stack (smoltcp/lwIP) — out of scope for a bounded research round.
 - Verdict: **cannot be done on Render without TUN.** Do not fake it. Move to Oracle Always Free or Fly.io paid dedicated IPv4.
+
+## Final v0.3.0 result (2026-11-29)
+
+- Node runs on Render Free, service `srv-dc2i5oc0916s73a73d10`, deploy `dep-dc68r9oae00c73fivhc0`, commit `9f2abf10848c855d7bf4e686d69ec89154356389`.
+- No paid provider, no card signup, no Cloudflare.
+- Node protocol: WSS + authenticated TCP `CONNECT`, userspace socket exit; server TUN is not required.
+- Live health:
+
+```powershell
+Invoke-WebRequest https://wearless-node-test.onrender.com/health
+```
+
+```text
+STATUS=200
+BODY=ok
+```
+
+- Live gateway proof (`scripts/userspace-proof.ps1`) passes TLS 1.3 and a real HTTP 200 download.
+- Android emulator reaches `Running`, starts userspace data plane, moves counters, and carries browser TCP flow through gateway.
+- APK v0.3.0: 139,129,830 bytes; arm64-v8a, armeabi-v7a, x86, x86_64.
+- App traffic after allowlist removal has no `host not allowed` rejection.
+- ICMP, plaintext, emulator Wi-Fi probe, and emulator cellular/SIM remain `NOT MEASURED`.

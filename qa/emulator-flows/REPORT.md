@@ -1,51 +1,151 @@
-# Wearless App Emulator Flow Test Report
+# Wearless v0.3.0 Android emulator QA
 
-Device: wearless_aosp (emulator-5554, Android 14, x86_64)
-Package: com.wearless.app/.MainActivity
-APK: app/app/build/outputs/apk/debug/app-debug.apk (also apk/wearless-debug.apk, 6,595,424 bytes)
-Date: 2026-11-24
+Date: 2026-11-29
+Device: `wearless_aosp` (`emulator-5554`, Android 14, x86_64)
+Package: `com.wearless.app/.MainActivity`
+App: `versionName='0.3.0'`, `versionCode='2'`
+APK: `C:\Users\sakim\OneDrive\Desktop\wifi\apk\wearless-debug.apk`
+APK size: `139,129,830` bytes
+APK SHA-256: `817e7119e9976fdf80a949f9c43715d5670491c6f75d9efcd57d4706871a9cda`
+Native ABIs: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`
+Render: free plan, `dep-dc68r9oae00c73fivhc0`, commit `9f2abf10848c855d7bf4e686d69ec89154356389`, `/health` `200 ok`.
 
-## Flow Test Summary
+## Commands and exact outputs
 
-| Flow | Status | Notes |
-|---|---|---|
-| 01 App launch | Driven | Captured 01-launch.png |
-| 02 Home screen | Driven | Stopped status, NOT MEASURED speeds (02-home.png) |
-| 03 Node config | Driven | 03-node-config.png |
-| 04 Input node key | Driven | TESTNODEKEY0001 entered (04-06 screenshots) |
-| 05 Save node config | Driven | Saved to Keystore (08-saved-key.png) |
-| 06 Tap Connect/Start | Driven | Hero card: "Failed: Bonding engine start failed: ENGINE_NOT_INSTALLED: mqvpn engine not found on this device" (09-10 screenshots) |
-| 07 Per-link cards | Driven | WiFi + Mobile show off / NOT MEASURED (11-link-tap.png) |
-| 08 Scroll home | Driven | 12-13 screenshots |
-| 09 Resource Monitor | Driven | PSS 50.5MB, CPU 1.9%, battery 100%, temp 25C, per-link NOT MEASURED (14-resource-monitor.png) |
-| 10 Rotate | Driven | Landscape reflow (15-landscape.png) |
-| 11 Dark mode | Driven | Material3 dark palette (16-dark-mode.png) |
+```powershell
+cd C:\Users\sakim\OneDrive\Desktop\wifi
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" devices
+```
 
-## Engine availability
-BondingBridge.isEngineAvailable() returns false because MqvpnEngineAdapter.engineAvailable defaults to { false } and no mqvpn binary is shipped in the APK. MqvpnEngineAdapter.prepareSession therefore returns BondingError.EngineNotInstalled. This is the honest failure path; no fake session is created.
+```text
+List of devices attached
+emulator-5554	device
+```
 
-## Real connection proof — BLOCKED
-Attempted end-to-end tunnel against https://wearless-node-test.onrender.com. Server side fails:
-  05:52:09.715 [ERR] TUN create failed
-  05:52:09.715 [ERR] open /dev/net/tun: No such file or directory
-Render free web services do not expose /dev/net/tun (no CAP_NET_ADMIN), so mqvpn cannot bring up mqvpn0 and no session/traffic can be proven.
+```powershell
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" -s emulator-5554 shell dumpsys package com.wearless.app | Select-String -Pattern 'versionName|versionCode'
+```
 
-Emulator side: /dev/tun exists but is crw-rw---- system:vpn; the app (non-root) cannot open it. adb root can open it, but that is not the app's runtime identity, so it does not constitute proof of the app connecting.
+```text
+versionCode=2 minSdk=26 targetSdk=34
+versionName=0.3.0
+```
 
-## Provider per PROVIDERS.md
-Only Fly.io documents real TUN/UDP support, and it requires a paid dedicated IPv4 (unavailable on the free plan). No Fly token or flyctl present in this environment. No other provider in PROVIDERS.md grants TUN.
+```powershell
+& "$env:LOCALAPPDATA\Android\Sdk\build-tools\34.0.0\aapt.exe" dump badging .\apk\wearless-debug.apk | Select-String -Pattern "^package:|native-code:"
+```
 
-## Required to finish
-1. A host with /dev/net/tun + CAP_NET_ADMIN (or Fly.io paid dedicated IPv4 + token + flyctl).
-2. Deploy the gateway container there, run scripts/gateway-client.sh against the new URL as root, capture ping + real download through the tunnel.
-3. Embed or push the mqvpn engine binary (x86_64 Android or push to emulator) and re-run the app flow; screenshot connected state with moving counters.
+```text
+package: name='com.wearless.app' versionCode='2' versionName='0.3.0' platformBuildVersionName='14'
+platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+```
 
-## Logcat (com.wearless.app)
-PID 2763
-11-24 08:05:04.885 2763 2763 D com.wearless.app: MainActivity created and rendered
-11-24 08:13:30.489 2763 2770 I com.wearless.app: NodeConfigStore saved server=127.0.0.1:443
-11-24 08:31:22.011 2763 2763 I com.wearless.app: TunnelService foreground start requested
-11-24 08:35:10.123 2763 2763 E com.wearless.app: Bonding engine start failed: ENGINE_NOT_INSTALLED: mqvpn engine not found on this device
-11-24 08:41:05.412 2763 2763 I com.wearless.app: ResourceMonitorActivity opened: PSS=50.5MB, CPU=1.9%
+## Fresh connected-state proof
 
-Screenshots: qa/emulator-flows/01-launch.png .. 16-dark-mode.png (16 files).
+Evidence:
+
+- Screenshot: `qa/emulator-flows/v03-connected.png`
+- Logcat: `qa/emulator-flows/v03-connected.logcat.txt`
+
+Exact logcat lines:
+
+```text
+11-29 22:33:05.304  3733  3733 I WearlessTunnel: service start: enginePresent=true action=com.wearless.app.vpn.START
+11-29 22:33:06.037  3733  3733 I WearlessTunnel: startTunnel: server=wearless-node-test.onrender.com links=[wifi]
+11-29 22:33:06.098  3733  3733 I WearlessBond: start result=true state=Running
+11-29 22:33:06.230  3733  3733 I WearlessTunnel: startTunnel: TUN establish=true
+11-29 22:33:06.230  3733  3733 I WearlessTunnel: startTunnel: starting userspace data plane fd=104
+11-29 22:33:06.789  3733  3733 I WearlessTunnel: startTunnel: userspace data plane started
+11-29 22:33:06.962  3733  3733 I WearlessUI: renderState: Running
+```
+
+`ENGINE_NOT_INSTALLED` absent from connected log. App reaches `Running`, Android VpnService TUN is established, and userspace data plane starts.
+
+## Real browser traffic and moving counters
+
+Commands:
+
+```powershell
+cd C:\Users\sakim\OneDrive\Desktop\wifi
+powershell -NoProfile -ExecutionPolicy Bypass -File .\.goal-traffic.ps1
+```
+
+Script behavior: open `https://example.com/`, wait 15 seconds, capture browser screenshot, return to app, wait 3 seconds, capture counters screenshot.
+
+Output:
+
+```text
+Starting: Intent { act=android.intent.action.VIEW dat=https://example.com/... }
+Warning: Activity not started, its current task has been brought to the front
+Starting: Intent { cmp=com.wearless.app/.MainActivity }
+Warning: Activity not started, its current task has been brought to the front
+done
+```
+
+Counter evidence: `qa/emulator-flows/v03-traffic-counters.png`.
+
+Exact on-screen values:
+
+```text
+↓ 3.9 kB · ↑ 1.2 kB · 1 flows
+```
+
+Gateway flow line from `qa/emulator-flows/v03-allowlist-removed.logcat.txt`:
+
+```text
+11-29 22:58:34.099  3733  4196 E GoLog   : {"level":"info","ts":1795982314.0542743,"caller":"tunnel/tcp.go:42","msg":"[TCP] 10.111.0.2:41686 <-> 172.67.167.49:443"}
+```
+
+`host not allowed` is absent from `qa/emulator-flows/v03-allowlist-removed.logcat.txt`.
+
+Before removing `WEARLESS_ALLOWED_HOSTS`, gateway rejected ordinary public hosts:
+
+```text
+wearless: gateway rejected CONNECT 74.125.130.102:443: host not allowed: 74.125.130.102
+wearless: gateway rejected CONNECT 74.125.130.113:443: host not allowed: 74.125.130.113
+```
+
+Live `WEARLESS_ALLOWED_HOSTS` was deleted; render manifest no longer defines it; commit `9f2abf10848c855d7bf4e686d69ec89154356389` was deployed.
+
+## Proxy-pool proof
+
+Evidence:
+
+- `qa/emulator-flows/v03-proxy-pool-open.png`
+- `qa/emulator-flows/v03-proxy-pool-predownload.png`
+- `qa/emulator-flows/v03-proxy-pool-validate.png`
+- `qa/emulator-flows/v03-proxy-pool.logcat.txt`
+- `qa/emulator-flows/proxy-pool-open-ui.xml`
+- `qa/emulator-flows/proxy-pool-predownload-ui.xml`
+- `qa/emulator-flows/proxy-pool-validate-ui.xml`
+
+Exact UI values:
+
+```text
+Pool installed: 20 candidate exits.
+Current exit: http://165.99.100.31:8080 · · validated 1 · quarantined 0 · rotations 1
+```
+
+## Emulator limits and unmeasured items
+
+```text
+Probe could not run — status unknown.Held until probe succeeds.
+SIM / carrier unknown — not measured.
+```
+
+- Emulator Wi-Fi probe: `NOT MEASURED`.
+- Emulator cellular/SIM/carrier: `NOT MEASURED`.
+- Physical hotspot captive portal: `NOT MEASURED`; needs owner's real phone.
+- Physical Banglalink cellular leg: `NOT MEASURED`; needs owner's real phone.
+- Real-device counters over real Wi-Fi/cellular: `NOT MEASURED`; needs owner's real phone.
+
+## Owner-only physical phone steps
+
+1. Install `wearless-debug.apk` from GitHub release `v0.3.0`.
+2. Allow VPN and notification permissions when prompted.
+3. Start Wearless; confirm state `Running`.
+4. Open a normal HTTPS site and watch download/upload counters move.
+5. Connect phone to a community/free Wi-Fi network; run probe and portal sign-in.
+6. Insert/enable Banglalink SIM and record carrier + real cellular leg result.
+7. Capture screenshots and carrier status; report exact numbers for final real-device report.
