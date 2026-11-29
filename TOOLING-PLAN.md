@@ -156,3 +156,5 @@ ICMP and plaintext remain `NOT MEASURED`.
 - APK stored via Git LFS because GitHub rejects blobs over 100 MB.
 - GitHub release `v0.3.0` publishes `wearless-debug.apk`.
 - Release asset size reported in final release verification.
+- Verified release URL: `https://github.com/baisakib534-hue/wearless/releases/tag/v0.3.0`
+- Asset: `wearless-debug.apk`; state `uploaded`; size `139129830`; digest `sha256:817e7119e9976fdf80a949f9c43715d5670491c6f75d9efcd57d4706871a9cda`.
