@@ -1,0 +1,1001 @@
+--------- beginning of main
+11-29 22:24:52.475  3733  3748 D EGL_emulation: app_time_stats: avg=1031.02ms min=1031.02ms max=1031.02ms count=1
+11-29 22:24:53.441  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:24:53.517  3733  3748 D EGL_emulation: app_time_stats: avg=1039.88ms min=1039.88ms max=1039.88ms count=1
+11-29 22:24:54.482  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:24:54.558  3733  3748 D EGL_emulation: app_time_stats: avg=1040.28ms min=1040.28ms max=1040.28ms count=1
+11-29 22:24:55.525  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:24:55.601  3733  3748 D EGL_emulation: app_time_stats: avg=1040.37ms min=1040.37ms max=1040.37ms count=1
+11-29 22:24:56.566  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:24:56.642  3733  3748 D EGL_emulation: app_time_stats: avg=1039.55ms min=1039.55ms max=1039.55ms count=1
+11-29 22:24:57.607  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:24:57.686  3733  3748 D EGL_emulation: app_time_stats: avg=1042.63ms min=1042.63ms max=1042.63ms count=1
+11-29 22:24:58.651  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:24:58.731  3733  3748 D EGL_emulation: app_time_stats: avg=1043.25ms min=1043.25ms max=1043.25ms count=1
+11-29 22:24:59.693  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:24:59.764  3733  3748 D EGL_emulation: app_time_stats: avg=1030.96ms min=1030.96ms max=1030.96ms count=1
+11-29 22:25:00.734  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:00.822  3733  3748 D EGL_emulation: app_time_stats: avg=1056.63ms min=1056.63ms max=1056.63ms count=1
+11-29 22:25:00.885  3733  3738 I om.wearless.app: Compiler allocated 4353KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+11-29 22:25:01.781  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:01.858  3733  3748 D EGL_emulation: app_time_stats: avg=1034.71ms min=1034.71ms max=1034.71ms count=1
+11-29 22:25:02.817  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:02.887  3733  3748 D EGL_emulation: app_time_stats: avg=1028.35ms min=1028.35ms max=1028.35ms count=1
+11-29 22:25:03.854  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:03.941  3733  3748 D EGL_emulation: app_time_stats: avg=1052.38ms min=1052.38ms max=1052.38ms count=1
+11-29 22:25:04.895  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:04.963  3733  3748 D EGL_emulation: app_time_stats: avg=1020.70ms min=1020.70ms max=1020.70ms count=1
+11-29 22:25:05.932  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:06.003  3733  3748 D EGL_emulation: app_time_stats: avg=1021.35ms min=1021.35ms max=1021.35ms count=1
+11-29 22:25:06.969  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:07.041  3733  3748 D EGL_emulation: app_time_stats: avg=1035.10ms min=1035.10ms max=1035.10ms count=1
+11-29 22:25:08.007  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:08.082  3733  3748 D EGL_emulation: app_time_stats: avg=1040.88ms min=1040.88ms max=1040.88ms count=1
+11-29 22:25:09.051  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:09.131  3733  3748 D EGL_emulation: app_time_stats: avg=1048.64ms min=1048.64ms max=1048.64ms count=1
+11-29 22:25:10.093  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:10.166  3733  3748 D EGL_emulation: app_time_stats: avg=1032.95ms min=1032.95ms max=1032.95ms count=1
+11-29 22:25:11.145  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:11.216  3733  3748 D EGL_emulation: app_time_stats: avg=1049.46ms min=1049.46ms max=1049.46ms count=1
+11-29 22:25:12.187  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:12.263  3733  3748 D EGL_emulation: app_time_stats: avg=1046.49ms min=1046.49ms max=1046.49ms count=1
+11-29 22:25:13.229  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:13.303  3733  3748 D EGL_emulation: app_time_stats: avg=1039.28ms min=1039.28ms max=1039.28ms count=1
+11-29 22:25:14.271  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:14.418  3733  3748 D EGL_emulation: app_time_stats: avg=1113.78ms min=1113.78ms max=1113.78ms count=1
+11-29 22:25:15.306  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:16.354  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:16.444  3733  3748 D EGL_emulation: app_time_stats: avg=1012.51ms min=978.36ms max=1046.67ms count=2
+11-29 22:25:17.397  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:17.484  3733  3748 D EGL_emulation: app_time_stats: avg=1037.33ms min=1037.33ms max=1037.33ms count=1
+11-29 22:25:18.441  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:18.519  3733  3748 D EGL_emulation: app_time_stats: avg=1034.45ms min=1034.45ms max=1034.45ms count=1
+11-29 22:25:19.476  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:19.565  3733  3748 D EGL_emulation: app_time_stats: avg=1043.74ms min=1043.74ms max=1043.74ms count=1
+11-29 22:25:20.517  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:20.597  3733  3748 D EGL_emulation: app_time_stats: avg=1029.78ms min=1029.78ms max=1029.78ms count=1
+11-29 22:25:21.560  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:21.634  3733  3748 D EGL_emulation: app_time_stats: avg=1036.20ms min=1036.20ms max=1036.20ms count=1
+11-29 22:25:22.601  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:22.683  3733  3748 D EGL_emulation: app_time_stats: avg=1047.34ms min=1047.34ms max=1047.34ms count=1
+11-29 22:25:23.644  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:23.715  3733  3748 D EGL_emulation: app_time_stats: avg=1029.54ms min=1029.54ms max=1029.54ms count=1
+11-29 22:25:24.679  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:24.758  3733  3748 D EGL_emulation: app_time_stats: avg=1040.06ms min=1040.06ms max=1040.06ms count=1
+11-29 22:25:25.721  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:25.779  3733  3748 D EGL_emulation: app_time_stats: avg=1019.52ms min=1019.52ms max=1019.52ms count=1
+11-29 22:25:26.744  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:26.812  3733  3748 D EGL_emulation: app_time_stats: avg=1016.70ms min=1016.70ms max=1016.70ms count=1
+11-29 22:25:27.781  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:27.852  3733  3748 D EGL_emulation: app_time_stats: avg=1027.96ms min=1027.96ms max=1027.96ms count=1
+11-29 22:25:28.821  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:28.889  3733  3748 D EGL_emulation: app_time_stats: avg=1035.41ms min=1035.41ms max=1035.41ms count=1
+11-29 22:25:29.856  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:29.945  3733  3748 D EGL_emulation: app_time_stats: avg=1054.54ms min=1054.54ms max=1054.54ms count=1
+11-29 22:25:30.900  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:30.966  3733  3748 D EGL_emulation: app_time_stats: avg=1002.40ms min=1002.40ms max=1002.40ms count=1
+11-29 22:25:31.935  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:32.006  3733  3748 D EGL_emulation: app_time_stats: avg=1037.48ms min=1037.48ms max=1037.48ms count=1
+11-29 22:25:32.972  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:33.039  3733  3748 D EGL_emulation: app_time_stats: avg=1030.62ms min=1030.62ms max=1030.62ms count=1
+11-29 22:25:34.008  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:34.083  3733  3748 D EGL_emulation: app_time_stats: avg=1043.85ms min=1043.85ms max=1043.85ms count=1
+11-29 22:25:35.049  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:35.122  3733  3748 D EGL_emulation: app_time_stats: avg=1037.00ms min=1037.00ms max=1037.00ms count=1
+11-29 22:25:36.089  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:36.164  3733  3748 D EGL_emulation: app_time_stats: avg=1040.84ms min=1040.84ms max=1040.84ms count=1
+11-29 22:25:37.129  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:37.202  3733  3748 D EGL_emulation: app_time_stats: avg=1036.22ms min=1036.22ms max=1036.22ms count=1
+11-29 22:25:38.168  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:38.242  3733  3748 D EGL_emulation: app_time_stats: avg=1038.25ms min=1038.25ms max=1038.25ms count=1
+11-29 22:25:39.207  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:39.283  3733  3748 D EGL_emulation: app_time_stats: avg=1040.26ms min=1040.26ms max=1040.26ms count=1
+11-29 22:25:40.249  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:40.320  3733  3748 D EGL_emulation: app_time_stats: avg=1034.78ms min=1034.78ms max=1034.78ms count=1
+11-29 22:25:41.284  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:41.356  3733  3748 D EGL_emulation: app_time_stats: avg=1034.80ms min=1034.80ms max=1034.80ms count=1
+11-29 22:25:42.323  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:42.402  3733  3748 D EGL_emulation: app_time_stats: avg=1044.21ms min=1044.21ms max=1044.21ms count=1
+11-29 22:25:43.364  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:43.442  3733  3748 D EGL_emulation: app_time_stats: avg=1038.84ms min=1038.84ms max=1038.84ms count=1
+11-29 22:25:44.404  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:44.476  3733  3748 D EGL_emulation: app_time_stats: avg=1033.16ms min=1033.16ms max=1033.16ms count=1
+11-29 22:25:45.444  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:45.517  3733  3748 D EGL_emulation: app_time_stats: avg=1040.71ms min=1040.71ms max=1040.71ms count=1
+11-29 22:25:46.483  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:46.561  3733  3748 D EGL_emulation: app_time_stats: avg=1042.81ms min=1042.81ms max=1042.81ms count=1
+11-29 22:25:47.519  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:47.595  3733  3748 D EGL_emulation: app_time_stats: avg=1015.79ms min=1015.79ms max=1015.79ms count=1
+11-29 22:25:48.560  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:48.631  3733  3748 D EGL_emulation: app_time_stats: avg=1026.23ms min=1026.23ms max=1026.23ms count=1
+11-29 22:25:49.599  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:49.671  3733  3748 D EGL_emulation: app_time_stats: avg=1038.21ms min=1038.21ms max=1038.21ms count=1
+11-29 22:25:50.638  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:50.717  3733  3748 D EGL_emulation: app_time_stats: avg=1043.54ms min=1043.54ms max=1043.54ms count=1
+11-29 22:25:51.678  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:51.753  3733  3748 D EGL_emulation: app_time_stats: avg=1033.94ms min=1033.94ms max=1033.94ms count=1
+11-29 22:25:52.719  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:52.791  3733  3748 D EGL_emulation: app_time_stats: avg=1038.02ms min=1038.02ms max=1038.02ms count=1
+11-29 22:25:53.761  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:53.831  3733  3748 D EGL_emulation: app_time_stats: avg=1037.98ms min=1037.98ms max=1037.98ms count=1
+11-29 22:25:54.799  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:54.872  3733  3748 D EGL_emulation: app_time_stats: avg=1039.86ms min=1039.86ms max=1039.86ms count=1
+11-29 22:25:55.841  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:55.915  3733  3748 D EGL_emulation: app_time_stats: avg=1042.84ms min=1042.84ms max=1042.84ms count=1
+11-29 22:25:56.877  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:56.951  3733  3748 D EGL_emulation: app_time_stats: avg=1033.87ms min=1033.87ms max=1033.87ms count=1
+11-29 22:25:57.916  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:57.999  3733  3748 D EGL_emulation: app_time_stats: avg=1045.95ms min=1045.95ms max=1045.95ms count=1
+11-29 22:25:58.957  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:25:59.040  3733  3748 D EGL_emulation: app_time_stats: avg=1038.40ms min=1038.40ms max=1038.40ms count=1
+11-29 22:25:59.993  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:00.112  3733  3748 D EGL_emulation: app_time_stats: avg=1070.73ms min=1070.73ms max=1070.73ms count=1
+11-29 22:26:01.075  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:01.155  3733  3748 D EGL_emulation: app_time_stats: avg=1022.49ms min=1022.49ms max=1022.49ms count=1
+11-29 22:26:02.116  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:02.188  3733  3748 D EGL_emulation: app_time_stats: avg=1031.47ms min=1031.47ms max=1031.47ms count=1
+11-29 22:26:03.155  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:03.230  3733  3748 D EGL_emulation: app_time_stats: avg=1040.90ms min=1040.90ms max=1040.90ms count=1
+11-29 22:26:04.195  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:04.276  3733  3748 D EGL_emulation: app_time_stats: avg=1043.05ms min=1043.05ms max=1043.05ms count=1
+11-29 22:26:05.237  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:05.312  3733  3748 D EGL_emulation: app_time_stats: avg=1034.21ms min=1034.21ms max=1034.21ms count=1
+11-29 22:26:06.276  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:06.350  3733  3748 D EGL_emulation: app_time_stats: avg=1018.87ms min=1018.87ms max=1018.87ms count=1
+11-29 22:26:07.314  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:07.390  3733  3748 D EGL_emulation: app_time_stats: avg=1037.74ms min=1037.74ms max=1037.74ms count=1
+11-29 22:26:08.355  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:08.434  3733  3748 D EGL_emulation: app_time_stats: avg=1041.96ms min=1041.96ms max=1041.96ms count=1
+11-29 22:26:09.395  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:09.472  3733  3748 D EGL_emulation: app_time_stats: avg=1037.39ms min=1037.39ms max=1037.39ms count=1
+11-29 22:26:10.437  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:10.510  3733  3748 D EGL_emulation: app_time_stats: avg=1036.79ms min=1036.79ms max=1036.79ms count=1
+11-29 22:26:11.477  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:11.548  3733  3748 D EGL_emulation: app_time_stats: avg=1035.41ms min=1035.41ms max=1035.41ms count=1
+11-29 22:26:12.516  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:12.587  3733  3748 D EGL_emulation: app_time_stats: avg=1037.63ms min=1037.63ms max=1037.63ms count=1
+11-29 22:26:13.556  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:13.627  3733  3748 D EGL_emulation: app_time_stats: avg=1037.92ms min=1037.92ms max=1037.92ms count=1
+11-29 22:26:14.593  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:14.666  3733  3748 D EGL_emulation: app_time_stats: avg=1037.67ms min=1037.67ms max=1037.67ms count=1
+11-29 22:26:15.633  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:15.708  3733  3748 D EGL_emulation: app_time_stats: avg=1039.21ms min=1039.21ms max=1039.21ms count=1
+11-29 22:26:16.673  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:16.750  3733  3748 D EGL_emulation: app_time_stats: avg=1041.34ms min=1041.34ms max=1041.34ms count=1
+11-29 22:26:17.711  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:17.782  3733  3748 D EGL_emulation: app_time_stats: avg=1030.19ms min=1030.19ms max=1030.19ms count=1
+11-29 22:26:18.747  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:18.818  3733  3748 D EGL_emulation: app_time_stats: avg=1034.72ms min=1034.72ms max=1034.72ms count=1
+11-29 22:26:19.784  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:19.866  3733  3748 D EGL_emulation: app_time_stats: avg=1047.05ms min=1047.05ms max=1047.05ms count=1
+11-29 22:26:20.828  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:20.939  3733  3748 D EGL_emulation: app_time_stats: avg=1071.46ms min=1071.46ms max=1071.46ms count=1
+11-29 22:26:21.897  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:21.965  3733  3748 D EGL_emulation: app_time_stats: avg=1026.46ms min=1026.46ms max=1026.46ms count=1
+11-29 22:26:22.934  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:22.999  3733  3748 D EGL_emulation: app_time_stats: avg=1032.15ms min=1032.15ms max=1032.15ms count=1
+11-29 22:26:23.965  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:24.054  3733  3748 D EGL_emulation: app_time_stats: avg=1052.64ms min=1052.64ms max=1052.64ms count=1
+11-29 22:26:25.009  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:25.083  3733  3748 D EGL_emulation: app_time_stats: avg=1027.13ms min=1027.13ms max=1027.13ms count=1
+11-29 22:26:26.051  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:26.122  3733  3748 D EGL_emulation: app_time_stats: avg=1036.97ms min=1036.97ms max=1036.97ms count=1
+11-29 22:26:27.089  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:27.162  3733  3748 D EGL_emulation: app_time_stats: avg=1039.11ms min=1039.11ms max=1039.11ms count=1
+11-29 22:26:28.129  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:28.204  3733  3748 D EGL_emulation: app_time_stats: avg=1041.79ms min=1041.79ms max=1041.79ms count=1
+11-29 22:26:29.169  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:29.247  3733  3748 D EGL_emulation: app_time_stats: avg=1041.78ms min=1041.78ms max=1041.78ms count=1
+11-29 22:26:30.209  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:30.283  3733  3748 D EGL_emulation: app_time_stats: avg=1034.06ms min=1034.06ms max=1034.06ms count=1
+11-29 22:26:31.247  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:31.317  3733  3748 D EGL_emulation: app_time_stats: avg=1032.83ms min=1032.83ms max=1032.83ms count=1
+11-29 22:26:32.288  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:32.367  3733  3748 D EGL_emulation: app_time_stats: avg=1048.05ms min=1048.05ms max=1048.05ms count=1
+11-29 22:26:33.328  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:33.401  3733  3748 D EGL_emulation: app_time_stats: avg=1032.53ms min=1032.53ms max=1032.53ms count=1
+11-29 22:26:34.365  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:34.467  3733  3748 D EGL_emulation: app_time_stats: avg=1064.82ms min=1064.82ms max=1064.82ms count=1
+11-29 22:26:35.425  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:35.499  3733  3748 D EGL_emulation: app_time_stats: avg=1030.36ms min=1030.36ms max=1030.36ms count=1
+11-29 22:26:36.464  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:36.543  3733  3748 D EGL_emulation: app_time_stats: avg=1042.10ms min=1042.10ms max=1042.10ms count=1
+11-29 22:26:37.507  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:37.581  3733  3748 D EGL_emulation: app_time_stats: avg=1033.49ms min=1033.49ms max=1033.49ms count=1
+11-29 22:26:38.545  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:38.621  3733  3748 D EGL_emulation: app_time_stats: avg=1039.48ms min=1039.48ms max=1039.48ms count=1
+11-29 22:26:39.583  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:39.652  3733  3748 D EGL_emulation: app_time_stats: avg=1027.61ms min=1027.61ms max=1027.61ms count=1
+11-29 22:26:40.620  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:40.703  3733  3748 D EGL_emulation: app_time_stats: avg=1049.91ms min=1049.91ms max=1049.91ms count=1
+11-29 22:26:41.669  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:41.765  3733  3748 D EGL_emulation: app_time_stats: avg=1059.97ms min=1059.97ms max=1059.97ms count=1
+11-29 22:26:42.708  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:42.781  3733  3748 D EGL_emulation: app_time_stats: avg=1014.98ms min=1014.98ms max=1014.98ms count=1
+11-29 22:26:43.753  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:43.837  3733  3748 D EGL_emulation: app_time_stats: avg=1055.94ms min=1055.94ms max=1055.94ms count=1
+11-29 22:26:44.797  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:44.886  3733  3748 D EGL_emulation: app_time_stats: avg=1047.43ms min=1047.43ms max=1047.43ms count=1
+11-29 22:26:45.845  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:46.405  3733  3748 D EGL_emulation: app_time_stats: avg=1517.34ms min=1517.34ms max=1517.34ms count=1
+11-29 22:26:46.930  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:47.531  3733  3748 D EGL_emulation: app_time_stats: avg=1126.64ms min=1126.64ms max=1126.64ms count=1
+11-29 22:26:47.577  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:47.890  3733  3733 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+11-29 22:26:48.096  3733  3743 I OpenGLRenderer: Davey! duration=717ms; Flags=0, FrameTimelineVsyncId=2472033, IntendedVsync=18488346862630, Vsync=18488880195942, InputEventId=0, HandleInputStart=18488896841485, AnimationStart=18488896848096, PerformTraversalsStart=18488897071172, DrawStart=18488931941870, FrameDeadline=18488563529288, FrameInterval=18488890598529, FrameStartTime=16666666, SyncQueued=18489031761140, SyncStart=18489036670829, IssueDrawCommandsStart=18489036797376, SwapBuffers=18489043660754, FrameCompleted=18489069151958, DequeueBufferDuration=5168, QueueBufferDuration=3763167, GpuCompleted=18489068918072, SwapBuffersCompleted=18489069151958, DisplayPresentTime=0, CommandSubmissionCompleted=18489043660754, 
+11-29 22:26:48.302  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:48.589  3733  3748 D EGL_emulation: app_time_stats: avg=211.40ms min=42.83ms max=537.00ms count=5
+11-29 22:26:49.419  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:49.597  3733  3748 D EGL_emulation: app_time_stats: avg=1008.41ms min=1008.41ms max=1008.41ms count=1
+11-29 22:26:50.561  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:50.667  3733  3748 D EGL_emulation: app_time_stats: avg=1070.30ms min=1070.30ms max=1070.30ms count=1
+11-29 22:26:51.604  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:51.687  3733  3748 D EGL_emulation: app_time_stats: avg=1017.50ms min=1017.50ms max=1017.50ms count=1
+11-29 22:26:52.647  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:52.718  3733  3748 D EGL_emulation: app_time_stats: avg=1029.00ms min=1029.00ms max=1029.00ms count=1
+11-29 22:26:53.684  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:53.750  3733  3748 D EGL_emulation: app_time_stats: avg=1031.04ms min=1031.04ms max=1031.04ms count=1
+11-29 22:26:54.721  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:54.797  3733  3748 D EGL_emulation: app_time_stats: avg=1046.57ms min=1046.57ms max=1046.57ms count=1
+11-29 22:26:55.761  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:55.840  3733  3748 D EGL_emulation: app_time_stats: avg=1040.70ms min=1040.70ms max=1040.70ms count=1
+11-29 22:26:55.895  3733  3739 I om.wearless.app: Background concurrent copying GC freed 111929(3940KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 4068KB/8136KB, paused 50us,11us total 112.629ms
+11-29 22:26:56.805  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:56.884  3733  3748 D EGL_emulation: app_time_stats: avg=1042.46ms min=1042.46ms max=1042.46ms count=1
+11-29 22:26:57.851  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:57.935  3733  3748 D EGL_emulation: app_time_stats: avg=1049.16ms min=1049.16ms max=1049.16ms count=1
+11-29 22:26:58.891  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:58.966  3733  3748 D EGL_emulation: app_time_stats: avg=1029.09ms min=1029.09ms max=1029.09ms count=1
+11-29 22:26:59.930  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:26:59.988  3733  3748 D EGL_emulation: app_time_stats: avg=1020.91ms min=1020.91ms max=1020.91ms count=1
+11-29 22:27:00.961  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:01.034  3733  3748 D EGL_emulation: app_time_stats: avg=1045.41ms min=1045.41ms max=1045.41ms count=1
+11-29 22:27:01.997  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:02.077  3733  3748 D EGL_emulation: app_time_stats: avg=1041.59ms min=1041.59ms max=1041.59ms count=1
+11-29 22:27:03.038  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:03.103  3733  3748 D EGL_emulation: app_time_stats: avg=1024.93ms min=1024.93ms max=1024.93ms count=1
+11-29 22:27:04.074  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:04.143  3733  3748 D EGL_emulation: app_time_stats: avg=1038.91ms min=1038.91ms max=1038.91ms count=1
+11-29 22:27:05.113  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:05.190  3733  3748 D EGL_emulation: app_time_stats: avg=1046.46ms min=1046.46ms max=1046.46ms count=1
+11-29 22:27:06.157  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:06.231  3733  3748 D EGL_emulation: app_time_stats: avg=1040.12ms min=1040.12ms max=1040.12ms count=1
+11-29 22:27:07.195  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:07.277  3733  3748 D EGL_emulation: app_time_stats: avg=1044.65ms min=1044.65ms max=1044.65ms count=1
+11-29 22:27:08.240  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:08.317  3733  3748 D EGL_emulation: app_time_stats: avg=1037.70ms min=1037.70ms max=1037.70ms count=1
+11-29 22:27:09.284  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:09.357  3733  3748 D EGL_emulation: app_time_stats: avg=1034.97ms min=1034.97ms max=1034.97ms count=1
+11-29 22:27:10.323  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:10.422  3733  3748 D EGL_emulation: app_time_stats: avg=1063.80ms min=1063.80ms max=1063.80ms count=1
+11-29 22:27:11.363  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:11.431  3733  3748 D EGL_emulation: app_time_stats: avg=1007.72ms min=1007.72ms max=1007.72ms count=1
+11-29 22:27:12.395  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:12.469  3733  3748 D EGL_emulation: app_time_stats: avg=1035.45ms min=1035.45ms max=1035.45ms count=1
+11-29 22:27:13.435  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:13.506  3733  3748 D EGL_emulation: app_time_stats: avg=1036.70ms min=1036.70ms max=1036.70ms count=1
+11-29 22:27:14.476  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:14.551  3733  3748 D EGL_emulation: app_time_stats: avg=1043.86ms min=1043.86ms max=1043.86ms count=1
+11-29 22:27:15.516  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:15.588  3733  3748 D EGL_emulation: app_time_stats: avg=1035.46ms min=1035.46ms max=1035.46ms count=1
+11-29 22:27:16.555  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:16.647  3733  3748 D EGL_emulation: app_time_stats: avg=1057.80ms min=1057.80ms max=1057.80ms count=1
+11-29 22:27:17.600  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:17.694  3733  3748 D EGL_emulation: app_time_stats: avg=1044.42ms min=1044.42ms max=1044.42ms count=1
+11-29 22:27:18.650  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:18.801  3733  3748 D EGL_emulation: app_time_stats: avg=1106.47ms min=1106.47ms max=1106.47ms count=1
+11-29 22:27:19.733  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:19.825  3733  3748 D EGL_emulation: app_time_stats: avg=1023.22ms min=1023.22ms max=1023.22ms count=1
+11-29 22:27:20.788  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:20.869  3733  3748 D EGL_emulation: app_time_stats: avg=1042.42ms min=1042.42ms max=1042.42ms count=1
+11-29 22:27:21.831  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:21.906  3733  3748 D EGL_emulation: app_time_stats: avg=1035.54ms min=1035.54ms max=1035.54ms count=1
+11-29 22:27:22.875  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:22.952  3733  3748 D EGL_emulation: app_time_stats: avg=1046.00ms min=1046.00ms max=1046.00ms count=1
+11-29 22:27:23.918  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:23.991  3733  3748 D EGL_emulation: app_time_stats: avg=1037.63ms min=1037.63ms max=1037.63ms count=1
+11-29 22:27:24.959  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:25.042  3733  3748 D EGL_emulation: app_time_stats: avg=1049.55ms min=1049.55ms max=1049.55ms count=1
+11-29 22:27:26.004  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:26.082  3733  3748 D EGL_emulation: app_time_stats: avg=1038.39ms min=1038.39ms max=1038.39ms count=1
+11-29 22:27:27.049  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:27.134  3733  3748 D EGL_emulation: app_time_stats: avg=1048.53ms min=1048.53ms max=1048.53ms count=1
+11-29 22:27:28.091  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:28.243  3733  3748 D EGL_emulation: app_time_stats: avg=1108.45ms min=1108.45ms max=1108.45ms count=1
+11-29 22:27:29.207  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:29.291  3733  3748 D EGL_emulation: app_time_stats: avg=1047.07ms min=1047.07ms max=1047.07ms count=1
+11-29 22:27:30.257  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:30.333  3733  3748 D EGL_emulation: app_time_stats: avg=1042.08ms min=1042.08ms max=1042.08ms count=1
+11-29 22:27:31.297  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:31.375  3733  3748 D EGL_emulation: app_time_stats: avg=1041.18ms min=1041.18ms max=1041.18ms count=1
+11-29 22:27:32.341  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:32.417  3733  3748 D EGL_emulation: app_time_stats: avg=1038.78ms min=1038.78ms max=1038.78ms count=1
+11-29 22:27:33.378  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:33.451  3733  3748 D EGL_emulation: app_time_stats: avg=1032.23ms min=1032.23ms max=1032.23ms count=1
+11-29 22:27:34.420  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:34.487  3733  3748 D EGL_emulation: app_time_stats: avg=1034.12ms min=1034.12ms max=1034.12ms count=1
+11-29 22:27:35.499  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:35.570  3733  3748 D EGL_emulation: app_time_stats: avg=1082.68ms min=1082.68ms max=1082.68ms count=1
+11-29 22:27:36.536  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:36.604  3733  3748 D EGL_emulation: app_time_stats: avg=1032.29ms min=1032.29ms max=1032.29ms count=1
+11-29 22:27:37.577  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:37.650  3733  3748 D EGL_emulation: app_time_stats: avg=1046.22ms min=1046.22ms max=1046.22ms count=1
+11-29 22:27:38.651  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:38.726  3733  3748 D EGL_emulation: app_time_stats: avg=1073.83ms min=1073.83ms max=1073.83ms count=1
+11-29 22:27:39.692  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:39.767  3733  3748 D EGL_emulation: app_time_stats: avg=1039.08ms min=1039.08ms max=1039.08ms count=1
+11-29 22:27:40.734  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:40.806  3733  3748 D EGL_emulation: app_time_stats: avg=1036.62ms min=1036.62ms max=1036.62ms count=1
+11-29 22:27:41.773  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:41.844  3733  3748 D EGL_emulation: app_time_stats: avg=1037.73ms min=1037.73ms max=1037.73ms count=1
+11-29 22:27:42.809  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:42.894  3733  3748 D EGL_emulation: app_time_stats: avg=1037.31ms min=1037.31ms max=1037.31ms count=1
+11-29 22:27:43.847  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:43.920  3733  3748 D EGL_emulation: app_time_stats: avg=1025.35ms min=1025.35ms max=1025.35ms count=1
+11-29 22:27:44.885  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:44.957  3733  3748 D EGL_emulation: app_time_stats: avg=1035.23ms min=1035.23ms max=1035.23ms count=1
+11-29 22:27:45.927  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:46.010  3733  3748 D EGL_emulation: app_time_stats: avg=1051.64ms min=1051.64ms max=1051.64ms count=1
+11-29 22:27:46.963  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:47.034  3733  3748 D EGL_emulation: app_time_stats: avg=1022.65ms min=1022.65ms max=1022.65ms count=1
+11-29 22:27:48.004  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:48.077  3733  3748 D EGL_emulation: app_time_stats: avg=1042.55ms min=1042.55ms max=1042.55ms count=1
+11-29 22:27:49.041  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:49.094  3733  3748 D EGL_emulation: app_time_stats: avg=1016.02ms min=1016.02ms max=1016.02ms count=1
+11-29 22:27:50.069  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:50.143  3733  3748 D EGL_emulation: app_time_stats: avg=1047.80ms min=1047.80ms max=1047.80ms count=1
+11-29 22:27:51.108  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:51.182  3733  3748 D EGL_emulation: app_time_stats: avg=1036.89ms min=1036.89ms max=1036.89ms count=1
+11-29 22:27:52.148  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:52.213  3733  3748 D EGL_emulation: app_time_stats: avg=1030.06ms min=1030.06ms max=1030.06ms count=1
+11-29 22:27:53.191  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:53.262  3733  3748 D EGL_emulation: app_time_stats: avg=1048.73ms min=1048.73ms max=1048.73ms count=1
+11-29 22:27:54.232  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:54.302  3733  3748 D EGL_emulation: app_time_stats: avg=1039.06ms min=1039.06ms max=1039.06ms count=1
+11-29 22:27:55.270  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:55.341  3733  3748 D EGL_emulation: app_time_stats: avg=1036.74ms min=1036.74ms max=1036.74ms count=1
+11-29 22:27:56.308  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:56.385  3733  3748 D EGL_emulation: app_time_stats: avg=1042.37ms min=1042.37ms max=1042.37ms count=1
+11-29 22:27:57.352  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:57.427  3733  3748 D EGL_emulation: app_time_stats: avg=1040.33ms min=1040.33ms max=1040.33ms count=1
+11-29 22:27:58.392  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:58.466  3733  3748 D EGL_emulation: app_time_stats: avg=1024.10ms min=1024.10ms max=1024.10ms count=1
+11-29 22:27:59.433  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:27:59.503  3733  3748 D EGL_emulation: app_time_stats: avg=1034.90ms min=1034.90ms max=1034.90ms count=1
+11-29 22:28:00.473  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:00.537  3733  3748 D EGL_emulation: app_time_stats: avg=1034.50ms min=1034.50ms max=1034.50ms count=1
+11-29 22:28:01.511  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:01.585  3733  3748 D EGL_emulation: app_time_stats: avg=1045.71ms min=1045.71ms max=1045.71ms count=1
+11-29 22:28:02.555  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:02.630  3733  3748 D EGL_emulation: app_time_stats: avg=1044.44ms min=1044.44ms max=1044.44ms count=1
+11-29 22:28:03.596  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:03.666  3733  3748 D EGL_emulation: app_time_stats: avg=1034.39ms min=1034.39ms max=1034.39ms count=1
+11-29 22:28:04.636  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:04.711  3733  3748 D EGL_emulation: app_time_stats: avg=1044.03ms min=1044.03ms max=1044.03ms count=1
+11-29 22:28:05.672  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:05.739  3733  3748 D EGL_emulation: app_time_stats: avg=1026.30ms min=1026.30ms max=1026.30ms count=1
+11-29 22:28:06.716  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:06.787  3733  3748 D EGL_emulation: app_time_stats: avg=1047.02ms min=1047.02ms max=1047.02ms count=1
+11-29 22:28:07.757  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:07.831  3733  3748 D EGL_emulation: app_time_stats: avg=1042.54ms min=1042.54ms max=1042.54ms count=1
+11-29 22:28:08.793  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:08.866  3733  3748 D EGL_emulation: app_time_stats: avg=1032.79ms min=1032.79ms max=1032.79ms count=1
+11-29 22:28:09.832  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:09.917  3733  3748 D EGL_emulation: app_time_stats: avg=1050.13ms min=1050.13ms max=1050.13ms count=1
+11-29 22:28:09.958  3733  3739 I om.wearless.app: Background young concurrent copying GC freed 84202(3175KB) AllocSpace objects, 0(0B) LOS objects, 39% free, 4908KB/8136KB, paused 53us,10us total 115.622ms
+11-29 22:28:10.881  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:10.954  3733  3748 D EGL_emulation: app_time_stats: avg=1035.33ms min=1035.33ms max=1035.33ms count=1
+11-29 22:28:11.918  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:11.986  3733  3748 D EGL_emulation: app_time_stats: avg=1029.06ms min=1029.06ms max=1029.06ms count=1
+11-29 22:28:12.956  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:13.027  3733  3748 D EGL_emulation: app_time_stats: avg=1040.40ms min=1040.40ms max=1040.40ms count=1
+11-29 22:28:13.993  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:14.065  3733  3748 D EGL_emulation: app_time_stats: avg=1036.53ms min=1036.53ms max=1036.53ms count=1
+11-29 22:28:15.028  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:15.101  3733  3748 D EGL_emulation: app_time_stats: avg=1034.96ms min=1034.96ms max=1034.96ms count=1
+11-29 22:28:16.066  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:16.137  3733  3748 D EGL_emulation: app_time_stats: avg=1033.91ms min=1033.91ms max=1033.91ms count=1
+11-29 22:28:17.105  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:17.178  3733  3748 D EGL_emulation: app_time_stats: avg=1040.08ms min=1040.08ms max=1040.08ms count=1
+11-29 22:28:18.143  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:18.222  3733  3748 D EGL_emulation: app_time_stats: avg=1028.27ms min=1028.27ms max=1028.27ms count=1
+11-29 22:28:19.181  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:19.249  3733  3748 D EGL_emulation: app_time_stats: avg=1026.46ms min=1026.46ms max=1026.46ms count=1
+11-29 22:28:20.221  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:20.293  3733  3748 D EGL_emulation: app_time_stats: avg=1043.23ms min=1043.23ms max=1043.23ms count=1
+11-29 22:28:21.259  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:21.330  3733  3748 D EGL_emulation: app_time_stats: avg=1035.55ms min=1035.55ms max=1035.55ms count=1
+11-29 22:28:22.292  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:22.362  3733  3748 D EGL_emulation: app_time_stats: avg=1032.16ms min=1032.16ms max=1032.16ms count=1
+11-29 22:28:23.333  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:23.409  3733  3748 D EGL_emulation: app_time_stats: avg=1046.44ms min=1046.44ms max=1046.44ms count=1
+11-29 22:28:24.372  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:24.448  3733  3748 D EGL_emulation: app_time_stats: avg=1037.74ms min=1037.74ms max=1037.74ms count=1
+11-29 22:28:25.411  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:25.488  3733  3748 D EGL_emulation: app_time_stats: avg=1037.98ms min=1037.98ms max=1037.98ms count=1
+11-29 22:28:26.452  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:26.520  3733  3748 D EGL_emulation: app_time_stats: avg=1030.70ms min=1030.70ms max=1030.70ms count=1
+11-29 22:28:27.491  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:27.565  3733  3748 D EGL_emulation: app_time_stats: avg=1044.93ms min=1044.93ms max=1044.93ms count=1
+11-29 22:28:28.530  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:28.596  3733  3748 D EGL_emulation: app_time_stats: avg=1029.50ms min=1029.50ms max=1029.50ms count=1
+11-29 22:28:29.567  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:29.652  3733  3748 D EGL_emulation: app_time_stats: avg=1054.89ms min=1054.89ms max=1054.89ms count=1
+11-29 22:28:30.611  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:30.682  3733  3748 D EGL_emulation: app_time_stats: avg=1028.40ms min=1028.40ms max=1028.40ms count=1
+11-29 22:28:31.652  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:31.722  3733  3748 D EGL_emulation: app_time_stats: avg=1039.98ms min=1039.98ms max=1039.98ms count=1
+11-29 22:28:32.692  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:32.770  3733  3748 D EGL_emulation: app_time_stats: avg=1046.64ms min=1046.64ms max=1046.64ms count=1
+11-29 22:28:33.733  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:33.801  3733  3748 D EGL_emulation: app_time_stats: avg=1029.72ms min=1029.72ms max=1029.72ms count=1
+11-29 22:28:34.773  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:34.840  3733  3748 D EGL_emulation: app_time_stats: avg=1038.36ms min=1038.36ms max=1038.36ms count=1
+11-29 22:28:35.807  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:35.881  3733  3748 D EGL_emulation: app_time_stats: avg=1039.56ms min=1039.56ms max=1039.56ms count=1
+11-29 22:28:36.849  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:36.939  3733  3748 D EGL_emulation: app_time_stats: avg=1056.72ms min=1056.72ms max=1056.72ms count=1
+11-29 22:28:37.891  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:37.953  3733  3748 D EGL_emulation: app_time_stats: avg=1013.02ms min=1013.02ms max=1013.02ms count=1
+11-29 22:28:38.927  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:38.990  3733  3748 D EGL_emulation: app_time_stats: avg=1035.12ms min=1035.12ms max=1035.12ms count=1
+11-29 22:28:39.960  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:40.041  3733  3748 D EGL_emulation: app_time_stats: avg=1049.71ms min=1049.71ms max=1049.71ms count=1
+11-29 22:28:41.001  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:41.078  3733  3748 D EGL_emulation: app_time_stats: avg=1036.55ms min=1036.55ms max=1036.55ms count=1
+11-29 22:28:42.043  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:42.110  3733  3748 D EGL_emulation: app_time_stats: avg=1021.45ms min=1021.45ms max=1021.45ms count=1
+11-29 22:28:43.077  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:43.148  3733  3748 D EGL_emulation: app_time_stats: avg=1036.02ms min=1036.02ms max=1036.02ms count=1
+11-29 22:28:44.114  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:44.181  3733  3748 D EGL_emulation: app_time_stats: avg=1032.33ms min=1032.33ms max=1032.33ms count=1
+11-29 22:28:45.151  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:45.221  3733  3748 D EGL_emulation: app_time_stats: avg=1038.87ms min=1038.87ms max=1038.87ms count=1
+11-29 22:28:46.189  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:46.264  3733  3748 D EGL_emulation: app_time_stats: avg=1040.73ms min=1040.73ms max=1040.73ms count=1
+11-29 22:28:47.229  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:47.302  3733  3748 D EGL_emulation: app_time_stats: avg=1037.19ms min=1037.19ms max=1037.19ms count=1
+11-29 22:28:48.268  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:48.343  3733  3748 D EGL_emulation: app_time_stats: avg=1038.88ms min=1038.88ms max=1038.88ms count=1
+11-29 22:28:49.306  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:49.380  3733  3748 D EGL_emulation: app_time_stats: avg=1035.54ms min=1035.54ms max=1035.54ms count=1
+11-29 22:28:50.345  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:50.418  3733  3748 D EGL_emulation: app_time_stats: avg=1036.62ms min=1036.62ms max=1036.62ms count=1
+11-29 22:28:51.385  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:51.457  3733  3748 D EGL_emulation: app_time_stats: avg=1036.32ms min=1036.32ms max=1036.32ms count=1
+11-29 22:28:52.429  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:52.497  3733  3748 D EGL_emulation: app_time_stats: avg=1039.86ms min=1039.86ms max=1039.86ms count=1
+11-29 22:28:53.467  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:53.545  3733  3748 D EGL_emulation: app_time_stats: avg=1046.18ms min=1046.18ms max=1046.18ms count=1
+11-29 22:28:54.505  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:54.582  3733  3748 D EGL_emulation: app_time_stats: avg=1024.09ms min=1024.09ms max=1024.09ms count=1
+11-29 22:28:55.549  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:55.622  3733  3748 D EGL_emulation: app_time_stats: avg=1038.78ms min=1038.78ms max=1038.78ms count=1
+11-29 22:28:56.588  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:56.655  3733  3748 D EGL_emulation: app_time_stats: avg=1032.17ms min=1032.17ms max=1032.17ms count=1
+11-29 22:28:57.625  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:57.693  3733  3748 D EGL_emulation: app_time_stats: avg=1036.80ms min=1036.80ms max=1036.80ms count=1
+11-29 22:28:58.661  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:58.731  3733  3748 D EGL_emulation: app_time_stats: avg=1036.17ms min=1036.17ms max=1036.17ms count=1
+11-29 22:28:59.700  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:28:59.774  3733  3748 D EGL_emulation: app_time_stats: avg=1042.93ms min=1042.93ms max=1042.93ms count=1
+11-29 22:29:00.738  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:00.827  3733  3748 D EGL_emulation: app_time_stats: avg=1049.28ms min=1049.28ms max=1049.28ms count=1
+11-29 22:29:01.777  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:01.850  3733  3748 D EGL_emulation: app_time_stats: avg=1021.40ms min=1021.40ms max=1021.40ms count=1
+11-29 22:29:02.815  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:02.890  3733  3748 D EGL_emulation: app_time_stats: avg=1038.58ms min=1038.58ms max=1038.58ms count=1
+11-29 22:29:03.858  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:03.930  3733  3748 D EGL_emulation: app_time_stats: avg=1037.52ms min=1037.52ms max=1037.52ms count=1
+11-29 22:29:04.892  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:04.967  3733  3748 D EGL_emulation: app_time_stats: avg=1022.24ms min=1022.24ms max=1022.24ms count=1
+11-29 22:29:05.928  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:05.998  3733  3748 D EGL_emulation: app_time_stats: avg=1030.07ms min=1030.07ms max=1030.07ms count=1
+11-29 22:29:06.967  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:07.038  3733  3748 D EGL_emulation: app_time_stats: avg=1038.18ms min=1038.18ms max=1038.18ms count=1
+11-29 22:29:08.004  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:08.128  3733  3748 D EGL_emulation: app_time_stats: avg=1088.80ms min=1088.80ms max=1088.80ms count=1
+11-29 22:29:09.093  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:09.170  3733  3748 D EGL_emulation: app_time_stats: avg=1029.92ms min=1029.92ms max=1029.92ms count=1
+11-29 22:29:10.132  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:10.210  3733  3748 D EGL_emulation: app_time_stats: avg=1039.05ms min=1039.05ms max=1039.05ms count=1
+11-29 22:29:11.177  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:11.249  3733  3748 D EGL_emulation: app_time_stats: avg=1036.65ms min=1036.65ms max=1036.65ms count=1
+11-29 22:29:12.217  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:12.291  3733  3748 D EGL_emulation: app_time_stats: avg=1041.27ms min=1041.27ms max=1041.27ms count=1
+11-29 22:29:13.254  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:13.325  3733  3748 D EGL_emulation: app_time_stats: avg=1033.00ms min=1033.00ms max=1033.00ms count=1
+11-29 22:29:14.293  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:14.363  3733  3748 D EGL_emulation: app_time_stats: avg=1035.84ms min=1035.84ms max=1035.84ms count=1
+11-29 22:29:15.334  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:15.409  3733  3748 D EGL_emulation: app_time_stats: avg=1046.01ms min=1046.01ms max=1046.01ms count=1
+11-29 22:29:16.375  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:16.449  3733  3748 D EGL_emulation: app_time_stats: avg=1038.57ms min=1038.57ms max=1038.57ms count=1
+11-29 22:29:17.415  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:17.494  3733  3748 D EGL_emulation: app_time_stats: avg=1043.76ms min=1043.76ms max=1043.76ms count=1
+11-29 22:29:18.454  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:18.531  3733  3748 D EGL_emulation: app_time_stats: avg=1035.50ms min=1035.50ms max=1035.50ms count=1
+11-29 22:29:19.495  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:19.566  3733  3748 D EGL_emulation: app_time_stats: avg=1033.62ms min=1033.62ms max=1033.62ms count=1
+11-29 22:29:20.537  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:20.621  3733  3748 D EGL_emulation: app_time_stats: avg=1054.77ms min=1054.77ms max=1054.77ms count=1
+11-29 22:29:21.583  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:21.653  3733  3748 D EGL_emulation: app_time_stats: avg=1029.77ms min=1029.77ms max=1029.77ms count=1
+11-29 22:29:22.623  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:22.695  3733  3748 D EGL_emulation: app_time_stats: avg=1041.53ms min=1041.53ms max=1041.53ms count=1
+11-29 22:29:23.663  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:23.737  3733  3748 D EGL_emulation: app_time_stats: avg=1041.00ms min=1041.00ms max=1041.00ms count=1
+11-29 22:29:24.704  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:24.774  3733  3748 D EGL_emulation: app_time_stats: avg=1035.32ms min=1035.32ms max=1035.32ms count=1
+11-29 22:29:25.744  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:25.816  3733  3748 D EGL_emulation: app_time_stats: avg=1041.20ms min=1041.20ms max=1041.20ms count=1
+11-29 22:29:26.779  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:26.851  3733  3748 D EGL_emulation: app_time_stats: avg=1032.74ms min=1032.74ms max=1032.74ms count=1
+11-29 22:29:27.817  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:27.868  3733  3748 D EGL_emulation: app_time_stats: avg=1015.94ms min=1015.94ms max=1015.94ms count=1
+11-29 22:29:28.844  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:28.913  3733  3748 D EGL_emulation: app_time_stats: avg=1044.35ms min=1044.35ms max=1044.35ms count=1
+11-29 22:29:29.881  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:29.951  3733  3748 D EGL_emulation: app_time_stats: avg=1027.04ms min=1027.04ms max=1027.04ms count=1
+11-29 22:29:30.919  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:30.986  3733  3748 D EGL_emulation: app_time_stats: avg=1033.35ms min=1033.35ms max=1033.35ms count=1
+11-29 22:29:31.954  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:32.025  3733  3748 D EGL_emulation: app_time_stats: avg=1036.94ms min=1036.94ms max=1036.94ms count=1
+11-29 22:29:33.003  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:33.076  3733  3748 D EGL_emulation: app_time_stats: avg=1049.61ms min=1049.61ms max=1049.61ms count=1
+11-29 22:29:34.043  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:34.107  3733  3748 D EGL_emulation: app_time_stats: avg=1029.82ms min=1029.82ms max=1029.82ms count=1
+11-29 22:29:35.077  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:35.148  3733  3748 D EGL_emulation: app_time_stats: avg=1040.08ms min=1040.08ms max=1040.08ms count=1
+11-29 22:29:36.113  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:36.188  3733  3748 D EGL_emulation: app_time_stats: avg=1038.11ms min=1038.11ms max=1038.11ms count=1
+11-29 22:29:37.153  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:37.222  3733  3748 D EGL_emulation: app_time_stats: avg=1032.57ms min=1032.57ms max=1032.57ms count=1
+11-29 22:29:38.188  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:38.258  3733  3748 D EGL_emulation: app_time_stats: avg=1034.25ms min=1034.25ms max=1034.25ms count=1
+11-29 22:29:39.225  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:39.295  3733  3748 D EGL_emulation: app_time_stats: avg=1035.52ms min=1035.52ms max=1035.52ms count=1
+11-29 22:29:40.261  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:40.335  3733  3748 D EGL_emulation: app_time_stats: avg=1038.99ms min=1038.99ms max=1038.99ms count=1
+11-29 22:29:41.300  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:41.370  3733  3748 D EGL_emulation: app_time_stats: avg=1032.52ms min=1032.52ms max=1032.52ms count=1
+11-29 22:29:42.339  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:42.407  3733  3748 D EGL_emulation: app_time_stats: avg=1036.92ms min=1036.92ms max=1036.92ms count=1
+11-29 22:29:43.376  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:43.450  3733  3748 D EGL_emulation: app_time_stats: avg=1041.16ms min=1041.16ms max=1041.16ms count=1
+11-29 22:29:44.413  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:44.486  3733  3748 D EGL_emulation: app_time_stats: avg=1034.52ms min=1034.52ms max=1034.52ms count=1
+11-29 22:29:45.454  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:45.524  3733  3748 D EGL_emulation: app_time_stats: avg=1035.12ms min=1035.12ms max=1035.12ms count=1
+11-29 22:29:46.493  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:46.564  3733  3748 D EGL_emulation: app_time_stats: avg=1040.12ms min=1040.12ms max=1040.12ms count=1
+11-29 22:29:47.535  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:47.602  3733  3748 D EGL_emulation: app_time_stats: avg=1037.89ms min=1037.89ms max=1037.89ms count=1
+11-29 22:29:48.572  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:48.644  3733  3748 D EGL_emulation: app_time_stats: avg=1039.45ms min=1039.45ms max=1039.45ms count=1
+11-29 22:29:49.609  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:49.679  3733  3748 D EGL_emulation: app_time_stats: avg=1032.85ms min=1032.85ms max=1032.85ms count=1
+11-29 22:29:50.650  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:50.726  3733  3748 D EGL_emulation: app_time_stats: avg=1046.60ms min=1046.60ms max=1046.60ms count=1
+11-29 22:29:51.690  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:51.765  3733  3748 D EGL_emulation: app_time_stats: avg=1036.72ms min=1036.72ms max=1036.72ms count=1
+11-29 22:29:52.728  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:52.797  3733  3748 D EGL_emulation: app_time_stats: avg=1031.21ms min=1031.21ms max=1031.21ms count=1
+11-29 22:29:53.768  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:53.834  3733  3748 D EGL_emulation: app_time_stats: avg=1035.84ms min=1035.84ms max=1035.84ms count=1
+11-29 22:29:54.805  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:54.876  3733  3748 D EGL_emulation: app_time_stats: avg=1041.76ms min=1041.76ms max=1041.76ms count=1
+11-29 22:29:55.845  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:55.918  3733  3748 D EGL_emulation: app_time_stats: avg=1041.37ms min=1041.37ms max=1041.37ms count=1
+11-29 22:29:56.884  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:56.958  3733  3748 D EGL_emulation: app_time_stats: avg=1037.82ms min=1037.82ms max=1037.82ms count=1
+11-29 22:29:57.923  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:57.990  3733  3748 D EGL_emulation: app_time_stats: avg=1028.85ms min=1028.85ms max=1028.85ms count=1
+11-29 22:29:58.954  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:29:59.027  3733  3748 D EGL_emulation: app_time_stats: avg=1035.86ms min=1035.86ms max=1035.86ms count=1
+11-29 22:29:59.991  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:00.123  3733  3748 D EGL_emulation: app_time_stats: avg=1079.78ms min=1079.78ms max=1079.78ms count=1
+11-29 22:30:01.047  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:02.089  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:02.166  3733  3748 D EGL_emulation: app_time_stats: avg=1021.34ms min=993.56ms max=1049.12ms count=2
+11-29 22:30:03.125  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:03.190  3733  3748 D EGL_emulation: app_time_stats: avg=1021.97ms min=1021.97ms max=1021.97ms count=1
+11-29 22:30:04.160  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:04.233  3733  3748 D EGL_emulation: app_time_stats: avg=1042.34ms min=1042.34ms max=1042.34ms count=1
+11-29 22:30:05.197  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:05.265  3733  3748 D EGL_emulation: app_time_stats: avg=1030.46ms min=1030.46ms max=1030.46ms count=1
+11-29 22:30:06.234  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:06.306  3733  3748 D EGL_emulation: app_time_stats: avg=1039.67ms min=1039.67ms max=1039.67ms count=1
+11-29 22:30:07.270  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:07.347  3733  3748 D EGL_emulation: app_time_stats: avg=1040.12ms min=1040.12ms max=1040.12ms count=1
+11-29 22:30:08.309  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:08.380  3733  3748 D EGL_emulation: app_time_stats: avg=1031.80ms min=1031.80ms max=1031.80ms count=1
+11-29 22:30:09.347  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:09.418  3733  3748 D EGL_emulation: app_time_stats: avg=1036.28ms min=1036.28ms max=1036.28ms count=1
+11-29 22:30:10.385  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:10.504  3733  3748 D EGL_emulation: app_time_stats: avg=1085.06ms min=1085.06ms max=1085.06ms count=1
+11-29 22:30:11.459  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:11.531  3733  3748 D EGL_emulation: app_time_stats: avg=1025.57ms min=1025.57ms max=1025.57ms count=1
+11-29 22:30:12.500  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:12.578  3733  3748 D EGL_emulation: app_time_stats: avg=1046.40ms min=1046.40ms max=1046.40ms count=1
+11-29 22:30:13.542  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:13.617  3733  3748 D EGL_emulation: app_time_stats: avg=1027.27ms min=1027.27ms max=1027.27ms count=1
+11-29 22:30:14.580  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:14.664  3733  3748 D EGL_emulation: app_time_stats: avg=1046.05ms min=1046.05ms max=1046.05ms count=1
+11-29 22:30:15.621  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:15.688  3733  3748 D EGL_emulation: app_time_stats: avg=1021.80ms min=1021.80ms max=1021.80ms count=1
+11-29 22:30:16.657  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:16.731  3733  3748 D EGL_emulation: app_time_stats: avg=1041.94ms min=1041.94ms max=1041.94ms count=1
+11-29 22:30:17.694  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:17.768  3733  3748 D EGL_emulation: app_time_stats: avg=1035.10ms min=1035.10ms max=1035.10ms count=1
+11-29 22:30:18.735  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:18.806  3733  3748 D EGL_emulation: app_time_stats: avg=1036.57ms min=1036.57ms max=1036.57ms count=1
+11-29 22:30:19.773  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:19.834  3733  3748 D EGL_emulation: app_time_stats: avg=1026.73ms min=1026.73ms max=1026.73ms count=1
+11-29 22:30:20.807  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:20.882  3733  3748 D EGL_emulation: app_time_stats: avg=1047.66ms min=1047.66ms max=1047.66ms count=1
+11-29 22:30:21.847  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:21.919  3733  3748 D EGL_emulation: app_time_stats: avg=1035.45ms min=1035.45ms max=1035.45ms count=1
+11-29 22:30:22.887  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:22.955  3733  3748 D EGL_emulation: app_time_stats: avg=1034.30ms min=1034.30ms max=1034.30ms count=1
+11-29 22:30:23.927  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:23.995  3733  3748 D EGL_emulation: app_time_stats: avg=1039.82ms min=1039.82ms max=1039.82ms count=1
+11-29 22:30:24.961  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:25.049  3733  3748 D EGL_emulation: app_time_stats: avg=1043.00ms min=1043.00ms max=1043.00ms count=1
+11-29 22:30:25.099  3733  3739 I om.wearless.app: Background young concurrent copying GC freed 84898(3157KB) AllocSpace objects, 0(0B) LOS objects, 39% free, 4932KB/8147KB, paused 57us,10us total 125.405ms
+11-29 22:30:26.003  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:26.078  3733  3748 D EGL_emulation: app_time_stats: avg=1027.50ms min=1027.50ms max=1027.50ms count=1
+11-29 22:30:27.049  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:27.126  3733  3748 D EGL_emulation: app_time_stats: avg=1035.93ms min=1035.93ms max=1035.93ms count=1
+11-29 22:30:28.089  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:28.160  3733  3748 D EGL_emulation: app_time_stats: avg=1032.74ms min=1032.74ms max=1032.74ms count=1
+11-29 22:30:29.129  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:29.195  3733  3748 D EGL_emulation: app_time_stats: avg=1033.12ms min=1033.12ms max=1033.12ms count=1
+11-29 22:30:30.163  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:30.240  3733  3748 D EGL_emulation: app_time_stats: avg=1044.74ms min=1044.74ms max=1044.74ms count=1
+11-29 22:30:31.203  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:31.279  3733  3748 D EGL_emulation: app_time_stats: avg=1037.47ms min=1037.47ms max=1037.47ms count=1
+11-29 22:30:32.245  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:32.313  3733  3748 D EGL_emulation: app_time_stats: avg=1019.59ms min=1019.59ms max=1019.59ms count=1
+11-29 22:30:33.285  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:33.357  3733  3748 D EGL_emulation: app_time_stats: avg=1044.36ms min=1044.36ms max=1044.36ms count=1
+11-29 22:30:34.324  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:34.394  3733  3748 D EGL_emulation: app_time_stats: avg=1034.83ms min=1034.83ms max=1034.83ms count=1
+11-29 22:30:35.363  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:35.427  3733  3748 D EGL_emulation: app_time_stats: avg=1032.57ms min=1032.57ms max=1032.57ms count=1
+11-29 22:30:36.395  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:36.460  3733  3748 D EGL_emulation: app_time_stats: avg=1031.85ms min=1031.85ms max=1031.85ms count=1
+11-29 22:30:37.428  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:37.495  3733  3748 D EGL_emulation: app_time_stats: avg=1034.18ms min=1034.18ms max=1034.18ms count=1
+11-29 22:30:38.463  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:38.529  3733  3748 D EGL_emulation: app_time_stats: avg=1032.26ms min=1032.26ms max=1032.26ms count=1
+11-29 22:30:39.499  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:39.570  3733  3748 D EGL_emulation: app_time_stats: avg=1041.31ms min=1041.31ms max=1041.31ms count=1
+11-29 22:30:40.538  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:40.611  3733  3748 D EGL_emulation: app_time_stats: avg=1038.22ms min=1038.22ms max=1038.22ms count=1
+11-29 22:30:41.574  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:41.642  3733  3748 D EGL_emulation: app_time_stats: avg=1028.85ms min=1028.85ms max=1028.85ms count=1
+11-29 22:30:42.611  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:42.699  3733  3748 D EGL_emulation: app_time_stats: avg=1056.52ms min=1056.52ms max=1056.52ms count=1
+11-29 22:30:43.656  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:43.733  3733  3748 D EGL_emulation: app_time_stats: avg=1032.07ms min=1032.07ms max=1032.07ms count=1
+11-29 22:30:44.695  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:44.773  3733  3748 D EGL_emulation: app_time_stats: avg=1039.05ms min=1039.05ms max=1039.05ms count=1
+11-29 22:30:45.735  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:45.823  3733  3748 D EGL_emulation: app_time_stats: avg=1048.88ms min=1048.88ms max=1048.88ms count=1
+11-29 22:30:46.776  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:46.849  3733  3748 D EGL_emulation: app_time_stats: avg=1024.34ms min=1024.34ms max=1024.34ms count=1
+11-29 22:30:47.819  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:47.884  3733  3748 D EGL_emulation: app_time_stats: avg=1033.21ms min=1033.21ms max=1033.21ms count=1
+11-29 22:30:48.855  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:48.928  3733  3748 D EGL_emulation: app_time_stats: avg=1043.29ms min=1043.29ms max=1043.29ms count=1
+11-29 22:30:49.892  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:49.958  3733  3748 D EGL_emulation: app_time_stats: avg=1028.40ms min=1028.40ms max=1028.40ms count=1
+11-29 22:30:50.928  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:50.999  3733  3748 D EGL_emulation: app_time_stats: avg=1039.57ms min=1039.57ms max=1039.57ms count=1
+11-29 22:30:51.968  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:52.031  3733  3748 D EGL_emulation: app_time_stats: avg=1031.20ms min=1031.20ms max=1031.20ms count=1
+11-29 22:30:53.003  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:53.110  3733  3748 D EGL_emulation: app_time_stats: avg=1078.93ms min=1078.93ms max=1078.93ms count=1
+11-29 22:30:53.409  3733  3733 I WearlessUI: toggleButton click: state=Stopped
+11-29 22:30:54.143  3733  3748 D EGL_emulation: app_time_stats: avg=43.11ms min=13.28ms max=257.90ms count=23
+11-29 22:30:54.339  3733  3733 I Choreographer: Skipped 60 frames!  The application may be doing too much work on its main thread.
+11-29 22:30:54.393  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:54.494  3733  3756 I OpenGLRenderer: Davey! duration=1138ms; Flags=0, FrameTimelineVsyncId=2520928, IntendedVsync=18734330186124, Vsync=18735330186084, InputEventId=0, HandleInputStart=18735369563071, AnimationStart=18735369569470, PerformTraversalsStart=18735370125673, DrawStart=18735374516022, FrameDeadline=18735330186084, FrameInterval=18735338972850, FrameStartTime=16666666, SyncQueued=18735385122507, SyncStart=18735390456039, IssueDrawCommandsStart=18735398734333, SwapBuffers=18735409719824, FrameCompleted=18735474197049, DequeueBufferDuration=9712, QueueBufferDuration=6899476, GpuCompleted=18735473003977, SwapBuffersCompleted=18735474197049, DisplayPresentTime=0, CommandSubmissionCompleted=18735409719824, 
+11-29 22:30:55.161  3733  3748 D EGL_emulation: app_time_stats: avg=59.75ms min=28.21ms max=166.15ms count=17
+11-29 22:30:55.525  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:56.613  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:57.141  3733  3748 D EGL_emulation: app_time_stats: avg=395.69ms min=36.50ms max=1371.10ms count=5
+11-29 22:30:57.745  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:58.784  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:58.925  3733  3748 D EGL_emulation: app_time_stats: avg=891.92ms min=676.60ms max=1107.24ms count=2
+11-29 22:30:59.853  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:30:59.966  3733  3748 D EGL_emulation: app_time_stats: avg=1040.20ms min=1040.20ms max=1040.20ms count=1
+11-29 22:31:00.920  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:01.056  3733  3748 D EGL_emulation: app_time_stats: avg=1089.65ms min=1089.65ms max=1089.65ms count=1
+11-29 22:31:01.984  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:02.058  3733  3748 D EGL_emulation: app_time_stats: avg=999.50ms min=999.50ms max=999.50ms count=1
+11-29 22:31:03.024  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:03.160  3733  3748 D EGL_emulation: app_time_stats: avg=1100.19ms min=1100.19ms max=1100.19ms count=1
+11-29 22:31:04.123  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:04.209  3733  3748 D EGL_emulation: app_time_stats: avg=1047.64ms min=1047.64ms max=1047.64ms count=1
+11-29 22:31:05.163  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:05.238  3733  3748 D EGL_emulation: app_time_stats: avg=1027.48ms min=1027.48ms max=1027.48ms count=1
+11-29 22:31:06.205  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:06.277  3733  3748 D EGL_emulation: app_time_stats: avg=1036.78ms min=1036.78ms max=1036.78ms count=1
+11-29 22:31:07.244  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:07.317  3733  3748 D EGL_emulation: app_time_stats: avg=1037.99ms min=1037.99ms max=1037.99ms count=1
+11-29 22:31:08.282  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:08.358  3733  3748 D EGL_emulation: app_time_stats: avg=1039.97ms min=1039.97ms max=1039.97ms count=1
+11-29 22:31:09.320  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:09.405  3733  3748 D EGL_emulation: app_time_stats: avg=1037.14ms min=1037.14ms max=1037.14ms count=1
+11-29 22:31:10.361  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:10.434  3733  3748 D EGL_emulation: app_time_stats: avg=1028.27ms min=1028.27ms max=1028.27ms count=1
+11-29 22:31:11.397  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:11.471  3733  3748 D EGL_emulation: app_time_stats: avg=1036.42ms min=1036.42ms max=1036.42ms count=1
+11-29 22:31:12.438  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:12.515  3733  3748 D EGL_emulation: app_time_stats: avg=1042.57ms min=1042.57ms max=1042.57ms count=1
+11-29 22:31:13.474  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:13.550  3733  3748 D EGL_emulation: app_time_stats: avg=1033.55ms min=1033.55ms max=1033.55ms count=1
+11-29 22:31:14.515  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:14.587  3733  3748 D EGL_emulation: app_time_stats: avg=1035.02ms min=1035.02ms max=1035.02ms count=1
+11-29 22:31:15.557  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:15.631  3733  3748 D EGL_emulation: app_time_stats: avg=1042.39ms min=1042.39ms max=1042.39ms count=1
+11-29 22:31:16.593  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:16.667  3733  3748 D EGL_emulation: app_time_stats: avg=1034.21ms min=1034.21ms max=1034.21ms count=1
+11-29 22:31:17.636  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:17.711  3733  3748 D EGL_emulation: app_time_stats: avg=1042.26ms min=1042.26ms max=1042.26ms count=1
+11-29 22:31:18.675  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:18.748  3733  3748 D EGL_emulation: app_time_stats: avg=1035.36ms min=1035.36ms max=1035.36ms count=1
+11-29 22:31:19.718  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:19.789  3733  3748 D EGL_emulation: app_time_stats: avg=1040.70ms min=1040.70ms max=1040.70ms count=1
+11-29 22:31:20.757  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:20.825  3733  3748 D EGL_emulation: app_time_stats: avg=1034.28ms min=1034.28ms max=1034.28ms count=1
+11-29 22:31:21.793  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:21.869  3733  3748 D EGL_emulation: app_time_stats: avg=1042.86ms min=1042.86ms max=1042.86ms count=1
+11-29 22:31:22.833  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:22.918  3733  3748 D EGL_emulation: app_time_stats: avg=1047.65ms min=1047.65ms max=1047.65ms count=1
+11-29 22:31:22.971  3733  3738 I om.wearless.app: Compiler allocated 4101KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+11-29 22:31:23.873  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:23.974  3733  3748 D EGL_emulation: app_time_stats: avg=1054.17ms min=1054.17ms max=1054.17ms count=1
+11-29 22:31:24.003  3733  3739 I om.wearless.app: Background concurrent copying GC freed 112897(3975KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 4124KB/8249KB, paused 93us,11us total 121.431ms
+11-29 22:31:24.927  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:24.997  3733  3748 D EGL_emulation: app_time_stats: avg=1021.18ms min=1021.18ms max=1021.18ms count=1
+11-29 22:31:25.960  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:26.034  3733  3748 D EGL_emulation: app_time_stats: avg=1024.92ms min=1024.92ms max=1024.92ms count=1
+11-29 22:31:26.997  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:27.068  3733  3748 D EGL_emulation: app_time_stats: avg=1031.20ms min=1031.20ms max=1031.20ms count=1
+11-29 22:31:28.038  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:28.117  3733  3748 D EGL_emulation: app_time_stats: avg=1049.32ms min=1049.32ms max=1049.32ms count=1
+11-29 22:31:29.075  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:29.146  3733  3748 D EGL_emulation: app_time_stats: avg=1026.86ms min=1026.86ms max=1026.86ms count=1
+11-29 22:31:30.114  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:30.194  3733  3748 D EGL_emulation: app_time_stats: avg=1047.65ms min=1047.65ms max=1047.65ms count=1
+11-29 22:31:31.162  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:31.238  3733  3748 D EGL_emulation: app_time_stats: avg=1042.57ms min=1042.57ms max=1042.57ms count=1
+11-29 22:31:32.201  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:32.277  3733  3748 D EGL_emulation: app_time_stats: avg=1037.48ms min=1037.48ms max=1037.48ms count=1
+11-29 22:31:33.241  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:33.314  3733  3748 D EGL_emulation: app_time_stats: avg=1035.13ms min=1035.13ms max=1035.13ms count=1
+11-29 22:31:34.277  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:34.349  3733  3748 D EGL_emulation: app_time_stats: avg=1034.31ms min=1034.31ms max=1034.31ms count=1
+11-29 22:31:35.314  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:35.395  3733  3748 D EGL_emulation: app_time_stats: avg=1045.09ms min=1045.09ms max=1045.09ms count=1
+11-29 22:31:36.359  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:36.433  3733  3748 D EGL_emulation: app_time_stats: avg=1025.49ms min=1025.49ms max=1025.49ms count=1
+11-29 22:31:37.398  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:37.471  3733  3748 D EGL_emulation: app_time_stats: avg=1036.75ms min=1036.75ms max=1036.75ms count=1
+11-29 22:31:38.439  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:38.511  3733  3748 D EGL_emulation: app_time_stats: avg=1038.62ms min=1038.62ms max=1038.62ms count=1
+11-29 22:31:39.477  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:39.554  3733  3748 D EGL_emulation: app_time_stats: avg=1041.73ms min=1041.73ms max=1041.73ms count=1
+11-29 22:31:40.518  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:40.598  3733  3748 D EGL_emulation: app_time_stats: avg=1043.17ms min=1043.17ms max=1043.17ms count=1
+11-29 22:31:41.559  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:41.632  3733  3748 D EGL_emulation: app_time_stats: avg=1031.27ms min=1031.27ms max=1031.27ms count=1
+11-29 22:31:42.597  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:42.673  3733  3748 D EGL_emulation: app_time_stats: avg=1039.68ms min=1039.68ms max=1039.68ms count=1
+11-29 22:31:43.638  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:43.715  3733  3748 D EGL_emulation: app_time_stats: avg=1041.02ms min=1041.02ms max=1041.02ms count=1
+11-29 22:31:44.676  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:44.750  3733  3748 D EGL_emulation: app_time_stats: avg=1032.80ms min=1032.80ms max=1032.80ms count=1
+11-29 22:31:45.717  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:45.790  3733  3748 D EGL_emulation: app_time_stats: avg=1037.04ms min=1037.04ms max=1037.04ms count=1
+11-29 22:31:46.757  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:46.836  3733  3748 D EGL_emulation: app_time_stats: avg=1044.59ms min=1044.59ms max=1044.59ms count=1
+11-29 22:31:47.797  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:47.866  3733  3748 D EGL_emulation: app_time_stats: avg=1028.70ms min=1028.70ms max=1028.70ms count=1
+11-29 22:31:48.836  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:48.905  3733  3748 D EGL_emulation: app_time_stats: avg=1038.49ms min=1038.49ms max=1038.49ms count=1
+11-29 22:31:49.872  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:49.942  3733  3748 D EGL_emulation: app_time_stats: avg=1035.26ms min=1035.26ms max=1035.26ms count=1
+11-29 22:31:50.913  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:50.979  3733  3748 D EGL_emulation: app_time_stats: avg=1036.97ms min=1036.97ms max=1036.97ms count=1
+11-29 22:31:51.945  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:52.034  3733  3748 D EGL_emulation: app_time_stats: avg=1044.53ms min=1044.53ms max=1044.53ms count=1
+11-29 22:31:52.980  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:53.053  3733  3748 D EGL_emulation: app_time_stats: avg=1016.53ms min=1016.53ms max=1016.53ms count=1
+11-29 22:31:54.019  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:54.092  3733  3748 D EGL_emulation: app_time_stats: avg=1036.97ms min=1036.97ms max=1036.97ms count=1
+11-29 22:31:55.056  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:55.129  3733  3748 D EGL_emulation: app_time_stats: avg=1036.52ms min=1036.52ms max=1036.52ms count=1
+11-29 22:31:56.093  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:56.167  3733  3748 D EGL_emulation: app_time_stats: avg=1026.73ms min=1026.73ms max=1026.73ms count=1
+11-29 22:31:57.133  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:57.201  3733  3748 D EGL_emulation: app_time_stats: avg=1031.22ms min=1031.22ms max=1031.22ms count=1
+11-29 22:31:58.170  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:58.243  3733  3748 D EGL_emulation: app_time_stats: avg=1040.53ms min=1040.53ms max=1040.53ms count=1
+11-29 22:31:59.208  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:31:59.282  3733  3748 D EGL_emulation: app_time_stats: avg=1039.31ms min=1039.31ms max=1039.31ms count=1
+11-29 22:32:00.251  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:00.331  3733  3748 D EGL_emulation: app_time_stats: avg=1046.75ms min=1046.75ms max=1046.75ms count=1
+11-29 22:32:01.289  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:01.366  3733  3748 D EGL_emulation: app_time_stats: avg=1032.31ms min=1032.31ms max=1032.31ms count=1
+11-29 22:32:02.327  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:02.399  3733  3748 D EGL_emulation: app_time_stats: avg=1031.68ms min=1031.68ms max=1031.68ms count=1
+11-29 22:32:03.365  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:03.441  3733  3748 D EGL_emulation: app_time_stats: avg=1040.59ms min=1040.59ms max=1040.59ms count=1
+11-29 22:32:04.401  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:04.483  3733  3748 D EGL_emulation: app_time_stats: avg=1039.69ms min=1039.69ms max=1039.69ms count=1
+11-29 22:32:05.447  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:05.519  3733  3748 D EGL_emulation: app_time_stats: avg=1032.80ms min=1032.80ms max=1032.80ms count=1
+11-29 22:32:06.480  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:06.555  3733  3748 D EGL_emulation: app_time_stats: avg=1034.54ms min=1034.54ms max=1034.54ms count=1
+11-29 22:32:07.518  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:07.593  3733  3748 D EGL_emulation: app_time_stats: avg=1036.29ms min=1036.29ms max=1036.29ms count=1
+11-29 22:32:08.559  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:08.634  3733  3748 D EGL_emulation: app_time_stats: avg=1040.05ms min=1040.05ms max=1040.05ms count=1
+11-29 22:32:09.597  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:09.667  3733  3748 D EGL_emulation: app_time_stats: avg=1032.10ms min=1032.10ms max=1032.10ms count=1
+11-29 22:32:10.638  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:10.710  3733  3748 D EGL_emulation: app_time_stats: avg=1042.75ms min=1042.75ms max=1042.75ms count=1
+11-29 22:32:11.675  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:11.745  3733  3748 D EGL_emulation: app_time_stats: avg=1033.69ms min=1033.69ms max=1033.69ms count=1
+11-29 22:32:12.713  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:12.782  3733  3748 D EGL_emulation: app_time_stats: avg=1036.01ms min=1036.01ms max=1036.01ms count=1
+11-29 22:32:13.751  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:13.819  3733  3748 D EGL_emulation: app_time_stats: avg=1034.22ms min=1034.22ms max=1034.22ms count=1
+11-29 22:32:14.787  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:14.861  3733  3748 D EGL_emulation: app_time_stats: avg=1039.74ms min=1039.74ms max=1039.74ms count=1
+11-29 22:32:15.828  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:15.902  3733  3748 D EGL_emulation: app_time_stats: avg=1027.65ms min=1027.65ms max=1027.65ms count=1
+11-29 22:32:16.866  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:16.946  3733  3748 D EGL_emulation: app_time_stats: avg=1040.98ms min=1040.98ms max=1040.98ms count=1
+11-29 22:32:17.907  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:17.978  3733  3748 D EGL_emulation: app_time_stats: avg=1012.59ms min=1012.59ms max=1012.59ms count=1
+11-29 22:32:18.941  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:19.017  3733  3748 D EGL_emulation: app_time_stats: avg=1029.04ms min=1029.04ms max=1029.04ms count=1
+11-29 22:32:19.976  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:20.051  3733  3748 D EGL_emulation: app_time_stats: avg=1033.16ms min=1033.16ms max=1033.16ms count=1
+11-29 22:32:21.011  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:21.083  3733  3748 D EGL_emulation: app_time_stats: avg=1030.23ms min=1030.23ms max=1030.23ms count=1
+11-29 22:32:22.047  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:22.126  3733  3748 D EGL_emulation: app_time_stats: avg=1040.67ms min=1040.67ms max=1040.67ms count=1
+11-29 22:32:23.089  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:23.169  3733  3748 D EGL_emulation: app_time_stats: avg=1041.78ms min=1041.78ms max=1041.78ms count=1
+11-29 22:32:24.130  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:24.202  3733  3748 D EGL_emulation: app_time_stats: avg=1031.79ms min=1031.79ms max=1031.79ms count=1
+11-29 22:32:25.169  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:25.245  3733  3748 D EGL_emulation: app_time_stats: avg=1041.68ms min=1041.68ms max=1041.68ms count=1
+11-29 22:32:26.207  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:26.287  3733  3748 D EGL_emulation: app_time_stats: avg=1041.21ms min=1041.21ms max=1041.21ms count=1
+11-29 22:32:27.251  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:27.331  3733  3748 D EGL_emulation: app_time_stats: avg=1041.79ms min=1041.79ms max=1041.79ms count=1
+11-29 22:32:28.292  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:28.366  3733  3748 D EGL_emulation: app_time_stats: avg=1032.72ms min=1032.72ms max=1032.72ms count=1
+11-29 22:32:29.334  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:29.411  3733  3748 D EGL_emulation: app_time_stats: avg=1044.47ms min=1044.47ms max=1044.47ms count=1
+11-29 22:32:30.375  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:30.445  3733  3748 D EGL_emulation: app_time_stats: avg=1031.93ms min=1031.93ms max=1031.93ms count=1
+11-29 22:32:31.411  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:31.489  3733  3748 D EGL_emulation: app_time_stats: avg=1042.95ms min=1042.95ms max=1042.95ms count=1
+11-29 22:32:32.452  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:32.531  3733  3748 D EGL_emulation: app_time_stats: avg=1039.93ms min=1039.93ms max=1039.93ms count=1
+11-29 22:32:33.492  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:33.565  3733  3748 D EGL_emulation: app_time_stats: avg=1032.21ms min=1032.21ms max=1032.21ms count=1
+11-29 22:32:34.530  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:34.601  3733  3748 D EGL_emulation: app_time_stats: avg=1034.46ms min=1034.46ms max=1034.46ms count=1
+11-29 22:32:35.568  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:35.645  3733  3748 D EGL_emulation: app_time_stats: avg=1041.98ms min=1041.98ms max=1041.98ms count=1
+11-29 22:32:36.603  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:36.674  3733  3748 D EGL_emulation: app_time_stats: avg=1028.23ms min=1028.23ms max=1028.23ms count=1
+11-29 22:32:37.642  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:37.712  3733  3748 D EGL_emulation: app_time_stats: avg=1037.10ms min=1037.10ms max=1037.10ms count=1
+11-29 22:32:38.679  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:38.755  3733  3748 D EGL_emulation: app_time_stats: avg=1042.48ms min=1042.48ms max=1042.48ms count=1
+11-29 22:32:39.720  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:39.801  3733  3748 D EGL_emulation: app_time_stats: avg=1044.24ms min=1044.24ms max=1044.24ms count=1
+11-29 22:32:40.764  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:40.848  3733  3748 D EGL_emulation: app_time_stats: avg=1046.26ms min=1046.26ms max=1046.26ms count=1
+11-29 22:32:41.803  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:41.883  3733  3748 D EGL_emulation: app_time_stats: avg=1029.70ms min=1029.70ms max=1029.70ms count=1
+11-29 22:32:42.849  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:42.916  3733  3748 D EGL_emulation: app_time_stats: avg=1031.09ms min=1031.09ms max=1031.09ms count=1
+11-29 22:32:43.885  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:43.950  3733  3748 D EGL_emulation: app_time_stats: avg=1032.10ms min=1032.10ms max=1032.10ms count=1
+11-29 22:32:44.923  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:44.999  3733  3748 D EGL_emulation: app_time_stats: avg=1048.55ms min=1048.55ms max=1048.55ms count=1
+11-29 22:32:45.957  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:46.031  3733  3748 D EGL_emulation: app_time_stats: avg=1028.22ms min=1028.22ms max=1028.22ms count=1
+11-29 22:32:46.993  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:47.067  3733  3748 D EGL_emulation: app_time_stats: avg=1033.30ms min=1033.30ms max=1033.30ms count=1
+11-29 22:32:48.035  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:48.107  3733  3748 D EGL_emulation: app_time_stats: avg=1038.17ms min=1038.17ms max=1038.17ms count=1
+11-29 22:32:49.077  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:49.147  3733  3748 D EGL_emulation: app_time_stats: avg=1039.68ms min=1039.68ms max=1039.68ms count=1
+11-29 22:32:50.117  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:50.199  3733  3748 D EGL_emulation: app_time_stats: avg=1051.86ms min=1051.86ms max=1051.86ms count=1
+11-29 22:32:51.160  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:51.233  3733  3748 D EGL_emulation: app_time_stats: avg=1031.86ms min=1031.86ms max=1031.86ms count=1
+11-29 22:32:52.195  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:52.271  3733  3748 D EGL_emulation: app_time_stats: avg=1036.55ms min=1036.55ms max=1036.55ms count=1
+11-29 22:32:53.240  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:53.319  3733  3748 D EGL_emulation: app_time_stats: avg=1045.28ms min=1045.28ms max=1045.28ms count=1
+11-29 22:32:54.279  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:54.353  3733  3748 D EGL_emulation: app_time_stats: avg=1032.14ms min=1032.14ms max=1032.14ms count=1
+11-29 22:32:55.321  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:55.393  3733  3748 D EGL_emulation: app_time_stats: avg=1038.84ms min=1038.84ms max=1038.84ms count=1
+11-29 22:32:56.359  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:56.431  3733  3748 D EGL_emulation: app_time_stats: avg=1036.75ms min=1036.75ms max=1036.75ms count=1
+11-29 22:32:57.395  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:57.472  3733  3748 D EGL_emulation: app_time_stats: avg=1038.57ms min=1038.57ms max=1038.57ms count=1
+11-29 22:32:58.437  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:58.510  3733  3748 D EGL_emulation: app_time_stats: avg=1036.42ms min=1036.42ms max=1036.42ms count=1
+11-29 22:32:59.475  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:32:59.550  3733  3748 D EGL_emulation: app_time_stats: avg=1037.35ms min=1037.35ms max=1037.35ms count=1
+11-29 22:33:00.513  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:33:00.591  3733  3748 D EGL_emulation: app_time_stats: avg=1039.45ms min=1039.45ms max=1039.45ms count=1
+11-29 22:33:01.557  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:33:01.654  3733  3748 D EGL_emulation: app_time_stats: avg=1061.28ms min=1061.28ms max=1061.28ms count=1
+11-29 22:33:02.639  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:33:03.274  3733  3733 I Choreographer: Skipped 37 frames!  The application may be doing too much work on its main thread.
+11-29 22:33:03.494  3733  3748 D EGL_emulation: app_time_stats: avg=1838.62ms min=1838.62ms max=1838.62ms count=1
+11-29 22:33:03.508  3733  3745 I OpenGLRenderer: Davey! duration=835ms; Flags=0, FrameTimelineVsyncId=2546831, IntendedVsync=18863646847618, Vsync=18864263514260, InputEventId=0, HandleInputStart=18864275590149, AnimationStart=18864275599124, PerformTraversalsStart=18864275837390, DrawStart=18864347569610, FrameDeadline=18863663514284, FrameInterval=18864274055596, FrameStartTime=16666666, SyncQueued=18864394981594, SyncStart=18864407566060, IssueDrawCommandsStart=18864426623217, SwapBuffers=18864455253450, FrameCompleted=18864494506767, DequeueBufferDuration=6004, QueueBufferDuration=2042393, GpuCompleted=18864494274245, SwapBuffersCompleted=18864494506767, DisplayPresentTime=0, CommandSubmissionCompleted=18864455253450, 
+11-29 22:33:03.543  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:33:03.618  3733  3733 I WearlessUI: renderState: Stopped
+11-29 22:33:05.304  3733  3733 I WearlessTunnel: service start: enginePresent=true action=com.wearless.app.vpn.START
+11-29 22:33:05.319  3733  3733 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10154; state: ENABLED
+11-29 22:33:05.256  3733  3733 W om.wearless.app: type=1400 audit(0.0:97): avc:  granted  { execute } for  name="mqvpn" dev="dm-38" ino=311910 scontext=u:r:untrusted_app:s0:c154,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c154,c256,c512,c768 tclass=file app=com.wearless.app
+11-29 22:33:05.388  3733  3733 I WearlessTunnel: startTunnel: begin
+11-29 22:33:06.037  3733  3733 I WearlessTunnel: startTunnel: server=wearless-node-test.onrender.com links=[wifi]
+11-29 22:33:06.098  3733  3733 I WearlessBond: start result=true state=Running
+11-29 22:33:06.098  3733  3733 I WearlessTunnel: startTunnel: bonding result=true state=Running
+11-29 22:33:06.040  3733  3733 W om.wearless.app: type=1400 audit(0.0:98): avc:  granted  { execute } for  name="mqvpn" dev="dm-38" ino=311910 scontext=u:r:untrusted_app:s0:c154,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c154,c256,c512,c768 tclass=file app=com.wearless.app
+11-29 22:33:06.230  3733  3733 I WearlessTunnel: startTunnel: TUN establish=true
+11-29 22:33:06.230  3733  3733 I WearlessTunnel: startTunnel: starting userspace data plane fd=104
+11-29 22:33:06.789  3733  3733 I WearlessTunnel: startTunnel: userspace data plane started
+11-29 22:33:06.789  3733  3733 I WearlessTunnel: startWatchdog
+11-29 22:33:06.905  3733  3733 I Choreographer: Skipped 191 frames!  The application may be doing too much work on its main thread.
+11-29 22:33:06.962  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:06.974  3733  3748 D EGL_emulation: app_time_stats: avg=1740.16ms min=296.23ms max=3184.08ms count=2
+11-29 22:33:07.009  3733  3743 I OpenGLRenderer: Davey! duration=3260ms; Flags=0, FrameTimelineVsyncId=2547235, IntendedVsync=18864713514242, Vsync=18867896847448, InputEventId=0, HandleInputStart=18867913316998, AnimationStart=18867913323451, PerformTraversalsStart=18867914655797, DrawStart=18867915167052, FrameDeadline=18864813514238, FrameInterval=18867905488772, FrameStartTime=16666666, SyncQueued=18867922832759, SyncStart=18867927610823, IssueDrawCommandsStart=18867927695433, SwapBuffers=18867952117258, FrameCompleted=18867979040975, DequeueBufferDuration=11246, QueueBufferDuration=4168548, GpuCompleted=18867974665234, SwapBuffersCompleted=18867979040975, DisplayPresentTime=0, CommandSubmissionCompleted=18867952117258, 
+11-29 22:33:07.570  3733  3739 I om.wearless.app: Background concurrent copying GC freed 92593(3370KB) AllocSpace objects, 20(784KB) LOS objects, 49% free, 4096KB/8193KB, paused 56us,14us total 668.476ms
+11-29 22:33:08.191  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:08.361  3733  3748 D EGL_emulation: app_time_stats: avg=460.74ms min=76.61ms max=879.24ms count=3
+11-29 22:33:09.258  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:10.302  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:10.385  3733  3748 D EGL_emulation: app_time_stats: avg=1011.84ms min=972.73ms max=1050.95ms count=2
+11-29 22:33:11.354  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:11.418  3733  3748 D EGL_emulation: app_time_stats: avg=1031.70ms min=1031.70ms max=1031.70ms count=1
+11-29 22:33:12.391  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:12.472  3733  3748 D EGL_emulation: app_time_stats: avg=1051.35ms min=1051.35ms max=1051.35ms count=1
+11-29 22:33:13.440  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:13.511  3733  3748 D EGL_emulation: app_time_stats: avg=1039.05ms min=1039.05ms max=1039.05ms count=1
+11-29 22:33:14.481  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:14.557  3733  3748 D EGL_emulation: app_time_stats: avg=1044.02ms min=1044.02ms max=1044.02ms count=1
+11-29 22:33:15.527  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:15.609  3733  3748 D EGL_emulation: app_time_stats: avg=1050.23ms min=1050.23ms max=1050.23ms count=1
+11-29 22:33:16.573  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:16.648  3733  3748 D EGL_emulation: app_time_stats: avg=1037.33ms min=1037.33ms max=1037.33ms count=1
+11-29 22:33:17.613  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:17.685  3733  3748 D EGL_emulation: app_time_stats: avg=1036.81ms min=1036.81ms max=1036.81ms count=1
+11-29 22:33:18.656  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:18.731  3733  3748 D EGL_emulation: app_time_stats: avg=1044.98ms min=1044.98ms max=1044.98ms count=1
+11-29 22:33:19.696  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:19.779  3733  3748 D EGL_emulation: app_time_stats: avg=1045.65ms min=1045.65ms max=1045.65ms count=1
+11-29 22:33:20.744  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:20.826  3733  3748 D EGL_emulation: app_time_stats: avg=1036.65ms min=1036.65ms max=1036.65ms count=1
+11-29 22:33:21.792  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:21.865  3733  3748 D EGL_emulation: app_time_stats: avg=1037.78ms min=1037.78ms max=1037.78ms count=1
+11-29 22:33:22.836  3733  3733 I WearlessUI: renderState: Running
+11-29 22:33:22.997  3733  3748 D EGL_emulation: app_time_stats: avg=1131.76ms min=1131.76ms max=1131.76ms count=1

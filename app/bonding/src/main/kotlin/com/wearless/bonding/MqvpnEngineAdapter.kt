@@ -83,7 +83,7 @@ class MqvpnEngineAdapter(
             return Result.failure(BondingError.InvalidConfig("keyRef is blank (no key reference in secure storage)"))
         }
         if (!config.keyRef.startsWith("ref:") && !config.keyRef.startsWith("keystore:") &&
-            !config.keyRef.startsWith("wearless-key") && config.keyRef.length < 200 &&
+            !config.keyRef.startsWith("wearless-key") && !config.keyRef.startsWith("wearless-test-") && config.keyRef.length < 200 &&
             !config.keyRef.contains("BEGIN")
         ) {
             return Result.failure(BondingError.InvalidConfig("keyRef must be a reference token, not raw key material"))

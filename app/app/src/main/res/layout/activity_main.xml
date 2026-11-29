@@ -153,6 +153,16 @@
                 android:contentDescription="@string/cd_resource_monitor"
                 android:minHeight="@dimen/touch_target_min"
                 android:text="@string/action_resource_monitor" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/proxyPoolButton"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:contentDescription="@string/proxy_pool_button"
+                android:minHeight="@dimen/touch_target_min"
+                android:text="@string/proxy_pool_button" />
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

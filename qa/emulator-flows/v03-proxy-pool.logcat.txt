@@ -1,0 +1,1253 @@
+--------- beginning of main
+11-29 22:54:07.382  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:07.541  3733  3748 D EGL_emulation: app_time_stats: avg=1123.48ms min=1123.48ms max=1123.48ms count=1
+--------- beginning of system
+11-29 22:54:07.675   522   585 W ActivityTaskManager: Permission Denial: starting Intent { flg=0x10000000 cmp=com.wearless.app/.ProxyPoolActivity } from null (pid=4289, uid=2000) not exported from uid 10154
+11-29 22:54:07.678   522   585 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.wearless.app/.ProxyPoolActivity} with LAUNCH_MULTIPLE from uid 2000 result code=0
+11-29 22:54:07.825   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:08.469  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:08.573  3733  3748 D EGL_emulation: app_time_stats: avg=1028.33ms min=1028.33ms max=1028.33ms count=1
+11-29 22:54:09.553  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:09.625  3733  3748 D EGL_emulation: app_time_stats: avg=1050.21ms min=1050.21ms max=1050.21ms count=1
+11-29 22:54:10.589  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:10.665  3733  3748 D EGL_emulation: app_time_stats: avg=1038.87ms min=1038.87ms max=1038.87ms count=1
+11-29 22:54:10.833   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+--------- beginning of kernel
+11-29 22:54:11.090     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+11-29 22:54:11.635  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:11.716  3733  3748 D EGL_emulation: app_time_stats: avg=1049.57ms min=1049.57ms max=1049.57ms count=1
+11-29 22:54:12.683  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:12.770  3733  3748 D EGL_emulation: app_time_stats: avg=1053.35ms min=1053.35ms max=1053.35ms count=1
+11-29 22:54:13.737  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:13.997  3733  3748 D EGL_emulation: app_time_stats: avg=1226.24ms min=1226.24ms max=1226.24ms count=1
+11-29 22:54:14.971  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:15.063  3733  3748 D EGL_emulation: app_time_stats: avg=1064.70ms min=1064.70ms max=1064.70ms count=1
+11-29 22:54:16.055  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:16.131  3733  3748 D EGL_emulation: app_time_stats: avg=1020.37ms min=1020.37ms max=1020.37ms count=1
+11-29 22:54:16.938   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:17.096  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:17.174  3733  3748 D EGL_emulation: app_time_stats: avg=1041.39ms min=1041.39ms max=1041.39ms count=1
+11-29 22:54:18.144  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:18.225  3733  3748 D EGL_emulation: app_time_stats: avg=1050.92ms min=1050.92ms max=1050.92ms count=1
+11-29 22:54:19.191  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:19.274  3733  3748 D EGL_emulation: app_time_stats: avg=1047.48ms min=1047.48ms max=1047.48ms count=1
+11-29 22:54:19.945   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:19.992     0     0 I clocksource: timekeeping watchdog on CPU0: hpet wd-wd read-back delay of 196500ns
+11-29 22:54:20.012     0     0 I clocksource: wd-tsc-wd read-back delay of 214600ns, clock-skew test skipped!
+11-29 22:54:20.242  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:20.327  3733  3748 D EGL_emulation: app_time_stats: avg=1051.85ms min=1051.85ms max=1051.85ms count=1
+11-29 22:54:21.293  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:21.493  3733  3748 D EGL_emulation: app_time_stats: avg=1164.08ms min=1164.08ms max=1164.08ms count=1
+11-29 22:54:21.709  3733  3739 I om.wearless.app: Background concurrent copying GC freed 125112(4384KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 4498KB/8997KB, paused 71us,15us total 339.037ms
+11-29 22:54:22.275  4294  4294 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-29 22:54:22.330  4294  4294 I AndroidRuntime: Using default boot image
+11-29 22:54:22.335  4294  4294 I AndroidRuntime: Leaving lock profiling enabled
+11-29 22:54:22.365  4294  4294 I app_process: Core platform API reporting enabled, enforcing=false
+11-29 22:54:22.368  4294  4294 I app_process: Using CollectorTypeCC GC.
+11-29 22:54:22.395  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:22.558  3733  3748 D EGL_emulation: app_time_stats: avg=1063.49ms min=1063.49ms max=1063.49ms count=1
+11-29 22:54:22.952   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:23.487  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:23.631  3733  3748 D EGL_emulation: app_time_stats: avg=1071.23ms min=1071.23ms max=1071.23ms count=1
+11-29 22:54:23.786  4294  4294 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-29 22:54:23.881  4294  4294 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-29 22:54:23.885  4294  4294 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-29 22:54:23.946  4294  4294 W app_process: Unexpected CPU variant for x86: x86_64.
+11-29 22:54:23.946  4294  4294 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-29 22:54:23.970  4294  4294 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-29 22:54:23.977  4294  4294 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-29 22:54:24.183  4294  4294 W libc    : Access denied finding property "ro.product.name_for_attestation"
+11-29 22:54:24.185  4294  4294 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+11-29 22:54:24.185  4294  4294 W libc    : Access denied finding property "ro.product.model_for_attestation"
+11-29 22:54:24.194  4294  4294 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-29 22:54:24.218  4294  4294 D UiAutomationConnection: Created on user UserHandle{0}
+11-29 22:54:24.218  4294  4294 I UiAutomation: Initialized for user 0 on display 0
+11-29 22:54:24.218  4294  4294 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-29 22:54:24.229   522   585 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-29 22:54:24.230   522   585 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-29 22:54:24.132  4294  4294 W main    : type=1400 audit(0.0:102): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:54:24.374   522   585 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:54:24.380  4294  4307 V UiAutomation: Init UiAutomation@b9260b5[id=25, displayId=0, flags=0]
+11-29 22:54:24.180  4294  4294 W main    : type=1400 audit(0.0:103): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:54:24.453   522   585 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:54:24.180  4294  4294 W main    : type=1400 audit(0.0:104): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:54:24.572  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:24.618   522   522 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-29 22:54:24.724  3733  3748 D EGL_emulation: app_time_stats: avg=1090.43ms min=1090.43ms max=1090.43ms count=1
+11-29 22:54:25.672  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:25.751  3733  3748 D EGL_emulation: app_time_stats: avg=1025.78ms min=1025.78ms max=1025.78ms count=1
+11-29 22:54:25.958   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:26.714  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:26.800  3733  3748 D EGL_emulation: app_time_stats: avg=1047.86ms min=1047.86ms max=1047.86ms count=1
+11-29 22:54:27.765  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:27.851  3733  3748 D EGL_emulation: app_time_stats: avg=1049.62ms min=1049.62ms max=1049.62ms count=1
+11-29 22:54:28.815  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:28.898  3733  3748 D EGL_emulation: app_time_stats: avg=1045.41ms min=1045.41ms max=1045.41ms count=1
+11-29 22:54:29.863  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:29.935  3733  3748 D EGL_emulation: app_time_stats: avg=1033.91ms min=1033.91ms max=1033.91ms count=1
+11-29 22:54:30.909  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:30.980  3733  3748 D EGL_emulation: app_time_stats: avg=1044.98ms min=1044.98ms max=1044.98ms count=1
+11-29 22:54:31.951  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:31.966   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:32.043  3733  3748 D EGL_emulation: app_time_stats: avg=1062.57ms min=1062.57ms max=1062.57ms count=1
+11-29 22:54:33.009  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:33.065  3733  3748 D EGL_emulation: app_time_stats: avg=1020.29ms min=1020.29ms max=1020.29ms count=1
+11-29 22:54:34.039  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:34.119  3733  3748 D EGL_emulation: app_time_stats: avg=1052.69ms min=1052.69ms max=1052.69ms count=1
+11-29 22:54:34.335   522   595 W CpuMonitorService: Current CPU frequency (2400208) is greater than maximum CPU frequency (2) for policy ID (0). Skipping CPU frequency policy
+11-29 22:54:34.973   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:35.084  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:35.192   522   849 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:54:35.198   522   849 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-29 22:54:35.246   522   522 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-29 22:54:35.296  4294  4294 D AndroidRuntime: Shutting down VM
+11-29 22:54:35.381  3733  3748 D EGL_emulation: app_time_stats: avg=1260.68ms min=1260.68ms max=1260.68ms count=1
+11-29 22:54:36.159  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:36.707  4308  4308 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-29 22:54:36.794  1111  4275 W MediaProvider: isAppCloneUserPair for user 0: false
+11-29 22:54:36.841  4308  4308 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-29 22:54:37.101     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-29 22:54:37.173   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-29 22:54:37.174  4308  4310 I Gralloc4: mapper 4.x is not supported
+11-29 22:54:37.247  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:37.417  3733  3748 D EGL_emulation: app_time_stats: avg=1017.52ms min=929.29ms max=1105.76ms count=2
+11-29 22:54:37.551   522  1216 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-29 22:54:37.576   522  1216 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-29 22:54:37.658   522   539 I ActivityManager: Broadcast completed: result=0
+11-29 22:54:37.706  1111  1801 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:54:37.806  1111  1801 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:54:37.981   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:38.167  1111  4010 I MediaProvider: Deleted 0 1 0 0 0 0 0 items on external_primary due to com.android.shell
+11-29 22:54:38.410  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:38.484  3733  3748 D EGL_emulation: app_time_stats: avg=1065.85ms min=1065.85ms max=1065.85ms count=1
+11-29 22:54:39.453  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:39.549  3733  3748 D EGL_emulation: app_time_stats: avg=1063.36ms min=1063.36ms max=1063.36ms count=1
+11-29 22:54:40.515  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:40.604  3733  3748 D EGL_emulation: app_time_stats: avg=1054.06ms min=1054.06ms max=1054.06ms count=1
+11-29 22:54:40.983   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:41.576  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:41.663  3733  3748 D EGL_emulation: app_time_stats: avg=1057.24ms min=1057.24ms max=1057.24ms count=1
+11-29 22:54:42.634  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:42.715  3733  3748 D EGL_emulation: app_time_stats: avg=1040.55ms min=1040.55ms max=1040.55ms count=1
+11-29 22:54:43.197  1111  1268 D PickerSyncController: syncAllMedia
+11-29 22:54:43.197  1111  1268 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-29 22:54:43.197  1111  1268 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-29 22:54:43.209  1111  1268 D PickerSyncController:    Latest ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/266
+11-29 22:54:43.210  1111  1268 D PickerSyncController:    Cached ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/255
+11-29 22:54:43.210  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=255, latest=Bundle[{last_media_sync_generation=266, media_collection_id=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary}]}
+11-29 22:54:43.211  1111  1268 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:54:43.221  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=255}]. Result count: 0. Cursor count: 0
+11-29 22:54:43.221  1111  1268 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:54:43.224  1111  1268 W PickerDbFacade: Unable to promote cloud media with localId: 1000000068
+11-29 22:54:43.224  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=255}]. Result count: 0. Cursor count: 1
+11-29 22:54:43.225  1111  1268 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-29 22:54:43.225  1111  1268 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-29 22:54:43.225  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-29 22:54:43.225  1111  1268 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-29 22:54:43.226  1111  1268 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-29 22:54:43.226  1111  1268 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-29 22:54:43.226  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-29 22:54:43.227  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-29 22:54:43.227  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-29 22:54:43.228  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-29 22:54:43.681  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:43.779  3733  3748 D EGL_emulation: app_time_stats: avg=1061.43ms min=1061.43ms max=1061.43ms count=1
+11-29 22:54:44.731  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:44.798  3733  3748 D EGL_emulation: app_time_stats: avg=1000.99ms min=1000.99ms max=1000.99ms count=1
+11-29 22:54:45.769  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:45.855  3733  3748 D EGL_emulation: app_time_stats: avg=1056.08ms min=1056.08ms max=1056.08ms count=1
+11-29 22:54:46.823  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:46.898  3733  3748 D EGL_emulation: app_time_stats: avg=1040.72ms min=1040.72ms max=1040.72ms count=1
+11-29 22:54:46.991   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:47.864  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:47.937  3733  3748 D EGL_emulation: app_time_stats: avg=1037.53ms min=1037.53ms max=1037.53ms count=1
+11-29 22:54:48.902  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:48.995  3733  3748 D EGL_emulation: app_time_stats: avg=1057.39ms min=1057.39ms max=1057.39ms count=1
+11-29 22:54:49.954  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:49.994   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:50.039  3733  3748 D EGL_emulation: app_time_stats: avg=1042.75ms min=1042.75ms max=1042.75ms count=1
+11-29 22:54:51.003  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:51.095  3733  3748 D EGL_emulation: app_time_stats: avg=1054.20ms min=1054.20ms max=1054.20ms count=1
+11-29 22:54:52.055  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:52.134  3733  3748 D EGL_emulation: app_time_stats: avg=1038.41ms min=1038.41ms max=1038.41ms count=1
+11-29 22:54:52.999   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:53.100  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:53.187  3733  3748 D EGL_emulation: app_time_stats: avg=1051.19ms min=1051.19ms max=1051.19ms count=1
+11-29 22:54:54.159  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:54.251  3733  3748 D EGL_emulation: app_time_stats: avg=1062.12ms min=1062.12ms max=1062.12ms count=1
+11-29 22:54:55.218  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:55.301  3733  3748 D EGL_emulation: app_time_stats: avg=1047.90ms min=1047.90ms max=1047.90ms count=1
+11-29 22:54:56.005   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:54:56.272  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:56.363  3733  3748 D EGL_emulation: app_time_stats: avg=1062.01ms min=1062.01ms max=1062.01ms count=1
+11-29 22:54:57.327  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:57.433  3733  3748 D EGL_emulation: app_time_stats: avg=1057.63ms min=1057.63ms max=1057.63ms count=1
+11-29 22:54:58.391  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:58.480  3733  3748 D EGL_emulation: app_time_stats: avg=1045.39ms min=1045.39ms max=1045.39ms count=1
+11-29 22:54:59.449  3733  3733 I WearlessUI: renderState: Running
+11-29 22:54:59.547  3733  3748 D EGL_emulation: app_time_stats: avg=1052.17ms min=1052.17ms max=1052.17ms count=1
+11-29 22:55:00.049   723   808 D EGL_emulation: app_time_stats: avg=59988.93ms min=59988.93ms max=59988.93ms count=1
+11-29 22:55:00.509  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:00.609  3733  3748 D EGL_emulation: app_time_stats: avg=1060.25ms min=1060.25ms max=1060.25ms count=1
+11-29 22:55:01.576  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:01.651  3733  3748 D EGL_emulation: app_time_stats: avg=1040.82ms min=1040.82ms max=1040.82ms count=1
+11-29 22:55:02.017   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:02.619  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:02.702  3733  3748 D EGL_emulation: app_time_stats: avg=1050.18ms min=1050.18ms max=1050.18ms count=1
+11-29 22:55:03.699  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:03.774  3733  3748 D EGL_emulation: app_time_stats: avg=1070.16ms min=1070.16ms max=1070.16ms count=1
+11-29 22:55:04.741  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:04.831  3733  3748 D EGL_emulation: app_time_stats: avg=1055.96ms min=1055.96ms max=1055.96ms count=1
+11-29 22:55:05.024   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:05.797  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:05.869  3733  3748 D EGL_emulation: app_time_stats: avg=1036.60ms min=1036.60ms max=1036.60ms count=1
+11-29 22:55:06.838  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:06.922  3733  3748 D EGL_emulation: app_time_stats: avg=1050.94ms min=1050.94ms max=1050.94ms count=1
+11-29 22:55:07.889  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:07.964  3733  3748 D EGL_emulation: app_time_stats: avg=1040.90ms min=1040.90ms max=1040.90ms count=1
+11-29 22:55:08.026   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:08.937  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:09.003  3733  3748 D EGL_emulation: app_time_stats: avg=1038.42ms min=1038.42ms max=1038.42ms count=1
+11-29 22:55:09.977  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:10.070  3733  3748 D EGL_emulation: app_time_stats: avg=1066.70ms min=1066.70ms max=1066.70ms count=1
+11-29 22:55:11.032   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:11.039  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:11.154  3733  3748 D EGL_emulation: app_time_stats: avg=1082.68ms min=1082.68ms max=1082.68ms count=1
+11-29 22:55:11.090     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+11-29 22:55:12.089  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:12.178  3733  3748 D EGL_emulation: app_time_stats: avg=1021.52ms min=1021.52ms max=1021.52ms count=1
+11-29 22:55:13.145  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:13.226  3733  3748 D EGL_emulation: app_time_stats: avg=1036.40ms min=1036.40ms max=1036.40ms count=1
+11-29 22:55:13.370   522   535 D WifiNl80211Manager: Scan result ready event
+11-29 22:55:13.373   522   535 D WifiNative: Scan result ready event
+11-29 22:55:14.193  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:14.269  3733  3748 D EGL_emulation: app_time_stats: avg=1038.79ms min=1038.79ms max=1038.79ms count=1
+11-29 22:55:15.241  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:15.314  3733  3748 D EGL_emulation: app_time_stats: avg=1044.48ms min=1044.48ms max=1044.48ms count=1
+11-29 22:55:16.280  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:16.365  3733  3748 D EGL_emulation: app_time_stats: avg=1048.92ms min=1048.92ms max=1048.92ms count=1
+11-29 22:55:17.042   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:17.336  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:17.430  3733  3748 D EGL_emulation: app_time_stats: avg=1060.13ms min=1060.13ms max=1060.13ms count=1
+11-29 22:55:17.954   522   535 W ActivityTaskManager: callingPackage for (uid=2000, pid=4320) has no WPC
+11-29 22:55:18.005   723  1217 D KeyguardService: setOccluded(false)
+11-29 22:55:18.007   723  1217 D KeyguardViewMediator: setOccluded(false)
+11-29 22:55:18.010   723   723 D KeyguardViewMediator: handleSetOccluded(false)
+11-29 22:55:18.029   723   757 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.wearless.app/com.wearless.app.MainActivity}
+11-29 22:55:18.033   522   535 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.wearless.app/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+11-29 22:55:18.388  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:18.481  3733  3748 D EGL_emulation: app_time_stats: avg=1047.83ms min=1047.83ms max=1047.83ms count=1
+11-29 22:55:19.479  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:19.577  3733  3748 D EGL_emulation: app_time_stats: avg=363.73ms min=27.71ms max=964.75ms count=3
+11-29 22:55:19.675  3733  4061 E GoLog   : s_glBindAttribLocation: bind attrib 0 name position
+11-29 22:55:19.678  3733  4061 E GoLog   : s_glBindAttribLocation: bind attrib 1 name color
+11-29 22:55:19.680  3733  4061 E GoLog   : s_glBindAttribLocation: bind attrib 2 name localCoord
+11-29 22:55:20.047   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:20.537  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:20.625  3733  3748 D EGL_emulation: app_time_stats: avg=116.13ms min=20.40ms max=547.39ms count=9
+11-29 22:55:21.521  4330  4330 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-29 22:55:21.537  4330  4330 I AndroidRuntime: Using default boot image
+11-29 22:55:21.539  4330  4330 I AndroidRuntime: Leaving lock profiling enabled
+11-29 22:55:21.545  4330  4330 I app_process: Core platform API reporting enabled, enforcing=false
+11-29 22:55:21.547  4330  4330 I app_process: Using CollectorTypeCC GC.
+11-29 22:55:21.591  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:21.725  3733  3748 D EGL_emulation: app_time_stats: avg=1096.22ms min=1096.22ms max=1096.22ms count=1
+11-29 22:55:21.918  4330  4330 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-29 22:55:21.950  4330  4330 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-29 22:55:21.951  4330  4330 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-29 22:55:21.975  4330  4330 W app_process: Unexpected CPU variant for x86: x86_64.
+11-29 22:55:21.975  4330  4330 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-29 22:55:21.983  4330  4330 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-29 22:55:21.986  4330  4330 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-29 22:55:22.077  4330  4330 W libc    : Access denied finding property "ro.product.name_for_attestation"
+11-29 22:55:22.077  4330  4330 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+11-29 22:55:22.078  4330  4330 W libc    : Access denied finding property "ro.product.model_for_attestation"
+11-29 22:55:22.082  4330  4330 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-29 22:55:22.090  4330  4330 D UiAutomationConnection: Created on user UserHandle{0}
+11-29 22:55:22.028  4330  4330 W main    : type=1400 audit(0.0:105): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:55:22.090  4330  4330 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-29 22:55:22.091   522   535 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-29 22:55:22.092   522   535 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-29 22:55:22.109   522   535 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:55:22.110  4330  4342 V UiAutomation: Init UiAutomation@70bf6e8[id=26, displayId=0, flags=0]
+11-29 22:55:22.161   522   522 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-29 22:55:22.165   522  3536 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:55:22.072  4330  4330 W main    : type=1400 audit(0.0:106): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:55:22.072  4330  4330 W main    : type=1400 audit(0.0:107): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:55:22.661  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:22.749  3733  3748 D EGL_emulation: app_time_stats: avg=1023.69ms min=1023.69ms max=1023.69ms count=1
+11-29 22:55:23.051   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:23.717  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:23.809  3733  3748 D EGL_emulation: app_time_stats: avg=1056.76ms min=1056.76ms max=1056.76ms count=1
+11-29 22:55:24.771  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:24.853  3733  3748 D EGL_emulation: app_time_stats: avg=1043.24ms min=1043.24ms max=1043.24ms count=1
+11-29 22:55:25.812  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:25.895  3733  3748 D EGL_emulation: app_time_stats: avg=1040.24ms min=1040.24ms max=1040.24ms count=1
+11-29 22:55:26.058   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:26.861  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:26.945  3733  3748 D EGL_emulation: app_time_stats: avg=1049.13ms min=1049.13ms max=1049.13ms count=1
+11-29 22:55:27.915  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:27.995  3733  3748 D EGL_emulation: app_time_stats: avg=1048.67ms min=1048.67ms max=1048.67ms count=1
+11-29 22:55:28.957  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:29.048  3733  3748 D EGL_emulation: app_time_stats: avg=1037.69ms min=1037.69ms max=1037.69ms count=1
+11-29 22:55:30.012  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:30.101  3733  3748 D EGL_emulation: app_time_stats: avg=1050.73ms min=1050.73ms max=1050.73ms count=1
+11-29 22:55:31.066  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:31.145  3733  3748 D EGL_emulation: app_time_stats: avg=1043.81ms min=1043.81ms max=1043.81ms count=1
+11-29 22:55:32.087   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:32.114  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:32.171   522  3536 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:55:32.173   522  3536 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-29 22:55:32.210   522   522 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-29 22:55:32.213  4330  4330 D AndroidRuntime: Shutting down VM
+11-29 22:55:32.279  3733  3748 D EGL_emulation: app_time_stats: avg=1133.19ms min=1133.19ms max=1133.19ms count=1
+11-29 22:55:33.178  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:34.230  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:34.324  3733  3748 D EGL_emulation: app_time_stats: avg=1022.75ms min=982.87ms max=1062.64ms count=2
+11-29 22:55:34.434   522   595 W CpuMonitorService: Current CPU frequency (2400085) is greater than maximum CPU frequency (2) for policy ID (0). Skipping CPU frequency policy
+11-29 22:55:35.092   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:35.276  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:35.359  3733  3748 D EGL_emulation: app_time_stats: avg=1033.62ms min=1033.62ms max=1033.62ms count=1
+11-29 22:55:36.333  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:36.419  3733  3748 D EGL_emulation: app_time_stats: avg=1059.10ms min=1059.10ms max=1059.10ms count=1
+11-29 22:55:37.389  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:37.482  3733  3748 D EGL_emulation: app_time_stats: avg=1060.76ms min=1060.76ms max=1060.76ms count=1
+11-29 22:55:38.095   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:38.451  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:38.546  3733  3748 D EGL_emulation: app_time_stats: avg=1063.31ms min=1063.31ms max=1063.31ms count=1
+11-29 22:55:38.587  3733  3739 I om.wearless.app: Background young concurrent copying GC freed 96572(3551KB) AllocSpace objects, 0(0B) LOS objects, 40% free, 5378KB/8997KB, paused 66us,22us total 100.728ms
+11-29 22:55:39.506  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:39.599  3733  3748 D EGL_emulation: app_time_stats: avg=1036.68ms min=1036.68ms max=1036.68ms count=1
+11-29 22:55:40.567  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:40.662  3733  3748 D EGL_emulation: app_time_stats: avg=1058.08ms min=1058.08ms max=1058.08ms count=1
+11-29 22:55:41.101   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:41.629  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:41.723  3733  3748 D EGL_emulation: app_time_stats: avg=1059.94ms min=1059.94ms max=1059.94ms count=1
+11-29 22:55:42.678  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:42.753  3733  3748 D EGL_emulation: app_time_stats: avg=1028.25ms min=1028.25ms max=1028.25ms count=1
+11-29 22:55:43.725  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:43.810  3733  3748 D EGL_emulation: app_time_stats: avg=1056.65ms min=1056.65ms max=1056.65ms count=1
+11-29 22:55:44.777  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:44.873  3733  3748 D EGL_emulation: app_time_stats: avg=1061.31ms min=1061.31ms max=1061.31ms count=1
+11-29 22:55:45.837  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:45.907  3733  3748 D EGL_emulation: app_time_stats: avg=1033.23ms min=1033.23ms max=1033.23ms count=1
+11-29 22:55:46.877  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:46.982  3733  3748 D EGL_emulation: app_time_stats: avg=1072.74ms min=1072.74ms max=1072.74ms count=1
+11-29 22:55:47.113   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:47.944  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:48.049  3733  3748 D EGL_emulation: app_time_stats: avg=1065.60ms min=1065.60ms max=1065.60ms count=1
+11-29 22:55:49.010  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:49.086  3733  3748 D EGL_emulation: app_time_stats: avg=1036.17ms min=1036.17ms max=1036.17ms count=1
+11-29 22:55:50.059  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:50.114   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:50.157  3733  3748 D EGL_emulation: app_time_stats: avg=1069.96ms min=1069.96ms max=1069.96ms count=1
+11-29 22:55:51.114  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:51.205  3733  3748 D EGL_emulation: app_time_stats: avg=1046.32ms min=1046.32ms max=1046.32ms count=1
+11-29 22:55:52.174  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:52.266  3733  3748 D EGL_emulation: app_time_stats: avg=1059.71ms min=1059.71ms max=1059.71ms count=1
+11-29 22:55:53.121   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:53.216  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:53.307  3733  3748 D EGL_emulation: app_time_stats: avg=1039.06ms min=1039.06ms max=1039.06ms count=1
+11-29 22:55:54.270  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:54.361  3733  3748 D EGL_emulation: app_time_stats: avg=1050.99ms min=1050.99ms max=1050.99ms count=1
+11-29 22:55:55.320  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:55.469  3733  3748 D EGL_emulation: app_time_stats: avg=1107.75ms min=1107.75ms max=1107.75ms count=1
+11-29 22:55:55.477  4344  4344 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-29 22:55:55.495  1111  3973 W MediaProvider: isAppCloneUserPair for user 0: false
+11-29 22:55:55.506  4344  4344 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-29 22:55:55.558   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-29 22:55:55.502     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-29 22:55:55.560  4344  4346 I Gralloc4: mapper 4.x is not supported
+11-29 22:55:55.766   522  3536 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-29 22:55:55.775   522  3536 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-29 22:55:55.785   522   539 I ActivityManager: Broadcast completed: result=0
+11-29 22:55:55.799  1111  1801 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:55:55.850  1111  1801 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:55:56.127   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:55:56.298  1111  3973 I MediaProvider: Deleted 0 1 0 0 0 0 0 items on external_primary due to com.android.shell
+11-29 22:55:56.393  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:56.486  3733  3748 D EGL_emulation: app_time_stats: avg=1016.15ms min=1016.15ms max=1016.15ms count=1
+11-29 22:55:57.436  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:57.519  3733  3748 D EGL_emulation: app_time_stats: avg=1032.05ms min=1032.05ms max=1032.05ms count=1
+11-29 22:55:58.478  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:58.557  3733  3748 D EGL_emulation: app_time_stats: avg=1035.42ms min=1035.42ms max=1035.42ms count=1
+11-29 22:55:59.522  3733  3733 I WearlessUI: renderState: Running
+11-29 22:55:59.599  3733  3748 D EGL_emulation: app_time_stats: avg=1040.72ms min=1040.72ms max=1040.72ms count=1
+11-29 22:56:00.049   723   808 D EGL_emulation: app_time_stats: avg=59997.83ms min=59997.83ms max=59997.83ms count=1
+11-29 22:56:00.567  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:00.667  3733  3748 D EGL_emulation: app_time_stats: avg=1066.26ms min=1066.26ms max=1066.26ms count=1
+11-29 22:56:01.330  1111  1268 D PickerSyncController: syncAllMedia
+11-29 22:56:01.330  1111  1268 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-29 22:56:01.330  1111  1268 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-29 22:56:01.339  1111  1268 D PickerSyncController:    Latest ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/277
+11-29 22:56:01.339  1111  1268 D PickerSyncController:    Cached ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/266
+11-29 22:56:01.339  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=266, latest=Bundle[{last_media_sync_generation=277, media_collection_id=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary}]}
+11-29 22:56:01.339  1111  1268 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:56:01.342  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=266}]. Result count: 0. Cursor count: 0
+11-29 22:56:01.342  1111  1268 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:56:01.343  1111  1268 W PickerDbFacade: Unable to promote cloud media with localId: 1000000069
+11-29 22:56:01.343  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=266}]. Result count: 0. Cursor count: 1
+11-29 22:56:01.344  1111  1268 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-29 22:56:01.344  1111  1268 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-29 22:56:01.344  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-29 22:56:01.344  1111  1268 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-29 22:56:01.345  1111  1268 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-29 22:56:01.345  1111  1268 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-29 22:56:01.345  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-29 22:56:01.345  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-29 22:56:01.345  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-29 22:56:01.345  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-29 22:56:01.617  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:01.700  3733  3748 D EGL_emulation: app_time_stats: avg=1030.94ms min=1030.94ms max=1030.94ms count=1
+11-29 22:56:02.134   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:02.661  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:02.750  3733  3748 D EGL_emulation: app_time_stats: avg=1049.59ms min=1049.59ms max=1049.59ms count=1
+11-29 22:56:03.708  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:03.790  3733  3748 D EGL_emulation: app_time_stats: avg=1037.38ms min=1037.38ms max=1037.38ms count=1
+11-29 22:56:04.750  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:04.831  3733  3748 D EGL_emulation: app_time_stats: avg=1040.31ms min=1040.31ms max=1040.31ms count=1
+11-29 22:56:05.140   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:05.795  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:05.885  3733  3748 D EGL_emulation: app_time_stats: avg=1053.63ms min=1053.63ms max=1053.63ms count=1
+11-29 22:56:06.847  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:06.938  3733  3748 D EGL_emulation: app_time_stats: avg=1050.60ms min=1050.60ms max=1050.60ms count=1
+11-29 22:56:07.904  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:07.981  3733  3748 D EGL_emulation: app_time_stats: avg=1043.10ms min=1043.10ms max=1043.10ms count=1
+11-29 22:56:08.146   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:08.946  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:09.034  3733  3748 D EGL_emulation: app_time_stats: avg=1050.61ms min=1050.61ms max=1050.61ms count=1
+11-29 22:56:10.000  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:10.082  3733  3748 D EGL_emulation: app_time_stats: avg=1047.80ms min=1047.80ms max=1047.80ms count=1
+11-29 22:56:11.044  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:11.164   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:11.168  3733  3748 D EGL_emulation: app_time_stats: avg=1084.42ms min=1084.42ms max=1084.42ms count=1
+11-29 22:56:11.094     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+11-29 22:56:12.097  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:12.182  3733  3748 D EGL_emulation: app_time_stats: avg=1012.87ms min=1012.87ms max=1012.87ms count=1
+11-29 22:56:13.142  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:13.297  3733  3748 D EGL_emulation: app_time_stats: avg=1113.65ms min=1113.65ms max=1113.65ms count=1
+11-29 22:56:13.345  4356  4356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-29 22:56:13.365  4356  4356 I AndroidRuntime: Using default boot image
+11-29 22:56:13.367  4356  4356 I AndroidRuntime: Leaving lock profiling enabled
+11-29 22:56:13.374  4356  4356 I app_process: Core platform API reporting enabled, enforcing=false
+11-29 22:56:13.375  4356  4356 I app_process: Using CollectorTypeCC GC.
+11-29 22:56:13.615  4356  4356 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-29 22:56:13.652  4356  4356 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-29 22:56:13.654  4356  4356 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-29 22:56:13.674  4356  4356 W app_process: Unexpected CPU variant for x86: x86_64.
+11-29 22:56:13.674  4356  4356 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-29 22:56:13.683  4356  4356 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-29 22:56:13.686  4356  4356 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-29 22:56:13.789  4356  4356 W libc    : Access denied finding property "ro.product.name_for_attestation"
+11-29 22:56:13.790  4356  4356 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+11-29 22:56:13.790  4356  4356 W libc    : Access denied finding property "ro.product.model_for_attestation"
+11-29 22:56:13.793  4356  4356 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-29 22:56:13.799  4356  4356 D UiAutomationConnection: Created on user UserHandle{0}
+11-29 22:56:13.799  4356  4356 I UiAutomation: Initialized for user 0 on display 0
+11-29 22:56:13.799  4356  4356 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-29 22:56:13.802   522   535 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-29 22:56:13.802   522   535 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-29 22:56:13.810   522   535 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:56:13.811  4356  4368 V UiAutomation: Init UiAutomation@13543c[id=27, displayId=0, flags=0]
+11-29 22:56:13.846   522   522 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-29 22:56:13.862   522  1216 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:56:13.728  4356  4356 W main    : type=1400 audit(0.0:108): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:56:13.784  4356  4356 W main    : type=1400 audit(0.0:109): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:56:13.784  4356  4356 W main    : type=1400 audit(0.0:110): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:56:14.228  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:14.302  3733  3748 D EGL_emulation: app_time_stats: avg=1003.95ms min=1003.95ms max=1003.95ms count=1
+11-29 22:56:15.269  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:15.347  3733  3748 D EGL_emulation: app_time_stats: avg=1044.20ms min=1044.20ms max=1044.20ms count=1
+11-29 22:56:16.309  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:16.393  3733  3748 D EGL_emulation: app_time_stats: avg=1044.17ms min=1044.17ms max=1044.17ms count=1
+11-29 22:56:17.177   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:17.361  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:17.457  3733  3748 D EGL_emulation: app_time_stats: avg=1063.23ms min=1063.23ms max=1063.23ms count=1
+11-29 22:56:18.420  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:18.526  3733  3748 D EGL_emulation: app_time_stats: avg=1067.49ms min=1067.49ms max=1067.49ms count=1
+11-29 22:56:19.491  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:19.605  3733  3748 D EGL_emulation: app_time_stats: avg=1078.77ms min=1078.77ms max=1078.77ms count=1
+11-29 22:56:20.182   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:20.568  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:20.651  3733  3748 D EGL_emulation: app_time_stats: avg=1043.99ms min=1043.99ms max=1043.99ms count=1
+11-29 22:56:21.611  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:21.721  3733  3748 D EGL_emulation: app_time_stats: avg=1067.61ms min=1067.61ms max=1067.61ms count=1
+11-29 22:56:22.684  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:22.766  3733  3748 D EGL_emulation: app_time_stats: avg=1043.33ms min=1043.33ms max=1043.33ms count=1
+11-29 22:56:23.189   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:23.737  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:23.827  3733  3748 D EGL_emulation: app_time_stats: avg=1059.98ms min=1059.98ms max=1059.98ms count=1
+11-29 22:56:23.902   522   535 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:56:23.902   522   535 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-29 22:56:23.936   522   522 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-29 22:56:23.937  4356  4356 D AndroidRuntime: Shutting down VM
+11-29 22:56:24.789  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:24.909  3733  3748 D EGL_emulation: app_time_stats: avg=1080.41ms min=1080.41ms max=1080.41ms count=1
+11-29 22:56:25.870  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:25.957  3733  3748 D EGL_emulation: app_time_stats: avg=1046.88ms min=1046.88ms max=1046.88ms count=1
+11-29 22:56:26.195   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:26.918  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:26.979  3733  3748 D EGL_emulation: app_time_stats: avg=1019.81ms min=1019.81ms max=1019.81ms count=1
+11-29 22:56:27.951  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:28.034  3733  3748 D EGL_emulation: app_time_stats: avg=1054.61ms min=1054.61ms max=1054.61ms count=1
+11-29 22:56:29.002  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:29.091  3733  3748 D EGL_emulation: app_time_stats: avg=1056.27ms min=1056.27ms max=1056.27ms count=1
+11-29 22:56:30.059  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:30.134  3733  3748 D EGL_emulation: app_time_stats: avg=1041.67ms min=1041.67ms max=1041.67ms count=1
+11-29 22:56:31.101  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:31.187  3733  3748 D EGL_emulation: app_time_stats: avg=1051.62ms min=1051.62ms max=1051.62ms count=1
+11-29 22:56:32.158  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:32.209   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:32.256  3733  3748 D EGL_emulation: app_time_stats: avg=1067.19ms min=1067.19ms max=1067.19ms count=1
+11-29 22:56:33.218  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:33.307  3733  3748 D EGL_emulation: app_time_stats: avg=1049.20ms min=1049.20ms max=1049.20ms count=1
+11-29 22:56:34.277  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:34.358  3733  3748 D EGL_emulation: app_time_stats: avg=1049.97ms min=1049.97ms max=1049.97ms count=1
+11-29 22:56:34.535   522   595 W CpuMonitorService: Current CPU frequency (2399205) is greater than maximum CPU frequency (2) for policy ID (0). Skipping CPU frequency policy
+11-29 22:56:35.211   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:35.324  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:35.403  3733  3748 D EGL_emulation: app_time_stats: avg=1042.63ms min=1042.63ms max=1042.63ms count=1
+11-29 22:56:36.373  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:36.450  3733  3748 D EGL_emulation: app_time_stats: avg=1046.86ms min=1046.86ms max=1046.86ms count=1
+11-29 22:56:37.416  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:37.484  3733  3748 D EGL_emulation: app_time_stats: avg=1032.11ms min=1032.11ms max=1032.11ms count=1
+11-29 22:56:38.216   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:38.457  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:38.547  3733  3748 D EGL_emulation: app_time_stats: avg=1062.80ms min=1062.80ms max=1062.80ms count=1
+11-29 22:56:39.514  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:39.590  3733  3748 D EGL_emulation: app_time_stats: avg=1040.68ms min=1040.68ms max=1040.68ms count=1
+11-29 22:56:40.555  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:40.641  3733  3748 D EGL_emulation: app_time_stats: avg=1049.76ms min=1049.76ms max=1049.76ms count=1
+11-29 22:56:40.698  3733  3739 I om.wearless.app: Background concurrent copying GC freed 125984(4409KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 4505KB/9010KB, paused 54us,17us total 119.534ms
+11-29 22:56:41.222   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:41.606  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:41.699  3733  3748 D EGL_emulation: app_time_stats: avg=1056.67ms min=1056.67ms max=1056.67ms count=1
+11-29 22:56:42.671  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:42.759  3733  3748 D EGL_emulation: app_time_stats: avg=1059.75ms min=1059.75ms max=1059.75ms count=1
+11-29 22:56:43.725  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:43.823  3733  3748 D EGL_emulation: app_time_stats: avg=1062.27ms min=1062.27ms max=1062.27ms count=1
+11-29 22:56:44.788  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:44.881  3733  3748 D EGL_emulation: app_time_stats: avg=1056.27ms min=1056.27ms max=1056.27ms count=1
+11-29 22:56:45.844  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:45.931  3733  3748 D EGL_emulation: app_time_stats: avg=1048.49ms min=1048.49ms max=1048.49ms count=1
+11-29 22:56:46.891  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:46.978  3733  3748 D EGL_emulation: app_time_stats: avg=1045.11ms min=1045.11ms max=1045.11ms count=1
+11-29 22:56:47.233   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:47.944  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:48.033  3733  3748 D EGL_emulation: app_time_stats: avg=1054.01ms min=1054.01ms max=1054.01ms count=1
+11-29 22:56:48.997  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:49.077  3733  3748 D EGL_emulation: app_time_stats: avg=1042.75ms min=1042.75ms max=1042.75ms count=1
+11-29 22:56:50.045  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:50.139  3733  3748 D EGL_emulation: app_time_stats: avg=1060.76ms min=1060.76ms max=1060.76ms count=1
+11-29 22:56:50.238   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:51.099  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:51.188  3733  3748 D EGL_emulation: app_time_stats: avg=1046.87ms min=1046.87ms max=1046.87ms count=1
+11-29 22:56:52.155  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:52.247  3733  3748 D EGL_emulation: app_time_stats: avg=1057.62ms min=1057.62ms max=1057.62ms count=1
+11-29 22:56:53.200  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:53.242   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:53.284  3733  3748 D EGL_emulation: app_time_stats: avg=1036.32ms min=1036.32ms max=1036.32ms count=1
+11-29 22:56:54.249  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:54.390  3733  3748 D EGL_emulation: app_time_stats: avg=1106.15ms min=1106.15ms max=1106.15ms count=1
+11-29 22:56:54.749   522   540 W Looper  : Slow delivery took 287ms android.ui h=android.view.GestureDetector$GestureHandler c=null m=1
+11-29 22:56:54.764   522   540 W Looper  : Drained
+11-29 22:56:54.816   522   849 W InputDispatcher: Excessive delay in interceptKeyBeforeQueueing; took 378 ms
+11-29 22:56:54.877   522   539 D AutofillManagerService: Close system dialogs
+11-29 22:56:55.009   522   540 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.android.launcher3/.uioverrides.QuickstepLauncher (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+11-29 22:56:55.050   364  1150 D audioserver: FGS Logger Transaction failed
+11-29 22:56:55.057   522   540 W Looper  : Slow dispatch took 195ms android.ui h=com.android.server.policy.PhoneWindowManager$PolicyHandler c=com.android.server.policy.PhoneWindowManager$DisplayHomeButtonHandler$$ExternalSyntheticLambda0@7072c05 m=0
+11-29 22:56:55.098   364  1150 D audioserver: -129
+11-29 22:56:55.165   364   499 D AudioFlinger: mixer(0x7a0ebcc74930) throttle end: throttle time(35)
+11-29 22:56:55.174   723   757 W Looper  : Slow dispatch took 128ms wmshell.main h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda3@656c7e8 m=0
+11-29 22:56:55.211   522  1216 W system_server: Long monitor contention with owner android.display (542) at void com.android.server.appop.AppOpsService.updateUidProcState(int, int, int)(AppOpsService.java:1407) waiters=0 in com.android.server.appop.AppOpsService$PackageVerificationResult com.android.server.appop.AppOpsService.verifyAndGetBypass(int, java.lang.String, java.lang.String, java.lang.String, boolean) for 174ms
+11-29 22:56:55.223   364   499 D AudioFlinger: mixer(0x7a0ebcc74930) throttle end: throttle time(18)
+11-29 22:56:55.225   723   757 V WindowManagerShell: Transition requested: android.os.BinderProxy@94bfe01 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=67 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.android.launcher3/.uioverrides.QuickstepLauncher } baseActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} origActivity=null realActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} numActivities=1 lastActiveTime=20295970 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@285a4a6} topActivityType=2 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{975dee7 com.android.launcher3.uioverrides.QuickstepLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-29 22:56:55.237   522   522 W Looper  : Slow delivery took 270ms main h=com.android.server.power.Notifier$NotifierHandler c=null m=7
+11-29 22:56:55.238   522   539 W Looper  : Slow delivery took 260ms android.fg h=android.os.Handler c=<recycled PooledLambda@b0a6141> m=0
+11-29 22:56:55.245   522   542 W system_server: Long monitor contention with owner binder:522_10 (1216) at void com.android.server.power.PowerManagerService.acquireWakeLockInternal(android.os.IBinder, int, int, java.lang.String, java.lang.String, android.os.WorkSource, java.lang.String, int, int, android.os.IWakeLockCallback)(PowerManagerService.java:1633) waiters=1 in void com.android.server.power.PowerManagerService.setScreenBrightnessOverrideFromWindowManagerInternal(float) for 163ms
+11-29 22:56:55.249   367   367 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-29 22:56:55.267   723   757 W Looper  : Slow dispatch took 59ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda1@ec47a94 m=0
+11-29 22:56:55.267   723   757 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}
+11-29 22:56:55.268   723   723 I Choreographer: Skipped 50 frames!  The application may be doing too much work on its main thread.
+11-29 22:56:55.301   522  3222 D SoundPool::StreamManager: moveToRestartQueue: attempting to restart processing stream(23)
+11-29 22:56:55.302   723  1348 W ndroid.systemui: Long monitor contention with owner BroadcastRunning (833) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=0 in android.os.Message android.os.MessageQueue.next() for 411ms
+11-29 22:56:55.319   364   499 D audioserver: FGS Logger Transaction failed
+11-29 22:56:55.321   364   499 D audioserver: -129
+11-29 22:56:55.365   522   540 W Looper  : Slow dispatch took 307ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@317f0ea m=0
+11-29 22:56:55.365   522   540 W Looper  : Slow delivery took 284ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=31
+11-29 22:56:55.367   522   539 W Looper  : Drained
+11-29 22:56:55.381   522   540 W Looper  : Drained
+11-29 22:56:55.435  1015  1015 D TaplTarget: Launcher.onNewIntent: Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10400100 cmp=com.android.launcher3/.uioverrides.QuickstepLauncher (has extras) }
+11-29 22:56:55.470   522   539 D AutofillManagerService: Close system dialogs
+11-29 22:56:55.471   522   522 W Looper  : Drained
+11-29 22:56:55.520  3733  3733 I WearlessUI: renderState: Running
+11-29 22:56:55.525  3733  3748 D EGL_emulation: app_time_stats: avg=377.89ms min=54.78ms max=786.42ms count=3
+11-29 22:56:55.583   723   723 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+11-29 22:56:55.753   723   808 D EGL_emulation: app_time_stats: avg=440903.22ms min=184.33ms max=881622.06ms count=2
+11-29 22:56:55.921   723   723 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+11-29 22:56:55.921   723   723 D vol.VolumeDialogImpl: dismissH: skipping dismiss because isAnimatingDismiss is true and showingStateInconsistent is false
+11-29 22:56:56.114  1015  2333 I OpenGLRenderer: Davey! duration=833ms; Flags=1, FrameTimelineVsyncId=2817953, IntendedVsync=20296246790314, Vsync=20296563456968, InputEventId=0, HandleInputStart=20296567738213, AnimationStart=20296567740087, PerformTraversalsStart=20296568001925, DrawStart=20296915452360, FrameDeadline=20296263456980, FrameInterval=20296566408291, FrameStartTime=16666666, SyncQueued=20296984248493, SyncStart=20296994418340, IssueDrawCommandsStart=20297010062396, SwapBuffers=20297059517704, FrameCompleted=20297090647209, DequeueBufferDuration=6412, QueueBufferDuration=12199270, GpuCompleted=20297090445110, SwapBuffersCompleted=20297090647209, DisplayPresentTime=72057628414509829, CommandSubmissionCompleted=20297059517704, 
+11-29 22:56:56.256  1015  1015 I Choreographer: Skipped 40 frames!  The application may be doing too much work on its main thread.
+11-29 22:56:56.406   723   757 V WindowManagerShell: onTransitionReady android.os.BinderProxy@94bfe01: {id=48 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@812a27e} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xdd76532 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@8e5c3df} m=TO_BACK f=NONE leash=Surface(name=Task=71)/@0xc378283 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c672f91 token=android.os.Binder@7a085b8})/@0x1b8ac00 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:56:56.407   723   757 V WindowManagerShell: Playing animation for (#48)android.os.BinderProxy@94bfe01@0
+11-29 22:56:56.408   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@137ba2c
+11-29 22:56:56.408   723   757 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@97bdcf5
+11-29 22:56:56.428   723   757 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@18dea8a
+11-29 22:56:56.428   723   757 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@79f18fb
+11-29 22:56:56.428   723   757 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-29 22:56:56.428   723   757 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@57c4d18
+11-29 22:56:56.428   723   757 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@dfa5371
+11-29 22:56:56.428   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@3682556
+11-29 22:56:56.429   723   757 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=48 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@812a27e} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xdd76532 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@8e5c3df} m=TO_BACK f=NONE leash=Surface(name=Task=71)/@0xc378283 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c672f91 token=android.os.Binder@7a085b8})/@0x1b8ac00 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:56:56.445   723   757 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@d74b94a, appThread = android.app.IApplicationThread$Stub$Proxy@463a0bb, debugName = QuickstepLaunchHome }}
+11-29 22:56:56.445   723   757 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@d74b94a, appThread = android.app.IApplicationThread$Stub$Proxy@463a0bb, debugName = QuickstepLaunchHome }}
+11-29 22:56:56.445   723   757 V WindowManagerShell:  Delegate animation for #48 to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@d74b94a, appThread = android.app.IApplicationThread$Stub$Proxy@463a0bb, debugName = QuickstepLaunchHome }
+11-29 22:56:56.457   723   757 V WindowManagerShell:  animated by com.android.wm.shell.transition.RemoteTransitionHandler@3682556
+11-29 22:56:56.458   723   757 W Looper  : Slow dispatch took 52ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@30b92f5 m=0
+11-29 22:56:56.511  3733  3733 I Choreographer: Skipped 44 frames!  The application may be doing too much work on its main thread.
+11-29 22:56:56.567   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:56:56.785   723   808 D EGL_emulation: app_time_stats: avg=56734.82ms min=56734.82ms max=56734.82ms count=1
+11-29 22:56:56.824   522  1216 I ImeTracker: com.android.launcher3:54928e56: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-29 22:56:56.826   522  1216 I ImeTracker: com.android.launcher3:54928e56: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-29 22:56:56.928   723   757 W Looper  : Slow dispatch took 37ms wmshell.main h=android.os.Handler c=com.android.wm.shell.common.DisplayInsetsController$PerDisplay$DisplayWindowInsetsControllerImpl$$ExternalSyntheticLambda1@30cbefb m=0
+11-29 22:56:56.984   723   757 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#48)android.os.BinderProxy@94bfe01@0
+11-29 22:56:57.023   723   757 V WindowManagerShell: Track 0 became idle
+11-29 22:56:57.026   723   757 V WindowManagerShell: All active transition animations finished
+11-29 22:56:57.026   723   757 W Looper  : Slow dispatch took 42ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.RemoteTransitionHandler$1$$ExternalSyntheticLambda0@fbffb18 m=0
+11-29 22:56:57.078   522   539 W Looper  : Slow dispatch took 841ms android.fg h=android.os.Handler c=com.android.server.wm.ActivityMetricsLogger$$ExternalSyntheticLambda0@bc6e9fe m=0
+11-29 22:56:57.101   522   539 V WindowManager: Sent Transition #48 createdAt=11-29 22:56:54.917 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=67 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.android.launcher3/.uioverrides.QuickstepLauncher } baseActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} origActivity=null realActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher} numActivities=1 lastActiveTime=20295970 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{a080a9d Task{2a94927 #67 type=home I=com.android.launcher3/.uioverrides.QuickstepLauncher}}} topActivityType=2 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{8b3ae3c com.android.launcher3.uioverrides.QuickstepLauncher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-29 22:56:57.107   522   539 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-29 22:56:57.107   522   539 V WindowManager:     info={id=48 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{2f0109 Task{5ff3cce #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xf6f86c1 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{WCT{RemoteToken{3283c01 Task{bb1a4d0 #71 type=standard A=10154:com.wearless.app}}} m=TO_BACK f=NONE leash=Surface(name=Task=71)/@0xa50b0b sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{c672f91 token=android.os.Binder@7a085b8})/@0x10e9110 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:56:57.107   522   539 W Looper  : Slow delivery took 846ms android.fg h=android.os.Handler c=com.android.server.wm.Transition$$ExternalSyntheticLambda10@771355f m=0
+11-29 22:56:57.113   522   539 V WindowManager: Finish Transition #48: created at 11-29 22:56:54.917 collect-started=0.108ms request-sent=57.409ms started=312.24ms ready=312.202ms sent=1309.292ms finished=2069.765ms
+11-29 22:56:57.165  1015  1015 W FrameTracker: Missed App frame:UNKNOWN: 74, 2818255, 143406887, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed SF frame:UNKNOWN: 74, 2818255, 143406887, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed App frame:UNKNOWN: 74, 2818263, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed SF frame:UNKNOWN: 74, 2818263, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missing HWUI jank callback for vsyncId: 2818263, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed App frame:UNKNOWN: 88, 2818278, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed SF frame:UNKNOWN: 88, 2818278, 0, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missing HWUI jank callback for vsyncId: 2818278, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed App frame:UNKNOWN: 88, 2818286, 166803484, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed SF frame:UNKNOWN: 88, 2818286, 166803484, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.166  1015  1015 W FrameTracker: Missed App frame:UNKNOWN: 72, 2818304, 143190711, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+11-29 22:56:57.169  1015  1275 V PerfettoTrigger: Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-9
+11-29 22:56:57.187  3733  3733 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+11-29 22:56:57.189  3733  3748 D EGL_emulation: app_time_stats: avg=1663.83ms min=1663.83ms max=1663.83ms count=1
+11-29 22:56:57.217  3733  3756 I OpenGLRenderer: Davey! duration=1425ms; Flags=0, FrameTimelineVsyncId=2818044, IntendedVsync=20296763456960, Vsync=20297496790264, InputEventId=0, HandleInputStart=20297521772029, AnimationStart=20297521775799, PerformTraversalsStart=20297523073286, DrawStart=20297702377286, FrameDeadline=20296780123626, FrameInterval=20297510965642, FrameStartTime=16666666, SyncQueued=20298112191631, SyncStart=20298112969140, IssueDrawCommandsStart=20298127268193, SwapBuffers=20298152167143, FrameCompleted=20298190121545, DequeueBufferDuration=9977, QueueBufferDuration=8362515, GpuCompleted=20298189459830, SwapBuffersCompleted=20298190121545, DisplayPresentTime=0, CommandSubmissionCompleted=20298152167143, 
+11-29 22:56:57.454   522   539 W Looper  : Drained
+11-29 22:56:58.226   338  2277 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3261824
+11-29 22:56:58.506  4382  4382 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-29 22:56:58.522  4382  4382 I AndroidRuntime: Using default boot image
+11-29 22:56:58.522  4382  4382 I AndroidRuntime: Leaving lock profiling enabled
+11-29 22:56:58.533  4382  4382 I app_process: Core platform API reporting enabled, enforcing=false
+11-29 22:56:58.534  4382  4382 I app_process: Using CollectorTypeCC GC.
+11-29 22:56:58.715  4382  4382 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-29 22:56:58.742  4382  4382 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-29 22:56:58.744  4382  4382 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-29 22:56:58.760  4382  4382 W app_process: Unexpected CPU variant for x86: x86_64.
+11-29 22:56:58.760  4382  4382 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-29 22:56:58.765  4382  4382 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-29 22:56:58.767  4382  4382 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-29 22:56:58.855  4382  4382 W libc    : Access denied finding property "ro.product.name_for_attestation"
+11-29 22:56:58.856  4382  4382 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+11-29 22:56:58.856  4382  4382 W libc    : Access denied finding property "ro.product.model_for_attestation"
+11-29 22:56:58.858  4382  4382 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-29 22:56:58.865  4382  4382 D UiAutomationConnection: Created on user UserHandle{0}
+11-29 22:56:58.865  4382  4382 I UiAutomation: Initialized for user 0 on display 0
+11-29 22:56:58.865  4382  4382 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-29 22:56:58.868   522  1216 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-29 22:56:58.869   522  1216 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-29 22:56:58.874   522  1216 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:56:58.875  4382  4395 V UiAutomation: Init UiAutomation@6a878b1[id=28, displayId=0, flags=0]
+11-29 22:56:58.912   723   757 W Looper  : Slow dispatch took 34ms wmshell.main h=android.view.ViewRootImpl$ViewRootHandler c=android.view.accessibility.AccessibilityManager$$ExternalSyntheticLambda1@fcf6971 m=0
+11-29 22:56:58.957   522   522 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-29 22:56:58.959   522  3536 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:56:58.808  4382  4382 W main    : type=1400 audit(0.0:111): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:56:58.852  4382  4382 W main    : type=1400 audit(0.0:112): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:56:58.852  4382  4382 W main    : type=1400 audit(0.0:113): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:57:00.054   723   808 D EGL_emulation: app_time_stats: avg=817.31ms min=48.89ms max=2867.16ms count=4
+11-29 22:57:00.088  4382  4382 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@206f5; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(240, 744 - 240, 744); boundsInWindow: Rect(240, 744 - 240, 744); packageName: com.android.launcher3; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+11-29 22:57:00.091  4382  4382 W AccessibilityNodeInfoDumper: Fetch time: 107ms
+11-29 22:57:00.099   522  1216 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:57:00.099   522  1216 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-29 22:57:00.108   522   522 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-29 22:57:00.109  4382  4382 D AndroidRuntime: Shutting down VM
+11-29 22:57:01.365  4396  4396 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-29 22:57:01.374  1111  1799 W MediaProvider: isAppCloneUserPair for user 0: false
+11-29 22:57:01.382  4396  4396 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-29 22:57:01.439   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-29 22:57:01.374     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-29 22:57:01.441  4396  4398 I Gralloc4: mapper 4.x is not supported
+11-29 22:57:02.061   522  1216 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-29 22:57:02.069   522  1216 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-29 22:57:02.078   522   539 I ActivityManager: Broadcast completed: result=0
+11-29 22:57:02.094  1111  1801 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:57:02.190  1111  1801 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:57:02.265   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:02.505  1111  1762 I MediaProvider: Deleted 0 1 0 0 0 0 0 items on external_primary due to com.android.shell
+11-29 22:57:05.272   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:05.365   522   598 D ActivityManager: freezing 4095 org.chromium.webview_shell
+11-29 22:57:05.811   522   598 D ActivityManager: freezing 4124 com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+11-29 22:57:05.815   522   598 D ActivityManager: freezing 2567 com.android.webview:webview_service
+11-29 22:57:07.530  1111  1268 D PickerSyncController: syncAllMedia
+11-29 22:57:07.530  1111  1268 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-29 22:57:07.530  1111  1268 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-29 22:57:07.538  1111  1268 D PickerSyncController:    Latest ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/288
+11-29 22:57:07.539  1111  1268 D PickerSyncController:    Cached ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/277
+11-29 22:57:07.539  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=277, latest=Bundle[{last_media_sync_generation=288, media_collection_id=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary}]}
+11-29 22:57:07.539  1111  1268 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:57:07.541  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=277}]. Result count: 0. Cursor count: 0
+11-29 22:57:07.541  1111  1268 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:57:07.543  1111  1268 W PickerDbFacade: Unable to promote cloud media with localId: 1000000070
+11-29 22:57:07.543  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=277}]. Result count: 0. Cursor count: 1
+11-29 22:57:07.543  1111  1268 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-29 22:57:07.543  1111  1268 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-29 22:57:07.543  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-29 22:57:07.543  1111  1268 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-29 22:57:07.543  1111  1268 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-29 22:57:07.544  1111  1268 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-29 22:57:07.544  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-29 22:57:07.545  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-29 22:57:07.545  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-29 22:57:07.545  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-29 22:57:08.278   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:11.093     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+11-29 22:57:11.283   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:14.290   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:20.312   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:20.887   522   849 W ActivityTaskManager: callingPackage for (uid=2000, pid=4408) has no WPC
+11-29 22:57:20.915   723   757 V WindowManagerShell: Transition requested: android.os.BinderProxy@3b474af TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=71 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.wearless.app/.MainActivity } baseActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} topActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} origActivity=null realActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} numActivities=1 lastActiveTime=20295954 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@dbd30bc} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{bcf3845 com.wearless.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-29 22:57:20.918   522   849 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.wearless.app/.MainActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+11-29 22:57:20.924   522  3536 W WindowManager: Failed looking up window session=Session{35b8f1a 723:u0a10117} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6034 com.android.server.wm.WindowManagerService.removeWindow:1974 com.android.server.wm.Session.remove:231 
+11-29 22:57:20.954   522   535 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=480x800 ROTATION_0}
+11-29 22:57:20.965   723   757 W Looper  : Slow dispatch took 40ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda1@4be2b9a m=0
+11-29 22:57:20.966   723   757 W Looper  : Slow delivery took 41ms wmshell.main h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda3@95daccb m=0
+11-29 22:57:20.980   367   367 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-29 22:57:20.993   723   779 V SnapshotDrawerUtils: Drawing snapshot surface sizeMismatch=false
+11-29 22:57:21.025   522   539 V WindowManager: Sent Transition #49 createdAt=11-29 22:57:20.893 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=71 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.wearless.app/.MainActivity } baseActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} topActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} origActivity=null realActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} numActivities=1 lastActiveTime=20295954 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{3283c01 Task{bb1a4d0 #71 type=standard A=10154:com.wearless.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{4300aa6 com.wearless.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-29 22:57:21.053   522   539 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-29 22:57:21.053   723   757 W Looper  : Slow dispatch took 73ms wmshell.main h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda3@436766 m=0
+11-29 22:57:21.053   522   539 V WindowManager:     info={id=49 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{3283c01 Task{bb1a4d0 #71 type=standard A=10154:com.wearless.app}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=71)/@0xa50b0b sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{WCT{RemoteToken{2f0109 Task{5ff3cce #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf6f86c1 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:21.055  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:21.113   723   757 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.wearless.app/com.wearless.app.MainActivity}
+11-29 22:57:21.113   723   757 W Looper  : Drained
+11-29 22:57:21.118   723   757 V WindowManagerShell: onTransitionReady android.os.BinderProxy@3b474af: {id=49 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b8e93f2} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=71)/@0x3b013c1 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bf4ea43} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x5184aa7 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:21.121   723   757 V WindowManagerShell: Playing animation for (#49)android.os.BinderProxy@3b474af@0
+11-29 22:57:21.121   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@137ba2c
+11-29 22:57:21.122   723   757 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@97bdcf5
+11-29 22:57:21.122   723   757 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@18dea8a
+11-29 22:57:21.122   723   757 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@79f18fb
+11-29 22:57:21.122   723   757 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-29 22:57:21.122   723   757 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@57c4d18
+11-29 22:57:21.122   723   757 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@dfa5371
+11-29 22:57:21.122   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@3682556
+11-29 22:57:21.123   723   757 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=49 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b8e93f2} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=71)/@0x3b013c1 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bf4ea43} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x5184aa7 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:21.153   723   757 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@d74b94a, appThread = android.app.IApplicationThread$Stub$Proxy@463a0bb, debugName = QuickstepLaunchHome }}
+11-29 22:57:21.153   723   757 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@50699d8, appThread = android.app.IApplicationThread$Stub$Proxy@bbf8131, debugName = QuickstepLaunchHome }}
+11-29 22:57:21.153   723   757 V WindowManagerShell:  Delegate animation for #49 to null
+11-29 22:57:21.154   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@53c49d7
+11-29 22:57:21.161   723   757 V WindowManagerShell: start default transition animation, info = {id=49 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@b8e93f2} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=71)/@0x3b013c1 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bf4ea43} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x5184aa7 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:21.178   723   808 D EGL_emulation: app_time_stats: avg=21120.67ms min=21120.67ms max=21120.67ms count=1
+11-29 22:57:21.240  1015  1237 D EGL_emulation: app_time_stats: avg=3588.81ms min=59.76ms max=24139.10ms count=7
+11-29 22:57:21.242   723   757 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@4a279f9 animAttr=0x13 type=OPEN isEntrance=false
+11-29 22:57:21.264   723   757 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@987bcb5 animAttr=0x12 type=OPEN isEntrance=true
+11-29 22:57:21.273   723   778 W Looper  : Drained
+11-29 22:57:21.274   723   757 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@53c49d7
+11-29 22:57:21.274   723   757 W Looper  : Slow dispatch took 161ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@8975ebb m=0
+11-29 22:57:21.448   723   778 W Looper  : Slow delivery took 33ms wmshell.anim h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@60506b6 m=0
+11-29 22:57:21.565   723   778 W Looper  : Drained
+11-29 22:57:21.589   723   757 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#49)android.os.BinderProxy@3b474af@0
+11-29 22:57:21.591   522   539 V WindowManager: Finish Transition #49: created at 11-29 22:57:20.893 collect-started=0.056ms request-sent=20.233ms started=36.678ms ready=75.639ms sent=126.461ms finished=697.327ms
+11-29 22:57:21.624   723   757 V WindowManagerShell: Track 0 became idle
+11-29 22:57:21.625   723   757 V WindowManagerShell: All active transition animations finished
+11-29 22:57:21.625   723   757 W Looper  : Slow dispatch took 36ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda7@4ea7616 m=0
+11-29 22:57:21.701   723   808 D EGL_emulation: app_time_stats: avg=8649.22ms min=77.55ms max=25743.48ms count=3
+11-29 22:57:21.781   522   539 W ziparchive: Unable to open '/data/app/~~8zSmoEsCDdtdBLMH7hc5Jg==/com.wearless.app-5DdxvihWpBZ0JzJdjIIwnA==/base.dm': No such file or directory
+11-29 22:57:21.780  3733  3756 I OpenGLRenderer: Davey! duration=773ms; Flags=1, FrameTimelineVsyncId=2818486, IntendedVsync=20321980122618, Vsync=20322246789274, InputEventId=0, HandleInputStart=20322257299747, AnimationStart=20322257303288, PerformTraversalsStart=20322257362075, DrawStart=20322453782817, FrameDeadline=20321996789284, FrameInterval=20322254657693, FrameStartTime=16666666, SyncQueued=20322705453491, SyncStart=20322706245111, IssueDrawCommandsStart=20322706431986, SwapBuffers=20322736093612, FrameCompleted=20322754310870, DequeueBufferDuration=6301, QueueBufferDuration=1402723, GpuCompleted=20322754158091, SwapBuffersCompleted=20322754310870, DisplayPresentTime=0, CommandSubmissionCompleted=20322736093612, 
+11-29 22:57:21.821  1015  1213 I ImeTracker: com.android.launcher3:109445ab: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+11-29 22:57:21.827   522  1216 I ImeTracker: com.wearless.app:43a40ec8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-29 22:57:21.827   522  1216 I ImeTracker: com.wearless.app:43a40ec8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-29 22:57:21.882   522   853 W InputMethodManagerService: Ignoring hideSoftInput of uid 10112 : com.android.internal.inputmethod.IInputMethodClient$Stub$Proxy@c3a3209
+11-29 22:57:21.882   522   853 I ImeTracker: com.android.launcher3:109445ab: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+11-29 22:57:22.044   522   539 W Looper  : Slow dispatch took 264ms android.fg h=android.os.Handler c=com.android.server.wm.ActivityMetricsLogger$$ExternalSyntheticLambda0@f4ae5c5 m=0
+11-29 22:57:22.067   522   539 W Looper  : Slow delivery took 248ms android.fg h=android.os.Handler c=com.android.server.power.hint.HintManagerService$MyUidObserver$$ExternalSyntheticLambda0@440b1a m=0
+11-29 22:57:22.262  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:22.701   723   808 D EGL_emulation: app_time_stats: avg=46.24ms min=3.48ms max=231.48ms count=20
+11-29 22:57:23.308   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:23.453  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:23.526  3733  3748 D EGL_emulation: app_time_stats: avg=354.44ms min=116.30ms max=959.92ms count=5
+11-29 22:57:23.934   522  1174 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-29 22:57:24.533  3733  3748 D EGL_emulation: app_time_stats: avg=45.69ms min=28.56ms max=214.20ms count=22
+11-29 22:57:24.537  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:25.596  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:25.607  4417  4417 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-29 22:57:25.613  1111  4275 W MediaProvider: isAppCloneUserPair for user 0: false
+11-29 22:57:25.636  4417  4417 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-29 22:57:25.750   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-29 22:57:25.751  4417  4419 I Gralloc4: mapper 4.x is not supported
+11-29 22:57:25.629     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-29 22:57:25.773  3733  3748 D EGL_emulation: app_time_stats: avg=412.20ms min=36.26ms max=1116.01ms count=3
+11-29 22:57:25.978   522   853 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-29 22:57:25.986   522   853 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-29 22:57:25.994   522   539 I ActivityManager: Broadcast completed: result=0
+11-29 22:57:25.994   522   539 W Looper  : Drained
+11-29 22:57:26.008  1111  1801 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:57:26.059  1111  1801 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:57:26.313   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:26.364  1111  4275 I MediaProvider: Deleted 0 1 0 0 0 0 0 items on external_primary due to com.android.shell
+11-29 22:57:26.728  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:26.805  3733  3748 D EGL_emulation: app_time_stats: avg=1030.16ms min=1030.16ms max=1030.16ms count=1
+11-29 22:57:27.773  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:27.851  3733  3748 D EGL_emulation: app_time_stats: avg=1044.66ms min=1044.66ms max=1044.66ms count=1
+11-29 22:57:28.816  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:28.891  3733  3748 D EGL_emulation: app_time_stats: avg=1038.62ms min=1038.62ms max=1038.62ms count=1
+11-29 22:57:29.860  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:29.942  3733  3748 D EGL_emulation: app_time_stats: avg=1049.93ms min=1049.93ms max=1049.93ms count=1
+11-29 22:57:30.912  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:30.989  3733  3748 D EGL_emulation: app_time_stats: avg=1036.07ms min=1036.07ms max=1036.07ms count=1
+11-29 22:57:31.410  1111  1268 D PickerSyncController: syncAllMedia
+11-29 22:57:31.410  1111  1268 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-29 22:57:31.410  1111  1268 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-29 22:57:31.411  1111  1268 D PickerSyncController:    Latest ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/299
+11-29 22:57:31.411  1111  1268 D PickerSyncController:    Cached ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/288
+11-29 22:57:31.411  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=288, latest=Bundle[{last_media_sync_generation=299, media_collection_id=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary}]}
+11-29 22:57:31.411  1111  1268 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:57:31.417  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=288}]. Result count: 0. Cursor count: 0
+11-29 22:57:31.417  1111  1268 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:57:31.419  1111  1268 W PickerDbFacade: Unable to promote cloud media with localId: 1000000071
+11-29 22:57:31.419  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=288}]. Result count: 0. Cursor count: 1
+11-29 22:57:31.419  1111  1268 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-29 22:57:31.420  1111  1268 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-29 22:57:31.421  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-29 22:57:31.421  1111  1268 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-29 22:57:31.421  1111  1268 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-29 22:57:31.421  1111  1268 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-29 22:57:31.421  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-29 22:57:31.421  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-29 22:57:31.421  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-29 22:57:31.421  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-29 22:57:31.946  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:32.024  3733  3748 D EGL_emulation: app_time_stats: avg=1033.76ms min=1033.76ms max=1033.76ms count=1
+11-29 22:57:32.325   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:32.987  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:33.073  3733  3748 D EGL_emulation: app_time_stats: avg=1048.37ms min=1048.37ms max=1048.37ms count=1
+11-29 22:57:34.035  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:34.105  3733  3748 D EGL_emulation: app_time_stats: avg=1030.59ms min=1030.59ms max=1030.59ms count=1
+11-29 22:57:35.072  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:35.159  3733  3748 D EGL_emulation: app_time_stats: avg=1052.56ms min=1052.56ms max=1052.56ms count=1
+11-29 22:57:35.333   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:36.121  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:36.207  3733  3748 D EGL_emulation: app_time_stats: avg=1046.46ms min=1046.46ms max=1046.46ms count=1
+11-29 22:57:37.175  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:37.258  3733  3748 D EGL_emulation: app_time_stats: avg=1049.85ms min=1049.85ms max=1049.85ms count=1
+11-29 22:57:38.225  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:38.334   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:38.348  3733  3748 D EGL_emulation: app_time_stats: avg=1088.83ms min=1088.83ms max=1088.83ms count=1
+11-29 22:57:39.321  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:39.411  3733  3748 D EGL_emulation: app_time_stats: avg=1061.74ms min=1061.74ms max=1061.74ms count=1
+11-29 22:57:40.374  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:40.470  3733  3748 D EGL_emulation: app_time_stats: avg=1045.69ms min=1045.69ms max=1045.69ms count=1
+11-29 22:57:41.341   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:41.437  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:41.512  3733  3748 D EGL_emulation: app_time_stats: avg=1039.36ms min=1039.36ms max=1039.36ms count=1
+11-29 22:57:42.477  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:42.554  3733  3748 D EGL_emulation: app_time_stats: avg=1030.31ms min=1030.31ms max=1030.31ms count=1
+11-29 22:57:43.520  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:43.590  3733  3748 D EGL_emulation: app_time_stats: avg=1035.88ms min=1035.88ms max=1035.88ms count=1
+11-29 22:57:44.347   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:44.564  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:44.650  3733  3748 D EGL_emulation: app_time_stats: avg=1059.17ms min=1059.17ms max=1059.17ms count=1
+11-29 22:57:45.616  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:45.703  3733  3748 D EGL_emulation: app_time_stats: avg=1052.28ms min=1052.28ms max=1052.28ms count=1
+11-29 22:57:46.661  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:46.761  3733  3748 D EGL_emulation: app_time_stats: avg=1056.28ms min=1056.28ms max=1056.28ms count=1
+11-29 22:57:47.718  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:47.792  3733  3748 D EGL_emulation: app_time_stats: avg=1029.74ms min=1029.74ms max=1029.74ms count=1
+11-29 22:57:48.090   522   849 D CompatibilityChangeReporter: Compat change id reported: 184838306; UID 10154; state: DISABLED
+11-29 22:57:48.096   522   849 D CompatibilityChangeReporter: Compat change id reported: 185004937; UID 10154; state: DISABLED
+11-29 22:57:48.145   522   849 E Transition: Trying to add a ready-group twice: Display{#0 state=ON size=480x800 ROTATION_0}
+11-29 22:57:48.165   723   757 V WindowManagerShell: Transition requested: android.os.BinderProxy@8fbc184 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=71 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.wearless.app/.MainActivity } baseActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} topActivity=ComponentInfo{com.wearless.app/com.wearless.app.ProxyPoolActivity} origActivity=null realActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} numActivities=2 lastActiveTime=20349133 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@83fcd6d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{30fdda2 com.wearless.app.ProxyPoolActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-29 22:57:48.169   522   849 I ActivityTaskManager: START u0 {cmp=com.wearless.app/.ProxyPoolActivity} with LAUNCH_MULTIPLE from uid 10154 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+11-29 22:57:48.178   364  1150 D audioserver: FGS Logger Transaction failed
+11-29 22:57:48.178   364  1150 D audioserver: -129
+11-29 22:57:48.195   364   499 D AudioFlinger: mixer(0x7a0ebcc74930) throttle end: throttle time(7)
+11-29 22:57:48.203   723   757 W Looper  : Slow dispatch took 38ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda1@94ea33 m=0
+11-29 22:57:48.282   367   367 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+11-29 22:57:48.355   364   499 D audioserver: FGS Logger Transaction failed
+11-29 22:57:48.355   364   499 D audioserver: -129
+11-29 22:57:48.815  3733  3748 D EGL_emulation: app_time_stats: avg=53.59ms min=27.70ms max=216.39ms count=19
+11-29 22:57:48.894  3733  3733 D AutofillManager: Fill dialog is enabled:false, hints=[]
+11-29 22:57:49.828  3733  3748 D EGL_emulation: app_time_stats: avg=37.39ms min=24.45ms max=58.01ms count=27
+11-29 22:57:49.889  3733  3733 I Choreographer: Skipped 94 frames!  The application may be doing too much work on its main thread.
+11-29 22:57:49.959   522   849 D CoreBackPreview: Window{f2323b3 u0 com.wearless.app/com.wearless.app.ProxyPoolActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a0568e9, mPriority=0, mIsAnimationCallback=false}
+11-29 22:57:50.181  3733  3733 D AutofillManager: notifyViewEnteredForFillDialog:1073741824
+11-29 22:57:50.359   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:50.573  3733  4061 E GoLog   : s_glBindAttribLocation: bind attrib 0 name position
+11-29 22:57:50.575  3733  4061 E GoLog   : s_glBindAttribLocation: bind attrib 1 name color
+11-29 22:57:50.577  3733  4061 E GoLog   : s_glBindAttribLocation: bind attrib 2 name localCoord
+11-29 22:57:50.846  3733  4244 I OpenGLRenderer: Davey! duration=2488ms; Flags=1, FrameTimelineVsyncId=2824580, IntendedVsync=20349313454858, Vsync=20350880121462, InputEventId=0, HandleInputStart=20350892790504, AnimationStart=20350892794469, PerformTraversalsStart=20350893381067, DrawStart=20351202035612, FrameDeadline=20349330121524, FrameInterval=20350889170740, FrameStartTime=16666666, SyncQueued=20351460116613, SyncStart=20351476186012, IssueDrawCommandsStart=20351478249800, SwapBuffers=20351600833031, FrameCompleted=20351818066713, DequeueBufferDuration=5642, QueueBufferDuration=2124423, GpuCompleted=20351817947481, SwapBuffersCompleted=20351818066713, DisplayPresentTime=72342187194449928, CommandSubmissionCompleted=20351600833031, 
+11-29 22:57:50.894  3733  3733 I WearlessUI: renderState: Running
+11-29 22:57:50.922   723   757 V WindowManagerShell: onTransitionReady android.os.BinderProxy@8fbc184: {id=50 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7668504 u0 com.wearless.app/.ProxyPoolActivity)/@0x53571f0 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 480, 800) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{6289c93 u0 com.wearless.app/.MainActivity)/@0x18d369 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:50.924   723   757 V WindowManagerShell: Playing animation for (#50)android.os.BinderProxy@8fbc184@0
+11-29 22:57:50.924   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultMixedHandler@137ba2c
+11-29 22:57:50.924   723   757 V WindowManagerShell:  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@97bdcf5
+11-29 22:57:50.924   723   757 V WindowManagerShell:  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@18dea8a
+11-29 22:57:50.924   723   757 V WindowManagerShell:  try handler com.android.wm.shell.recents.RecentsTransitionHandler@79f18fb
+11-29 22:57:50.924   723   757 V ShellRecents: RecentsTransitionHandler.startAnimation: no controller found
+11-29 22:57:50.925   723   757 V WindowManagerShell:  try handler com.android.wm.shell.pip.PipTransition@57c4d18
+11-29 22:57:50.925   723   757 V WindowManagerShell:  try handler com.android.wm.shell.splitscreen.StageCoordinator@dfa5371
+11-29 22:57:50.925   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.RemoteTransitionHandler@3682556
+11-29 22:57:50.925   723   757 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=50 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7668504 u0 com.wearless.app/.ProxyPoolActivity)/@0x53571f0 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 480, 800) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{6289c93 u0 com.wearless.app/.MainActivity)/@0x18d369 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:50.925   723   757 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@d74b94a, appThread = android.app.IApplicationThread$Stub$Proxy@463a0bb, debugName = QuickstepLaunchHome }}
+11-29 22:57:50.929   723   757 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.android.launcher3/com.android.launcher3.uioverrides.QuickstepLauncher}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@50699d8, appThread = android.app.IApplicationThread$Stub$Proxy@bbf8131, debugName = QuickstepLaunchHome }}
+11-29 22:57:50.929   723   757 V WindowManagerShell:  Delegate animation for #50 to null
+11-29 22:57:50.929   723   757 V WindowManagerShell:  try handler com.android.wm.shell.transition.DefaultTransitionHandler@53c49d7
+11-29 22:57:50.930   723   757 V WindowManagerShell: start default transition animation, info = {id=50 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7668504 u0 com.wearless.app/.ProxyPoolActivity)/@0x53571f0 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 480, 800) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{6289c93 u0 com.wearless.app/.MainActivity)/@0x18d369 sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:50.933   723   757 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@7137efa animAttr=0x5 type=OPEN isEntrance=false
+11-29 22:57:50.939   522   539 I ActivityTaskManager: Displayed com.wearless.app/.ProxyPoolActivity for user 0: +2s783ms
+11-29 22:57:50.940   522   539 V WindowManager: Sent Transition #50 createdAt=11-29 22:57:48.083 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=71 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.wearless.app/.MainActivity } baseActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} topActivity=ComponentInfo{com.wearless.app/com.wearless.app.ProxyPoolActivity} origActivity=null realActivity=ComponentInfo{com.wearless.app/com.wearless.app.MainActivity} numActivities=2 lastActiveTime=20349133 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{3283c01 Task{bb1a4d0 #71 type=standard A=10154:com.wearless.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{6584c21 com.wearless.app.ProxyPoolActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+11-29 22:57:50.941   522   539 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+11-29 22:57:50.941   522   539 V WindowManager:     info={id=50 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7668504 u0 com.wearless.app/.ProxyPoolActivity)/@0xb45562b sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 480, 800) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{6289c93 u0 com.wearless.app/.MainActivity)/@0x3ff1e7a sb=Rect(0, 0 - 480, 800) eb=Rect(0, 0 - 480, 800) d=0}]}
+11-29 22:57:51.037   723   808 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-29 22:57:51.109  3733  3748 D EGL_emulation: app_time_stats: avg=78.43ms min=12.74ms max=352.98ms count=16
+11-29 22:57:51.126   723   757 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@8a90c6 animAttr=0x4 type=OPEN isEntrance=true
+11-29 22:57:51.139  3733  4436 W om.wearless.app: Verification of java.util.List kotlin.collections.ArraysKt___ArraysKt.flatMap(short[], kotlin.jvm.functions.Function1) took 327.371ms (140.51 bytecodes/s) (2360B approximate peak alloc)
+11-29 22:57:51.145   522  1174 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+11-29 22:57:51.244   723   808 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-29 22:57:51.246   338  2277 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3410880
+11-29 22:57:51.293   723   757 V WindowManagerShell:  animated by com.android.wm.shell.transition.DefaultTransitionHandler@53c49d7
+11-29 22:57:51.295   723   757 W Looper  : Slow dispatch took 373ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@bfbebdd m=0
+11-29 22:57:51.341  3733  3733 I Choreographer: Skipped 86 frames!  The application may be doing too much work on its main thread.
+11-29 22:57:51.591  3733  4244 I OpenGLRenderer: Davey! duration=1677ms; Flags=0, FrameTimelineVsyncId=2824967, IntendedVsync=20350896788128, Vsync=20352330121404, InputEventId=0, HandleInputStart=20352341705562, AnimationStart=20352341708514, PerformTraversalsStart=20352342771477, DrawStart=20352343333273, FrameDeadline=20351846788090, FrameInterval=20352341214078, FrameStartTime=16666664, SyncQueued=20352458382483, SyncStart=20352461967565, IssueDrawCommandsStart=20352462351225, SwapBuffers=20352509452709, FrameCompleted=20352578009091, DequeueBufferDuration=5089, QueueBufferDuration=32481333, GpuCompleted=20352577875250, SwapBuffersCompleted=20352578009091, DisplayPresentTime=4611708008659943424, CommandSubmissionCompleted=20352509452709, 
+11-29 22:57:51.763  3733  4436 W om.wearless.app: Verification of java.util.Map kotlin.collections.ArraysKt___ArraysKt.groupBy(boolean[], kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1) took 491.437ms (166.86 bytecodes/s) (3032B approximate peak alloc)
+11-29 22:57:51.777   723   757 V WindowManagerShell: Transition animation finished (aborted=false), notifying core (#50)android.os.BinderProxy@8fbc184@0
+11-29 22:57:51.791   522   539 V WindowManager: Finish Transition #50: created at 11-29 22:57:48.083 collect-started=0.059ms request-sent=62.994ms started=119.752ms ready=181.624ms sent=2791.493ms finished=3695.454ms
+11-29 22:57:51.831   723   757 V WindowManagerShell: Track 0 became idle
+11-29 22:57:51.831   723   757 V WindowManagerShell: All active transition animations finished
+11-29 22:57:51.831   723   757 W Looper  : Slow dispatch took 54ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda7@c413720 m=0
+11-29 22:57:51.831   723   778 W Looper  : Slow dispatch took 55ms wmshell.anim h=android.view.Choreographer$FrameHandler c=android.view.Choreographer$FrameDisplayEventReceiver@60506b6 m=0
+11-29 22:57:51.874  3733  4436 W om.wearless.app: Verification of java.util.Map kotlin.collections.ArraysKt___ArraysKt.groupByTo(byte[], java.util.Map, kotlin.jvm.functions.Function1) took 110.897ms (613.18 bytecodes/s) (2744B approximate peak alloc)
+11-29 22:57:51.995  3733  4436 W om.wearless.app: Verification of java.lang.Appendable kotlin.collections.ArraysKt___ArraysKt.joinTo(byte[], java.lang.Appendable, java.lang.CharSequence, java.lang.CharSequence, java.lang.CharSequence, int, java.lang.CharSequence, kotlin.jvm.functions.Function1) took 119.677ms (777.09 bytecodes/s) (3280B approximate peak alloc)
+11-29 22:57:52.028  3733  3744 I OpenGLRenderer: Davey! duration=2105ms; Flags=0, FrameTimelineVsyncId=2824967, IntendedVsync=20350896788128, Vsync=20352330121404, InputEventId=0, HandleInputStart=20352341705562, AnimationStart=20352341708514, PerformTraversalsStart=20352342771477, DrawStart=20352559237553, FrameDeadline=20352980121378, FrameInterval=20352341214078, FrameStartTime=16666666, SyncQueued=20352939526659, SyncStart=20352943018056, IssueDrawCommandsStart=20352943250590, SwapBuffers=20352976901835, FrameCompleted=20353005509639, DequeueBufferDuration=5857, QueueBufferDuration=10869676, GpuCompleted=20353005328771, SwapBuffersCompleted=20353005509639, DisplayPresentTime=0, CommandSubmissionCompleted=20352976901835, 
+11-29 22:57:52.099  3733  3733 I Choreographer: Skipped 45 frames!  The application may be doing too much work on its main thread.
+11-29 22:57:52.141  3733  3748 D EGL_emulation: app_time_stats: avg=128.93ms min=50.93ms max=300.21ms count=8
+11-29 22:57:52.146  3733  4436 W om.wearless.app: Verification of short kotlin.collections.ArraysKt___ArraysKt.maxByOrThrow(short[], kotlin.jvm.functions.Function1) took 146.424ms (594.16 bytecodes/s) (3344B approximate peak alloc)
+11-29 22:57:52.165  3733  3744 I OpenGLRenderer: Davey! duration=795ms; Flags=0, FrameTimelineVsyncId=2825212, IntendedVsync=20352346799168, Vsync=20353096799048, InputEventId=0, HandleInputStart=20353099483251, AnimationStart=20353099486476, PerformTraversalsStart=20353109153651, DrawStart=20353109556388, FrameDeadline=20353030121376, FrameInterval=20353099106676, FrameStartTime=16666666, SyncQueued=20353111628890, SyncStart=20353111675476, IssueDrawCommandsStart=20353111753471, SwapBuffers=20353131556283, FrameCompleted=20353141884683, DequeueBufferDuration=8832, QueueBufferDuration=4305219, GpuCompleted=20353141502840, SwapBuffersCompleted=20353141884683, DisplayPresentTime=0, CommandSubmissionCompleted=20353131556283, 
+11-29 22:57:52.258  3733  3744 I OpenGLRenderer: Davey! duration=878ms; Flags=0, FrameTimelineVsyncId=2825212, IntendedVsync=20352346799168, Vsync=20353096799048, InputEventId=0, HandleInputStart=20353099483251, AnimationStart=20353099486476, PerformTraversalsStart=20353109153651, DrawStart=20353161908631, FrameDeadline=20352596788030, FrameInterval=20353099106676, FrameStartTime=16666666, SyncQueued=20353175744462, SyncStart=20353181574808, IssueDrawCommandsStart=20353181709927, SwapBuffers=20353217772588, FrameCompleted=20353230822176, DequeueBufferDuration=6130, QueueBufferDuration=3614139, GpuCompleted=20353230601643, SwapBuffersCompleted=20353230822176, DisplayPresentTime=73748763197308936, CommandSubmissionCompleted=20353217772588, 
+11-29 22:57:52.284   522   853 I ImeTracker: com.wearless.app:8a3a3086: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+11-29 22:57:52.284   522   853 I ImeTracker: com.wearless.app:8a3a3086: onCancelled at PHASE_SERVER_SHOULD_HIDE
+11-29 22:57:52.343  3733  4436 W om.wearless.app: Verification of java.lang.Object kotlin.collections.ArraysKt___ArraysKt.maxOfWithOrNull(int[], java.util.Comparator, kotlin.jvm.functions.Function1) took 174.810ms (451.92 bytecodes/s) (3016B approximate peak alloc)
+11-29 22:57:52.513  4439  4439 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-29 22:57:52.519  1111  1761 W MediaProvider: isAppCloneUserPair for user 0: false
+11-29 22:57:52.541  4439  4439 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-29 22:57:52.613  3733  3748 D EGL_emulation: app_time_stats: avg=299.17ms min=47.43ms max=759.92ms count=6
+11-29 22:57:52.631  3733  4436 W om.wearless.app: Verification of float kotlin.collections.ArraysKt___ArraysKt.minOf(short[], kotlin.jvm.functions.Function1) took 279.070ms (311.75 bytecodes/s) (3216B approximate peak alloc)
+11-29 22:57:52.643   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-29 22:57:52.643  4439  4441 I Gralloc4: mapper 4.x is not supported
+11-29 22:57:52.547     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-29 22:57:52.952   522   853 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-29 22:57:52.961   522   853 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-29 22:57:52.966   522   539 I ActivityManager: Broadcast completed: result=0
+11-29 22:57:52.977  1111  1801 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:57:53.015  1111  1801 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:57:53.341  1111  1761 I MediaProvider: Deleted 0 1 0 0 0 0 0 items on external_primary due to com.android.shell
+11-29 22:57:53.364   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:53.397   522   849 D WifiNl80211Manager: Scan result ready event
+11-29 22:57:53.399   522   849 D WifiNative: Scan result ready event
+11-29 22:57:55.220   522   849 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+11-29 22:57:56.367   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:57:58.365  1111  1268 D PickerSyncController: syncAllMedia
+11-29 22:57:58.365  1111  1268 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-29 22:57:58.365  1111  1268 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-29 22:57:58.377  1111  1268 D PickerSyncController:    Latest ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/310
+11-29 22:57:58.377  1111  1268 D PickerSyncController:    Cached ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/299
+11-29 22:57:58.377  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=299, latest=Bundle[{last_media_sync_generation=310, media_collection_id=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary}]}
+11-29 22:57:58.377  1111  1268 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:57:58.380  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=299}]. Result count: 0. Cursor count: 0
+11-29 22:57:58.380  1111  1268 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:57:58.381  1111  1268 W PickerDbFacade: Unable to promote cloud media with localId: 1000000072
+11-29 22:57:58.382  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=299}]. Result count: 0. Cursor count: 1
+11-29 22:57:58.382  1111  1268 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-29 22:57:58.382  1111  1268 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-29 22:57:58.382  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-29 22:57:58.382  1111  1268 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-29 22:57:58.382  1111  1268 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-29 22:57:58.382  1111  1268 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-29 22:57:58.382  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-29 22:57:58.383  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-29 22:57:58.383  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-29 22:57:58.383  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-29 22:58:00.065   723   808 D EGL_emulation: app_time_stats: avg=7777.35ms min=38.14ms max=38392.66ms count=5
+11-29 22:58:02.378   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:05.382   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:08.390   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:11.097     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+11-29 22:58:11.397   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:15.721  4451  4451 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-29 22:58:15.741  4451  4451 I AndroidRuntime: Using default boot image
+11-29 22:58:15.743  4451  4451 I AndroidRuntime: Leaving lock profiling enabled
+11-29 22:58:15.755  4451  4451 I app_process: Core platform API reporting enabled, enforcing=false
+11-29 22:58:15.755  4451  4451 I app_process: Using CollectorTypeCC GC.
+11-29 22:58:15.985  4451  4451 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-29 22:58:16.017  4451  4451 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-29 22:58:16.018  4451  4451 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-29 22:58:16.038  4451  4451 W app_process: Unexpected CPU variant for x86: x86_64.
+11-29 22:58:16.038  4451  4451 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-29 22:58:16.046  4451  4451 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-29 22:58:16.049  4451  4451 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-29 22:58:16.155  4451  4451 W libc    : Access denied finding property "ro.product.name_for_attestation"
+11-29 22:58:16.157  4451  4451 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+11-29 22:58:16.157  4451  4451 W libc    : Access denied finding property "ro.product.model_for_attestation"
+11-29 22:58:16.159  4451  4451 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-29 22:58:16.166  4451  4451 D UiAutomationConnection: Created on user UserHandle{0}
+11-29 22:58:16.167  4451  4451 I UiAutomation: Initialized for user 0 on display 0
+11-29 22:58:16.167  4451  4451 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-29 22:58:16.169   522   853 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-29 22:58:16.169   522   853 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-29 22:58:16.174   522   853 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:58:16.176  4451  4463 V UiAutomation: Init UiAutomation@190ea46[id=29, displayId=0, flags=0]
+11-29 22:58:16.190   522   853 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:58:16.262   522   522 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-29 22:58:16.088  4451  4451 W main    : type=1400 audit(0.0:114): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:58:16.152  4451  4451 W main    : type=1400 audit(0.0:115): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:58:16.152  4451  4451 W main    : type=1400 audit(0.0:116): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:58:17.289  4451  4451 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@285966e; boundsInParent: Rect(0, 0 - 0, 56); boundsInScreen: Rect(464, 156 - 464, 212); boundsInWindow: Rect(464, 156 - 464, 212); packageName: com.wearless.app; className: androidx.appcompat.widget.LinearLayoutCompat; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+11-29 22:58:17.306  4451  4451 W AccessibilityNodeInfoDumper: Fetch time: 49ms
+11-29 22:58:17.319   522   849 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:58:17.319   522   849 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-29 22:58:17.321   522   522 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-29 22:58:17.359  4451  4451 D AndroidRuntime: Shutting down VM
+11-29 22:58:17.407   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:20.412   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:23.415   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:26.424   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:31.062  3733  3748 D EGL_emulation: app_time_stats: avg=12816.36ms min=56.28ms max=38268.93ms count=3
+11-29 22:58:31.093   364  1150 D audioserver: FGS Logger Transaction failed
+11-29 22:58:31.093   364  1150 D audioserver: -129
+11-29 22:58:31.106   364   499 D AudioFlinger: mixer(0x7a0ebcc74930) throttle end: throttle time(41)
+11-29 22:58:31.161   364   499 D AudioFlinger: mixer(0x7a0ebcc74930) throttle end: throttle time(33)
+11-29 22:58:31.280   364   499 D audioserver: FGS Logger Transaction failed
+11-29 22:58:31.281   364   499 D audioserver: -129
+11-29 22:58:31.598   332  4471 I resolv  : GetAddrInfoHandler::run: {102 102 103 917607 10154 0}
+11-29 22:58:31.658   332  4472 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-29 22:58:31.762   332  4472 I resolv  : res_nsend: used send_dg 66 terrno: 0
+11-29 22:58:31.764   332  4472 I resolv  : doQuery: rcode=0, ancount=2, return value=66
+11-29 22:58:31.775  3733  4436 D TrafficStats: tagSocket(87) with statsTag=0xffffffff, statsUid=-1
+11-29 22:58:32.045   332  4474 I resolv  : GetAddrInfoHandler::run: {102 102 103 917607 10154 0}
+11-29 22:58:32.063   332  4476 I resolv  : res_nmkquery: (QUERY, IN, A)
+11-29 22:58:32.064   332  4475 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+11-29 22:58:32.086  3733  3748 D EGL_emulation: app_time_stats: avg=40.04ms min=11.08ms max=111.47ms count=24
+11-29 22:58:32.096   332  4475 I resolv  : res_nsend: used send_dg 207 terrno: 0
+11-29 22:58:32.104   332  4475 I resolv  : doQuery: rcode=0, ancount=2, return value=207
+11-29 22:58:32.163   332  4476 I resolv  : res_nsend: used send_dg 184 terrno: 0
+11-29 22:58:32.163   332  4476 I resolv  : doQuery: rcode=0, ancount=4, return value=184
+11-29 22:58:32.441   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:34.099  3733  4196 E GoLog   : {"level":"info","ts":1795982314.0542743,"caller":"tunnel/tcp.go:42","msg":"[TCP] 10.111.0.2:41686 <-> 172.67.167.49:443"}
+11-29 22:58:34.157   338  2277 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3559936
+11-29 22:58:34.733   522   595 W CpuMonitorService: Current CPU frequency (2397790) is greater than maximum CPU frequency (2) for policy ID (0). Skipping CPU frequency policy
+11-29 22:58:35.323  3733  3748 D EGL_emulation: app_time_stats: avg=1618.04ms min=26.22ms max=3209.86ms count=2
+11-29 22:58:35.792  3733  3739 I om.wearless.app: Background young concurrent copying GC freed 77305(2952KB) AllocSpace objects, 2(40KB) LOS objects, 33% free, 5959KB/9010KB, paused 73us,17us total 533.284ms
+11-29 22:58:41.471   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:47.483   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:58:51.602  4481  4481 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-29 22:58:51.617  4481  4481 I AndroidRuntime: Using default boot image
+11-29 22:58:51.618  4481  4481 I AndroidRuntime: Leaving lock profiling enabled
+11-29 22:58:51.627  4481  4481 I app_process: Core platform API reporting enabled, enforcing=false
+11-29 22:58:51.628  4481  4481 I app_process: Using CollectorTypeCC GC.
+11-29 22:58:51.816  4481  4481 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-29 22:58:51.849  4481  4481 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-29 22:58:51.851  4481  4481 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-29 22:58:51.868  4481  4481 W app_process: Unexpected CPU variant for x86: x86_64.
+11-29 22:58:51.868  4481  4481 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-29 22:58:51.873  4481  4481 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-29 22:58:51.875  4481  4481 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-29 22:58:51.947  4481  4481 W libc    : Access denied finding property "ro.product.name_for_attestation"
+11-29 22:58:51.947  4481  4481 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+11-29 22:58:51.947  4481  4481 W libc    : Access denied finding property "ro.product.model_for_attestation"
+11-29 22:58:51.950  4481  4481 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-29 22:58:51.954  4481  4481 D UiAutomationConnection: Created on user UserHandle{0}
+11-29 22:58:51.955  4481  4481 I UiAutomation: Initialized for user 0 on display 0
+11-29 22:58:51.955  4481  4481 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-29 22:58:51.957   522   535 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-29 22:58:51.958   522   535 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-29 22:58:51.961   522   535 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:58:51.962  4481  4493 V UiAutomation: Init UiAutomation@6ea10a[id=30, displayId=0, flags=0]
+11-29 22:58:51.993   522   535 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:58:51.920  4481  4481 W main    : type=1400 audit(0.0:117): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:58:52.122   522   522 W Looper  : Slow dispatch took 128ms main h=com.android.server.accessibility.AccessibilityManagerService$MainHandler c=<recycled PooledLambda@ea42a85> m=0
+11-29 22:58:52.127   522   522 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-29 22:58:51.944  4481  4481 W main    : type=1400 audit(0.0:118): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:58:51.944  4481  4481 W main    : type=1400 audit(0.0:119): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 22:58:53.143  4481  4481 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2859678; boundsInParent: Rect(0, 0 - 0, 56); boundsInScreen: Rect(464, 156 - 464, 212); boundsInWindow: Rect(464, 156 - 464, 212); packageName: com.wearless.app; className: androidx.appcompat.widget.LinearLayoutCompat; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+11-29 22:58:53.186  4481  4481 W AccessibilityNodeInfoDumper: Fetch time: 61ms
+11-29 22:58:53.199   522   535 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 22:58:53.199   522   535 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-29 22:58:53.211   522   522 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-29 22:58:53.226  4481  4481 D AndroidRuntime: Shutting down VM
+11-29 22:58:54.462  4494  4494 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-29 22:58:54.470  1111  3973 W MediaProvider: isAppCloneUserPair for user 0: false
+11-29 22:58:54.475  4494  4494 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-29 22:58:54.475     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-29 22:58:54.537   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-29 22:58:54.537  4494  4496 I Gralloc4: mapper 4.x is not supported
+11-29 22:58:54.723   522  1204 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-29 22:58:54.730   522  1204 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-29 22:58:54.743   522   539 I ActivityManager: Broadcast completed: result=0
+11-29 22:58:54.758  1111  1801 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:58:54.791  1111  1801 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 22:58:55.116  1111  4010 I MediaProvider: Deleted 0 1 0 0 0 0 0 items on external_primary due to com.android.shell
+11-29 22:58:56.499   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:00.041   723   808 D EGL_emulation: app_time_stats: avg=59974.36ms min=59974.36ms max=59974.36ms count=1
+11-29 22:59:00.130  1111  1268 D PickerSyncController: syncAllMedia
+11-29 22:59:00.131  1111  1268 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-29 22:59:00.131  1111  1268 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-29 22:59:00.133  1111  1268 D PickerSyncController:    Latest ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/321
+11-29 22:59:00.134  1111  1268 D PickerSyncController:    Cached ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/310
+11-29 22:59:00.134  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=310, latest=Bundle[{last_media_sync_generation=321, media_collection_id=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary}]}
+11-29 22:59:00.134  1111  1268 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:59:00.135  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=310}]. Result count: 0. Cursor count: 0
+11-29 22:59:00.135  1111  1268 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 22:59:00.137  1111  1268 W PickerDbFacade: Unable to promote cloud media with localId: 1000000073
+11-29 22:59:00.137  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=310}]. Result count: 0. Cursor count: 1
+11-29 22:59:00.137  1111  1268 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-29 22:59:00.137  1111  1268 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-29 22:59:00.137  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-29 22:59:00.137  1111  1268 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-29 22:59:00.137  1111  1268 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-29 22:59:00.137  1111  1268 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-29 22:59:00.137  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-29 22:59:00.141  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-29 22:59:00.141  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-29 22:59:00.141  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-29 22:59:02.514   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:05.633   364  1150 D audioserver: FGS Logger Transaction failed
+11-29 22:59:05.633   364  1150 D audioserver: -129
+11-29 22:59:05.644  3733  4436 D TrafficStats: tagSocket(95) with statsTag=0xffffffff, statsUid=-1
+11-29 22:59:05.658  3733  3748 D EGL_emulation: app_time_stats: avg=1782.63ms min=10.31ms max=29899.14ms count=17
+11-29 22:59:05.704   364   499 D AudioFlinger: mixer(0x7a0ebcc74930) throttle end: throttle time(33)
+11-29 22:59:05.810   364   499 D audioserver: FGS Logger Transaction failed
+11-29 22:59:05.810   364   499 D audioserver: -129
+11-29 22:59:08.690   338  2277 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 3708992
+11-29 22:59:11.091     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+11-29 22:59:11.394  3733  4436 D TrafficStats: tagSocket(95) with statsTag=0xffffffff, statsUid=-1
+11-29 22:59:17.846  3733  3748 D EGL_emulation: app_time_stats: avg=391.45ms min=8.84ms max=11317.76ms count=31
+11-29 22:59:26.554   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:31.288     0     0 I clocksource: timekeeping watchdog on CPU0: hpet wd-wd read-back delay of 162500ns
+11-29 22:59:31.309     0     0 I clocksource: wd-tsc-wd read-back delay of 166500ns, clock-skew test skipped!
+11-29 22:59:32.566   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:34.833   522   595 W CpuMonitorService: Current CPU frequency (2400116) is greater than maximum CPU frequency (2) for policy ID (0). Skipping CPU frequency policy
+11-29 22:59:35.573   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:38.580   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:44.589   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:47.594   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:50.599   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:53.605   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:56.611   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 22:59:59.615   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:00.030   522   551 D ActivityManager: sync unfroze 2347 com.android.settings for 3
+11-29 23:00:00.055   522   551 D ActivityManager: sync unfroze 2076 com.android.keychain for 10
+11-29 23:00:00.083   723   808 D EGL_emulation: app_time_stats: avg=60040.02ms min=60040.02ms max=60040.02ms count=1
+11-29 23:00:00.187  2347  3837 D BatteryUsageDataLoader: loadUsageDataSafely() in the AsyncTask
+11-29 23:00:00.198  2347  2347 D PeriodicJobReceiver: refresh periodic job from action=com.android.settings.battery.action.PERIODIC_JOB_UPDATE
+11-29 23:00:00.210   522  1204 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+11-29 23:00:00.222  2347  2347 D PeriodicJobManager: schedule next alarm job at Nov 30, 2026, 00:00:00
+11-29 23:00:00.282   869   869 E PhoneInterfaceManager: queryModemActivityInfo: invalid response
+11-29 23:00:00.291   522   535 W TelephonyManager: requestModemActivityInfo: Received an invalid ModemActivityInfo
+11-29 23:00:00.291   522   535 W BatteryExternalStatsWorker: error reading modem stats:ERROR_INVALID_INFO_RECEIVED
+11-29 23:00:00.365   522   558 E system_server: Cannot read thread CPU times for PID 522
+11-29 23:00:00.671  2347  3837 W DataProcessor: shouldShowBatteryAttributionList(): 0.1
+11-29 23:00:00.671  2347  3837 W BatteryUsageDataLoader: getBatteryEntryList() returns null or empty content
+11-29 23:00:00.671  2347  3837 D BatteryUsageDataLoader: getBatteryUsageStats() in 483/ms
+11-29 23:00:00.718  2347  3837 D DatabaseUtils: insert() data into database with isFullChargeStart:false
+11-29 23:00:00.719  2347  3837 D DatabaseUtils: sendBatteryEntryData() size=1 in 48/ms
+11-29 23:00:00.721  2347  4514 D AppUsageDataLoader: loadAppUsageDataSafely() in the AsyncTask
+11-29 23:00:00.733  2347  4514 D BatteryUsageContentProvider: getQueryUserId from uri: content://com.android.settings.battery.usage.provider/appUsageLatestTimestamp?userid=0
+11-29 23:00:00.735  2347  4514 D BatteryUsageContentProvider: query app usage latest timestamp 1795982400734 for user 0 in 1/ms
+11-29 23:00:00.741  2347  4514 D DatabaseUtils: getAppUsageStartTimestampOfUser() userId=0 latestTimestamp=Nov 29, 2026, 21:53:18 in 14/ms
+11-29 23:00:00.747  2347  4514 D DataProcessor: getAppUsageEventsForUser(): 0 from 1795978398576 to 1795982400727 in 6/ms
+11-29 23:00:00.747  2347  4514 D DataProcessor: getAppUsageEvents() for all unlocked users in 26/ms
+11-29 23:00:00.761  2347  4514 W DataProcessor: Read 20 relevant events (34 total) from UsageStatsManager
+11-29 23:00:00.761  2347  4514 D AppUsageDataLoader: loadAppUsageData() size=20 in 40/ms
+11-29 23:00:00.819  2347  4514 D DatabaseUtils: insert() app usage events data into database
+11-29 23:00:00.819  2347  4514 D DatabaseUtils: sendAppUsageEventData() size=20 in 58/ms
+11-29 23:00:05.627   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:06.141  4517  4517 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-29 23:00:06.158  4517  4517 I AndroidRuntime: Using default boot image
+11-29 23:00:06.159  4517  4517 I AndroidRuntime: Leaving lock profiling enabled
+11-29 23:00:06.167  4517  4517 I app_process: Core platform API reporting enabled, enforcing=false
+11-29 23:00:06.170  4517  4517 I app_process: Using CollectorTypeCC GC.
+11-29 23:00:06.354  4517  4517 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+11-29 23:00:06.386  4517  4517 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+11-29 23:00:06.387  4517  4517 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+11-29 23:00:06.404  4517  4517 W app_process: Unexpected CPU variant for x86: x86_64.
+11-29 23:00:06.404  4517  4517 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+11-29 23:00:06.410  4517  4517 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+11-29 23:00:06.411  4517  4517 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+11-29 23:00:06.498  4517  4517 W libc    : Access denied finding property "ro.product.name_for_attestation"
+11-29 23:00:06.499  4517  4517 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+11-29 23:00:06.499  4517  4517 W libc    : Access denied finding property "ro.product.model_for_attestation"
+11-29 23:00:06.501  4517  4517 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+11-29 23:00:06.506  4517  4517 D UiAutomationConnection: Created on user UserHandle{0}
+11-29 23:00:06.506  4517  4517 I UiAutomation: Initialized for user 0 on display 0
+11-29 23:00:06.506  4517  4517 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+11-29 23:00:06.508   522  3536 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+11-29 23:00:06.508   522  3536 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+11-29 23:00:06.444  4517  4517 W main    : type=1400 audit(0.0:120): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 23:00:06.553   522  3536 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 23:00:06.556  4517  4529 V UiAutomation: Init UiAutomation@611ddcd[id=31, displayId=0, flags=0]
+11-29 23:00:06.629   522   522 D BatterySaverPolicy: accessibility changed to true, updating policy.
+11-29 23:00:06.642   522  1271 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 23:00:06.496  4517  4517 W main    : type=1400 audit(0.0:121): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 23:00:06.496  4517  4517 W main    : type=1400 audit(0.0:122): avc:  denied  { read } for  name="u:object_r:build_attestation_prop:s0" dev="tmpfs" ino=86 scontext=u:r:shell:s0 tcontext=u:object_r:build_attestation_prop:s0 tclass=file permissive=0
+11-29 23:00:07.644  4517  4517 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2859682; boundsInParent: Rect(0, 0 - 0, 56); boundsInScreen: Rect(464, 156 - 464, 212); boundsInWindow: Rect(464, 156 - 464, 212); packageName: com.wearless.app; className: androidx.appcompat.widget.LinearLayoutCompat; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+11-29 23:00:07.666  4517  4517 W AccessibilityNodeInfoDumper: Fetch time: 47ms
+11-29 23:00:07.674   522  3536 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+11-29 23:00:07.675   522  3536 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+11-29 23:00:07.731   723   757 W Looper  : Slow dispatch took 37ms wmshell.main h=android.view.ViewRootImpl$ViewRootHandler c=android.view.accessibility.AccessibilityManager$$ExternalSyntheticLambda1@3785534 m=0
+11-29 23:00:07.734  4517  4517 D AndroidRuntime: Shutting down VM
+11-29 23:00:07.743   522   522 D BatterySaverPolicy: accessibility changed to false, updating policy.
+11-29 23:00:08.631   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:08.983  4530  4530 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+11-29 23:00:08.988  1111  3973 W MediaProvider: isAppCloneUserPair for user 0: false
+11-29 23:00:08.993  4530  4530 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+11-29 23:00:09.059   147   147 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+11-29 23:00:08.988     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+11-29 23:00:09.061  4530  4532 I Gralloc4: mapper 4.x is not supported
+11-29 23:00:09.239   522  1271 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+11-29 23:00:09.246   522  1271 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+11-29 23:00:09.254   522   539 I ActivityManager: Broadcast completed: result=0
+11-29 23:00:09.256  1111  1801 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 23:00:09.298  1111  1801 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+11-29 23:00:09.613  1111  3973 I MediaProvider: Deleted 0 1 0 0 0 0 0 items on external_primary due to com.android.shell
+11-29 23:00:11.090     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+11-29 23:00:11.640   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:11.865   522   550 I UsageStatsService: User[0] Flushing usage stats to disk
+11-29 23:00:14.647  1111  1268 D PickerSyncController: syncAllMedia
+11-29 23:00:14.649  1111  1268 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+11-29 23:00:14.649  1111  1268 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+11-29 23:00:14.654  1111  1268 D PickerSyncController:    Latest ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/332
+11-29 23:00:14.654  1111  1268 D PickerSyncController:    Cached ID/Gen=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary/321
+11-29 23:00:14.654  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=321, latest=Bundle[{last_media_sync_generation=332, media_collection_id=1407:2b85369b-ddb8-43a6-b5a1-bef64b323b59:external_primary}]}
+11-29 23:00:14.654  1111  1268 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 23:00:14.656  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=321}]. Result count: 0. Cursor count: 0
+11-29 23:00:14.657  1111  1268 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+11-29 23:00:14.658  1111  1268 W PickerDbFacade: Unable to promote cloud media with localId: 1000000074
+11-29 23:00:14.658  1111  1268 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.SYNC_GENERATION=321}]. Result count: 0. Cursor count: 1
+11-29 23:00:14.659  1111  1268 D PickerSyncController: syncAllMediaFromProvider() CLOUD, auth=null, retry=true
+11-29 23:00:14.659  1111  1268 D PickerSyncController: getSyncRequestParams() CLOUD, auth=null
+11-29 23:00:14.659  1111  1268 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_RESET, gen=0, latest=null}
+11-29 23:00:14.659  1111  1268 I PickerSyncController: Executing SyncReset. isLocal: false. authority: null
+11-29 23:00:14.659  1111  1268 I PickerSyncController: SyncReset. isLocal:false. authority: null. result count: 0
+11-29 23:00:14.659  1111  1268 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+11-29 23:00:14.659  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: true. authority: com.android.providers.media.photopicker. albumId: null
+11-29 23:00:14.659  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: com.android.providers.media.photopicker. albumId: null. Result count: 0
+11-29 23:00:14.659  1111  1268 I PickerSyncController: Executing SyncAlbumReset. isLocal: false. authority: null. albumId: null
+11-29 23:00:14.659  1111  1268 I PickerSyncController: Successfully executed SyncResetAlbum. authority: null. albumId: null. Result count: 0
+11-29 23:00:17.660   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:20.113   522   598 D ActivityManager: freezing 2347 com.android.settings
+11-29 23:00:20.116   522   598 D ActivityManager: freezing 2076 com.android.keychain
+11-29 23:00:20.666   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:23.671   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:26.678   723   723 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+11-29 23:00:31.419     0     0 I logd    : logdr: UID=2000 GID=2000 PID=4540 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

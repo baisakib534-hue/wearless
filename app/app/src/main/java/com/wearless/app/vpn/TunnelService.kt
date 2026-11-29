@@ -7,9 +7,12 @@ import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
+import android.net.IpPrefix
+import java.net.InetAddress
 import android.net.VpnService
 import android.os.Build
 import android.os.ParcelFileDescriptor
+import android.util.Log
 import androidx.core.app.NotificationCompat
 import com.wearless.app.MainActivity
 import com.wearless.app.R
@@ -45,6 +48,7 @@ class TunnelService : VpnService() {
         const val NOTIFICATION_ID = 1
         const val ACTION_START = "com.wearless.app.vpn.START"
         const val ACTION_STOP = "com.wearless.app.vpn.STOP"
+        private const val TAG = "WearlessTunnel"
 
         /** TUN interface parameters. MTU 1500 is conservative; Tune if needed. */
         private const val TUN_ADDRESS = "10.111.0.2"
@@ -74,6 +78,7 @@ class TunnelService : VpnService() {
                 // Extract the embedded engine before the foreground notification
                 // and before BondingBridge.start checks /files/mqvpn.
                 val enginePresent = MqvpnBinaryExtractor.isPresent(this)
+                Log.i(TAG, "service start: enginePresent=" + enginePresent + " action=" + intent?.action)
                 if (!enginePresent) {
                     BondingBridge.state.value = BondingBridge.State.Failed(
                         "ENGINE_NOT_INSTALLED: mqvpn engine not found on this device"
@@ -124,6 +129,7 @@ class TunnelService : VpnService() {
     }
 
     private fun startTunnel() {
+        Log.i(TAG, "startTunnel: begin")
         // Idempotence guard: if already running, tear down old TUN first.
         if (engineStarted) {
             stopTunnel()
@@ -135,17 +141,20 @@ class TunnelService : VpnService() {
 
         val prepared = prepare(this)
         if (prepared != null) {
+            Log.w(TAG, "startTunnel: VPN consent missing")
             BondingBridge.state.value = BondingBridge.State.Stopped
             return
         }
 
         val cfg = NodeConfigStore.get(this)
         if (cfg == null) {
+            Log.e(TAG, "startTunnel: no node config")
             BondingBridge.state.value = BondingBridge.State.Failed("No node configured")
             return
         }
 
         val links = AndroidLinkHandle.discover(this)
+        Log.i(TAG, "startTunnel: server=" + cfg.serverAddress + " links=" + links.map { it.id })
         // Parse the persisted scheduler preference ("WLB", "MIN_RTT", or "auto"/null).
         val scheduler = when (cfg.scheduler.uppercase()) {
             "WLB" -> Scheduler.WLB
@@ -156,6 +165,7 @@ class TunnelService : VpnService() {
             cfg.serverAddress, cfg.keyRef, scheduler, cfg.reorderBuffer, links
         )
         engineStarted = result.isSuccess
+        Log.i(TAG, "startTunnel: bonding result=" + result.isSuccess + " state=" + BondingBridge.state.value::class.simpleName)
 
         if (!engineStarted) {
             BondingBridge.state.value = BondingBridge.State.Failed(
@@ -171,10 +181,12 @@ class TunnelService : VpnService() {
             .addRoute("0.0.0.0", 0)
             .addDnsServer(TUN_DNS)
             .setMtu(TUN_MTU)
+            .excludeRoute(IpPrefix(InetAddress.getByName(TUN_DNS), 32))
             // Do NOT call setBlocking(true) — default false is correct; the
             // service thread must not block on TUN I/O.
 
         val iface = builder.establish()
+        Log.i(TAG, "startTunnel: TUN establish=" + (iface != null))
         if (iface == null) {
             BondingBridge.state.value = BondingBridge.State.Failed("TUN establish failed")
             engineStarted = false
@@ -193,6 +205,7 @@ class TunnelService : VpnService() {
         // authenticated Wearless WebSocket -> node egress socket. This never
         // dials destinations directly from the phone.
         try {
+            Log.i(TAG, "startTunnel: starting userspace data plane fd=" + iface.fd)
             Wearless.start(
                 "wss://${cfg.serverAddress}",
                 cfg.keyRef,
@@ -205,7 +218,20 @@ class TunnelService : VpnService() {
                 },
                 iface.fd.toLong()
             )
+            Wearless.startKeepalive(
+                "wss://${cfg.serverAddress}",
+                cfg.keyRef,
+                object : wearless.ProtectFunc {
+                    override fun protect(fd: Long) {
+                        if (!this@TunnelService.protect(fd.toInt())) {
+                            throw IOException("keepalive socket protect failed")
+                        }
+                    }
+                }
+            )
+            Log.i(TAG, "startTunnel: userspace data plane started")
         } catch (e: Throwable) {
+            Log.e(TAG, "startTunnel: userspace data plane failed", e)
             stopTunnel()
             BondingBridge.state.value = BondingBridge.State.Failed(
                 "Userspace tunnel start failed: ${e.message}"
@@ -222,6 +248,7 @@ class TunnelService : VpnService() {
      * would call startWatchdog(), which cancels the very job running it.
      */
     private fun restartTunnel() {
+        Log.i(TAG, "restartTunnel")
         stopTunnel()
         startTunnel()
     }
@@ -232,6 +259,7 @@ class TunnelService : VpnService() {
      * state and stops trying.
      */
     private fun startWatchdog() {
+        Log.i(TAG, "startWatchdog")
         watchdog?.cancel()
         watchdog = scope.launch {
             var attempt = 0
@@ -263,11 +291,13 @@ class TunnelService : VpnService() {
     }
 
     private fun stopTunnel() {
+        Log.i(TAG, "stopTunnel")
         watchdog?.cancel()
         watchdog = null
         tunFd?.close()
         tunFd = null
         try {
+            Wearless.stopKeepalive()
             Wearless.stop()
         } catch (_: Throwable) {
             // Stop best effort; no fake success or failure.
@@ -277,11 +307,13 @@ class TunnelService : VpnService() {
     }
 
     override fun onRevoke() {
+        Log.w(TAG, "onRevoke")
         stopTunnel()
         stopSelf()
     }
 
     override fun onDestroy() {
+        Log.w(TAG, "onDestroy")
         stopTunnel()
         scope.cancel()
         super.onDestroy()

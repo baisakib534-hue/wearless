@@ -28,6 +28,13 @@ type wearlessProxy struct {
 	config ProxyConfig
 }
 
+const (
+	outerDialTimeout          = 75 * time.Second
+	websocketHandshakeTimeout = 75 * time.Second
+	connectResponseTimeout    = 15 * time.Second
+	coldStartRetryDelay       = 2 * time.Second
+)
+
 func (p *wearlessProxy) DialContext(ctx context.Context, metadata *M.Metadata) (net.Conn, error) {
 	if metadata == nil {
 		return nil, errors.New("wearless: nil metadata")
@@ -62,12 +69,26 @@ func newTunnelConn(ctx context.Context, config ProxyConfig, destination string) 
 	header.Set("Authorization", "Bearer "+config.AuthKey)
 
 	dialer := &websocket.Dialer{
-		HandshakeTimeout: 10 * time.Second,
+		HandshakeTimeout: websocketHandshakeTimeout,
 		NetDialContext:   protectDialContext(config.Protect),
 	}
 	ws, _, err := dialer.DialContext(ctx, endpoint, header)
 	if err != nil {
-		return nil, fmt.Errorf("wearless: websocket dial %s failed: %w", safeEndpoint(endpoint), err)
+		// Render free instances can sleep after 15 idle minutes. A first dial
+		// may hit a slow wake-up; retry once after the service has begun boot.
+		if ctx.Err() != nil {
+			return nil, fmt.Errorf("wearless: websocket dial %s failed: %w", safeEndpoint(endpoint), err)
+		}
+		select {
+		case <-time.After(coldStartRetryDelay):
+		case <-ctx.Done():
+			return nil, fmt.Errorf("wearless: websocket dial %s failed: %w", safeEndpoint(endpoint), err)
+		}
+		wss, _, retryErr := dialer.DialContext(ctx, endpoint, header)
+		if retryErr != nil {
+			return nil, fmt.Errorf("wearless: websocket dial %s failed after retry: %w", safeEndpoint(endpoint), retryErr)
+		}
+		ws = wss
 	}
 	conn := &tunnelConn{config: config, destination: destination, ws: ws}
 	if err := conn.connect(); err != nil {
@@ -87,7 +108,7 @@ func (c *tunnelConn) connect() error {
 	if err := c.ws.WriteMessage(websocket.BinaryMessage, protocol.EncodeFrame(request)); err != nil {
 		return fmt.Errorf("wearless: CONNECT send failed: %w", err)
 	}
-	_ = c.ws.SetReadDeadline(time.Now().Add(10 * time.Second))
+	_ = c.ws.SetReadDeadline(time.Now().Add(connectResponseTimeout))
 	messageType, message, err := c.ws.ReadMessage()
 	if err != nil {
 		return fmt.Errorf("wearless: CONNECT response read failed: %w", err)
@@ -227,35 +248,22 @@ func safeEndpoint(endpoint string) string {
 }
 
 func protectDialContext(protect ProtectFunc) func(context.Context, string, string) (net.Conn, error) {
-	dialer := &net.Dialer{Timeout: 10 * time.Second}
+	dialer := &net.Dialer{
+		Timeout: outerDialTimeout,
+		Control: func(network, address string, raw syscall.RawConn) error {
+			if protect == nil {
+				return nil
+			}
+			var protectErr error
+			if err := raw.Control(func(fd uintptr) {
+				protectErr = protect.Protect(int(fd))
+			}); err != nil {
+				return err
+			}
+			return protectErr
+		},
+	}
 	return func(ctx context.Context, network, address string) (net.Conn, error) {
-		conn, err := dialer.DialContext(ctx, network, address)
-		if err != nil {
-			return nil, err
-		}
-		if protect == nil {
-			return conn, nil
-		}
-		rawConn, ok := conn.(syscall.Conn)
-		if !ok {
-			return conn, nil
-		}
-		raw, rawErr := rawConn.SyscallConn()
-		if rawErr != nil {
-			_ = conn.Close()
-			return nil, rawErr
-		}
-		var protectErr error
-		if err := raw.Control(func(fd uintptr) {
-			protectErr = protect.Protect(int(fd))
-		}); err != nil {
-			_ = conn.Close()
-			return nil, err
-		}
-		if protectErr != nil {
-			_ = conn.Close()
-			return nil, protectErr
-		}
-		return conn, nil
+		return dialer.DialContext(ctx, network, address)
 	}
 }

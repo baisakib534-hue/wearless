@@ -31,6 +31,15 @@ type stackHandle struct {
 	tunnel *tunnel.Tunnel
 }
 
+// TunnelStats is a real measured snapshot of the userspace data plane.
+// Rx is download bytes and Tx is upload bytes. Connections is the current active TCP flow count.
+type TunnelStats struct {
+	Running     bool
+	Rx          int64
+	Tx          int64
+	Connections int
+}
+
 // ProtectFunc is implemented by the Android service to protect outer sockets.
 // gomobile cannot bind Go func fields.
 type ProtectFunc interface {
@@ -98,6 +107,24 @@ func Stop() error {
 	h.stack.Close()
 	h.device.Close()
 	return nil
+}
+
+// Stats returns measured counters from the tun2socks statistic manager. It returns false when the tunnel is not running so callers never mistake zero values for measured values.
+func Stats() *TunnelStats {
+	stateMu.Lock()
+	running := stackRef != nil
+	stateMu.Unlock()
+	if !running {
+		return &TunnelStats{}
+	}
+
+	snapshot := statistic.DefaultManager.Snapshot()
+	return &TunnelStats{
+		Running:     true,
+		Rx:          snapshot.DownloadTotal,
+		Tx:          snapshot.UploadTotal,
+		Connections: len(snapshot.Connections),
+	}
 }
 
 func controlRawConn(c syscall.RawConn, protect ProtectFunc) error {

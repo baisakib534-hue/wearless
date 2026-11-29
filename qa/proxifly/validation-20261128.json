@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "endpoint": "https://api.proxifly.dev/proxy?protocol=http&quantity=20&format=json",
+    "tested": 20,
+    "alive": 2,
+    "alivePercent": 10.0,
+    "avgLatencyMs": 214,
+    "minLatencyMs": 54,
+    "maxLatencyMs": 373,
+    "fetchedAt": "2026-11-28 14:48:52 UTC"
+  },
+  "note": "First validation completed and summary was captured. Detailed per-proxy array was not persisted because the output directory did not exist at write time. A second attempt returned: You have reached your daily usage limit for credits (4/4). Your monthly limit is 100. (unnamed/i4I6iWtthZKYDH)",
+  "proxies": []
+}

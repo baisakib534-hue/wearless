@@ -56,4 +56,31 @@
     <string name="link_data">Data used</string>
     <string name="link_on">on</string>
     <string name="link_off">off</string>
+<!-- Proxy pool / community Wi-Fi / Banglalink. -->
+    <string name="proxy_pool_title">Proxy Pool</string>
+    <string name="proxy_pool_button">Proxy Pool</string>
+    <string name="pool_enable_label">Rotating exit pool (optional)</string>
+    <string name="pool_disabled">Pool disabled — traffic stays direct.</string>
+    <string name="pool_validating">Pool enabled — validating exits…</string>
+    <string name="pool_no_list">No proxy list available. Tap Pre-download when online.</string>
+    <string name="pool_fetch_failed">Pre-download failed — check connection or try again later.</string>
+    <string name="pool_installed_n">Pool installed: %1$d candidate exits.</string>
+    <string name="pool_depleted">No validated exit available (all quarantined or failed).</string>
+    <string name="pool_current_exit">Current exit: %1$s</string>
+    <string name="pool_stats"> · validated %1$d · quarantined %2$d · rotations %3$d</string>
+    <string name="pool_preload">Pre-download list (offline cache)</string>
+    <string name="pool_validate">Validate and rotate</string>
+    <string name="wifi_title">Free / community Wi-Fi</string>
+    <string name="wifi_online">Online: %1$s (probe 204 OK)</string>
+    <string name="wifi_captive">Captive portal detected on %1$s — sign-in required.</string>
+    <string name="wifi_probe_failed">Probe could not run — status unknown.</string>
+    <string name="wifi_hold_portal"> Held out of bonding until portal sign-in.</string>
+    <string name="wifi_hold_unknown"> Held until probe succeeds.</string>
+    <string name="wifi_community"> Known community SSID.</string>
+    <string name="wifi_open_portal">Open portal sign-in page</string>
+    <string name="cell_title">Cellular leg</string>
+    <string name="cell_unknown">SIM / carrier unknown — not measured.</string>
+    <string name="cell_banglalink_future">%1$s: Banglalink detected — reserved as FUTURE low-priority intermittent leg. Not used today.</string>
+    <string name="cell_other">%1$s — eligible cellular leg.</string>
+    <string name="unknown">unknown</string>
 </resources>

@@ -11,6 +11,7 @@ import com.wearless.bonding.MqvpnEngineAdapter
 import com.wearless.bonding.LinkKind
 import com.wearless.bonding.Scheduler
 import com.wearless.app.link.AndroidLinkHandle
+import android.util.Log
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -51,6 +52,14 @@ object BondingBridge {
 
     val state = MutableStateFlow<State>(State.Stopped)
     private var engine: BondingEngine? = null
+
+    /** Real measured userspace counters from the embedded Go data plane. Returns null when not running — never a fabricated zero. */
+    fun measuredTunnelStats(): wearless.TunnelStats? = try {
+        val result = wearless.Wearless.stats()
+        if (result.getRunning()) result else null
+    } catch (_: Throwable) {
+        null
+    }
 
     /** True when the bonding classes are packaged and an engine instance exists. */
     fun isEngineAvailable(): Boolean = engine != null ||
@@ -94,12 +103,14 @@ object BondingBridge {
         val result = e.start(config, bondingLinks)
         state.value = if (result.isSuccess) State.Running
         else State.Failed(result.exceptionOrNull()?.message ?: "engine start failed")
+        Log.i("WearlessBond", "start result=" + result.isSuccess + " state=" + state.value::class.simpleName)
         return result
     }
 
     fun stop() {
         engine?.stop()
         state.value = State.Stopped
+        Log.i("WearlessBond", "stop")
     }
 
     /**

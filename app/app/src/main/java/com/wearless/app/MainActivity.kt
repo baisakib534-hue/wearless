@@ -5,13 +5,17 @@ import android.net.VpnService
 import android.os.Build
 import android.os.Bundle
 import android.os.PowerManager
+import android.util.Log
 import android.provider.Settings
 import android.view.LayoutInflater
 import android.view.View
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import kotlinx.coroutines.delay
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.card.MaterialCardView
 import com.wearless.app.bonding.BondingBridge
@@ -56,8 +60,12 @@ class MainActivity : AppCompatActivity() {
         findViewById<MaterialButton>(R.id.resourceMonitorButton).setOnClickListener {
             startActivity(Intent(this, ResourceMonitorActivity::class.java))
         }
+        findViewById<MaterialButton>(R.id.proxyPoolButton).setOnClickListener {
+            startActivity(Intent(this, ProxyPoolActivity::class.java))
+        }
 
         toggleButton.setOnClickListener {
+            Log.i(TAG, "toggleButton click: state=" + BondingBridge.state.value::class.simpleName)
             if (BondingBridge.state.value is BondingBridge.State.Running) {
                 stopService(Intent(this, TunnelService::class.java).apply {
                     action = TunnelService.ACTION_STOP
@@ -72,6 +80,17 @@ class MainActivity : AppCompatActivity() {
         }
 
         renderState()
+
+        // Poll real counters while the UI is visible. Values come only from
+        // the embedded Go data plane; no values are invented here.
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                while (true) {
+                    delay(1_000)
+                    renderState()
+                }
+            }
+        }
     }
 
     override fun onResume() {
@@ -139,16 +158,18 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun renderState() {
-        when (val s = BondingBridge.state.value) {
+        val s = BondingBridge.state.value
+        Log.i(TAG, "renderState: " + s::class.simpleName)
+        when (s) {
             is BondingBridge.State.Running -> {
                 val links = AndroidLinkHandle.discover(this)
                 statusText.text = getString(R.string.status_bonding_n, links.size)
                 toggleButton.text = getString(R.string.action_stop)
                 // Real speeds come only from the engine's snapshot. Until the
                 // engine is wired and measured, display the literal string.
-                val snap = BondingBridge.snapshot(AndroidLinkHandle.toAppLinks(links))
-                speedText.text = if (snap.isMeasured) {
-                    formatBps(snap.aggregatedRxBps ?: 0L)
+                val measured = BondingBridge.measuredTunnelStats()
+                speedText.text = if (measured != null) {
+                    "↓ " + formatBytes(measured.rx) + " · ↑ " + formatBytes(measured.tx) + " · " + measured.connections + " flows"
                 } else {
                     getString(R.string.not_measured)
                 }
@@ -207,8 +228,15 @@ class MainActivity : AppCompatActivity() {
         if (bps >= 1_000_000) "%.1f Mbps".format(bps / 1_000_000.0)
         else "%.0f kbps".format(bps / 1_000.0)
 
-    private fun formatBytes(b: Long): String =
+    private fun formatBytes(b: Long): String {
         // Use 1000-based units consistently (1 kB = 1000 bytes, 1 MB = 1,000,000 bytes).
-        if (b >= 1_000_000_000) "%.2f GB".format(b / 1_000_000_000.0)
-        else "%.1f MB".format(b / 1_000_000.0)
+        return if (b >= 1_000_000_000) "%.2f GB".format(b / 1_000_000_000.0)
+        else if (b >= 1_000_000) "%.1f MB".format(b / 1_000_000.0)
+        else if (b >= 1_000) "%.1f kB".format(b / 1_000.0)
+        else "$b B"
+    }
+
+    private companion object {
+        private const val TAG = "WearlessUI"
+    }
 }
