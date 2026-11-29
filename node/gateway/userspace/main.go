@@ -37,6 +37,24 @@ type server struct {
 	closeMu       sync.Mutex
 }
 
+func (s *server) isAllowedIP(ip net.IP) bool {
+	if ip == nil {
+		return false
+	}
+	for host := range s.allowedHosts {
+		ips, err := net.LookupIP(host)
+		if err != nil {
+			continue
+		}
+		for _, resolved := range ips {
+			if resolved.Equal(ip) {
+				return true
+			}
+		}
+	}
+	return false
+}
+
 func (s *server) active() int64 {
 	s.activeConnsMu.Lock()
 	defer s.activeConnsMu.Unlock()
@@ -93,7 +111,10 @@ func (s *server) authorizeAddress(address string) (string, error) {
 	}
 	if len(s.allowedHosts) > 0 {
 		if _, ok := s.allowedHosts[strings.ToLower(host)]; !ok {
-			return "", fmt.Errorf("host not allowed: %s", host)
+			ip := net.ParseIP(host)
+			if ip == nil || !s.isAllowedIP(ip) {
+				return "", fmt.Errorf("host not allowed: %s", host)
+			}
 		}
 		return net.JoinHostPort(host, portText), nil
 	}
