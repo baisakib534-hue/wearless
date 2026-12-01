@@ -1,0 +1,43 @@
+command: gomobile bind -v -target=android -androidapi 26 -o app/app/libs/wearless.aar . (cwd: android/)
+gomobile env: GOPATH=.tools\go-path GOMODCACHE=.gopath\pkg\mod GOCACHE=.gocache PATH+=.tools\go\bin .tools\go-path\bin C:\Users\sakim\tools\jdk17\bin
+--- verbose build tail (ABI compile lists truncated) ---
+gobind/gobind
+gobind/gobind
+gobind/gobind
+gobind/gobind
+aar: AndroidManifest.xml
+aar: proguard.txt
+aar: classes.jar
+jar: META-INF/MANIFEST.MF
+jar: go/Seq$GoObject.class
+jar: go/Seq$GoRef.class
+jar: go/Seq$GoRefQueue$1.class
+jar: go/Seq$GoRefQueue.class
+jar: go/Seq$Proxy.class
+jar: go/Seq$Ref.class
+jar: go/Seq$RefMap.class
+jar: go/Seq$RefTracker.class
+jar: go/Seq.class
+jar: go/Universe$proxyerror.class
+jar: go/Universe.class
+jar: go/error.class
+jar: wearless/ProtectFunc.class
+jar: wearless/ProxyConfig.class
+jar: wearless/TunnelStats.class
+jar: wearless/Wearless$proxyProtectFunc.class
+jar: wearless/Wearless.class
+aar: jni/armeabi-v7a/libgojni.so
+aar: jni/arm64-v8a/libgojni.so
+aar: jni/x86/libgojni.so
+aar: jni/x86_64/libgojni.so
+aar: R.txt
+aar: res/
+jar: META-INF/MANIFEST.MF
+jar: go/Seq.java
+jar: go/Universe.java
+jar: go/error.java
+jar: wearless/ProtectFunc.java
+jar: wearless/ProxyConfig.java
+jar: wearless/TunnelStats.java
+jar: wearless/Wearless.java
+

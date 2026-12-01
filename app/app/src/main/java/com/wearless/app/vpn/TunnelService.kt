@@ -7,8 +7,6 @@ import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
-import android.net.IpPrefix
-import java.net.InetAddress
 import android.net.VpnService
 import android.os.Build
 import android.os.ParcelFileDescriptor
@@ -181,7 +179,6 @@ class TunnelService : VpnService() {
             .addRoute("0.0.0.0", 0)
             .addDnsServer(TUN_DNS)
             .setMtu(TUN_MTU)
-            .excludeRoute(IpPrefix(InetAddress.getByName(TUN_DNS), 32))
             // Do NOT call setBlocking(true) — default false is correct; the
             // service thread must not block on TUN I/O.
 
@@ -319,4 +316,3 @@ class TunnelService : VpnService() {
         super.onDestroy()
     }
 }
-

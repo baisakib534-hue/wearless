@@ -8,15 +8,26 @@ import (
 )
 
 const (
-	ProtocolVersion  byte = 1
-	HandshakePath         = "/wearless/v1"
-	maxFrame              = 32 * 1024
-	headerLength          = 10
-	udpAddressLength      = 16
-	udpPortOffset         = 16
-	udpDataOffset         = 18
-	udpHeaderLength       = 18
+	// ProtocolVersion is the current frame version. Version 2 keeps every
+	// version 1 frame type and the wire format byte-for-byte and adds the
+	// UDP_SEND / UDP_DATA datagram frames. A peer built for version 1 keeps
+	// working: it refuses only frames that arrive with version 2 and every
+	// version 1 TCP flow is unaffected.
+	ProtocolVersion byte = 2
+	// MinProtocolVersion is the oldest frame version this build still decodes,
+	// so an already deployed v1 peer keeps flowing TCP unchanged.
+	MinProtocolVersion byte = 1
+	HandshakePath     = "/wearless/v1"
+	maxFrame          = 32 * 1024
+	headerLength      = 10
+	udpAddressLength  = 16
+	udpPortOffset     = 16
+	udpDataOffset     = 18
+	udpHeaderLength   = 18
 )
+
+// SupportedVersions lists the frame versions understood by this build.
+func SupportedVersions() []byte { return []byte{MinProtocolVersion, ProtocolVersion} }
 
 type FrameType byte
 
@@ -74,6 +85,10 @@ func EncodeFrame(frame Frame) []byte {
 	return buf
 }
 
+// DecodeFrame accepts any frame whose version is inside the supported range.
+// Frames below MinProtocolVersion or above ProtocolVersion are rejected with an
+// error that names the supported versions so operators can see whether a peer
+// is deployed behind (v1) or ahead (v3+).
 func DecodeFrame(input []byte) (Frame, error) {
 	if len(input) == 0 {
 		return Frame{}, errors.New("protocol: empty frame")
@@ -81,8 +96,8 @@ func DecodeFrame(input []byte) (Frame, error) {
 	if len(input) < headerLength {
 		return Frame{}, fmt.Errorf("protocol: short header: got %d bytes, want %d", len(input), headerLength)
 	}
-	if input[0] != ProtocolVersion {
-		return Frame{}, fmt.Errorf("protocol: unsupported version %d", input[0])
+	if input[0] < MinProtocolVersion || input[0] > ProtocolVersion {
+		return Frame{}, fmt.Errorf("protocol: unsupported version %d (supported %d and %d)", input[0], MinProtocolVersion, ProtocolVersion)
 	}
 	if len(input) > maxFrame {
 		return Frame{}, fmt.Errorf("protocol: frame too large: %d bytes, max %d", len(input), maxFrame)
@@ -101,6 +116,9 @@ func DecodeFrame(input []byte) (Frame, error) {
 	}, nil
 }
 
+// EncodeUdpPayload packs a UDP datagram for UDP_SEND / UDP_DATA frames:
+// 16 raw destination address bytes, 2 big-endian port bytes, then the datagram.
+// The 4-in-6 form is emitted so both stacks agree on a fixed-length header.
 func EncodeUdpPayload(ip netip.Addr, port uint16, datagram []byte) []byte {
 	address := ip.As16()
 	payload := make([]byte, udpHeaderLength+len(datagram))
@@ -110,6 +128,8 @@ func EncodeUdpPayload(ip netip.Addr, port uint16, datagram []byte) []byte {
 	return payload
 }
 
+// DecodeUdpPayload unpacks a UDP_SEND / UDP_DATA payload. IPv4 arrives as
+// 4-in-6 and is unmapped back to plain IPv4.
 func DecodeUdpPayload(payload []byte) (netip.Addr, uint16, []byte, error) {
 	if len(payload) < udpHeaderLength {
 		return netip.Addr{}, 0, nil, fmt.Errorf("protocol: short UDP payload: got %d bytes, want at least %d", len(payload), udpHeaderLength)

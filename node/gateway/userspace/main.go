@@ -7,10 +7,12 @@ import (
 	"log"
 	"net"
 	"net/http"
+	"net/netip"
 	"os"
 	"strconv"
 	"strings"
 	"sync"
+	"sync/atomic"
 	"time"
 
 	"github.com/gorilla/websocket"
@@ -19,6 +21,15 @@ import (
 )
 
 const readHeaderTimeout = 15 * time.Second
+
+// UDP flow tuning. The node never blocks the tunnel connection while a UDP
+// peer is silent: each flow reads on its own goroutine under its own deadline,
+// so DNS, QUIC and TCP traffic multiplex concurrently on one WebSocket.
+const (
+	udpIdleTimeout     = 90 * time.Second
+	udpSweepInterval   = 30 * time.Second
+	udpMaxFlowsPerConn = 512
+)
 
 var upgrader = websocket.Upgrader{
 	ReadBufferSize:  32 * 1024,
@@ -31,9 +42,11 @@ type server struct {
 	allowedHosts  map[string]struct{}
 	allowPrivate  bool
 	activeConns   int64
-	activeConnsMu sync.Mutex
+	activeMu      sync.Mutex
 	totalConns    uint64
-	totalConnsMu  sync.Mutex
+	totalMu       sync.Mutex
+	udpFlowsTotal uint64
+	udpFlowActive atomic.Int64
 	closeMu       sync.Mutex
 }
 
@@ -56,30 +69,43 @@ func (s *server) isAllowedIP(ip net.IP) bool {
 }
 
 func (s *server) active() int64 {
-	s.activeConnsMu.Lock()
-	defer s.activeConnsMu.Unlock()
+	s.activeMu.Lock()
+	defer s.activeMu.Unlock()
 	return s.activeConns
 }
 
 func (s *server) incActive() {
-	s.activeConnsMu.Lock()
+	s.activeMu.Lock()
 	s.activeConns++
-	s.activeConnsMu.Unlock()
+	s.activeMu.Unlock()
 }
 
 func (s *server) decActive() {
-	s.activeConnsMu.Lock()
+	s.activeMu.Lock()
 	s.activeConns--
-	s.activeConnsMu.Unlock()
+	s.activeMu.Unlock()
 }
 
 func (s *server) incTotal() uint64 {
-	s.totalConnsMu.Lock()
+	s.totalMu.Lock()
 	s.totalConns++
 	n := s.totalConns
-	s.totalConnsMu.Unlock()
+	s.totalMu.Unlock()
 	return n
 }
+
+func (s *server) incUDPFlows() uint64 {
+	s.totalMu.Lock()
+	s.udpFlowsTotal++
+	n := s.udpFlowsTotal
+	s.totalMu.Unlock()
+	s.udpFlowActive.Add(1)
+	return n
+}
+
+func (s *server) decUDPFlows() { s.udpFlowActive.Add(-1) }
+
+func (s *server) udpActive() int64 { return s.udpFlowActive.Load() }
 
 func (s *server) authenticate(r *http.Request) error {
 	if s.key == "" {
@@ -149,7 +175,7 @@ func (s *server) handleReady(w http.ResponseWriter, _ *http.Request) {
 		return
 	}
 	w.WriteHeader(http.StatusOK)
-	_, _ = fmt.Fprintf(w, "ready active=%d total=%d\n", s.active(), s.totalConns)
+	_, _ = fmt.Fprintf(w, "ready active=%d total=%d udp_flows_active=%d udp_flows_total=%d\n", s.active(), s.totalConns, s.udpActive(), s.udpFlowsTotal)
 }
 
 func (s *server) handleTunnel(w http.ResponseWriter, r *http.Request) {
@@ -173,11 +199,174 @@ func (s *server) handleTunnel(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
+// udpFlow is one relaying UDP socket on the node side. App datagrams are
+// written here; replies come back through a dedicated reader goroutine.
+type udpFlow struct {
+	requestID   uint64
+	destination *net.UDPAddr
+	conn        *net.UDPConn
+	closed      atomic.Bool
+	lastActive  atomic.Int64
+	rxDatagrams atomic.Uint64
+	rxBytes     atomic.Uint64
+}
+
+func (f *udpFlow) touch() { f.lastActive.Store(time.Now().UnixNano()) }
+
+func (f *udpFlow) idleFor() time.Duration {
+	return time.Since(time.Unix(0, f.lastActive.Load()))
+}
+
+// udpSession multiplexes every UDP flow of one authenticated WebSocket.
+type udpSession struct {
+	server    *server
+	conn      *websocket.Conn
+	writeMu   sync.Mutex
+	mu        sync.Mutex
+	flows     map[uint64]*udpFlow
+	closeOnce sync.Once
+	done      chan struct{}
+}
+
+func newUDPSession(s *server, conn *websocket.Conn) *udpSession {
+	return &udpSession{
+		server: s,
+		conn:   conn,
+		flows:  make(map[uint64]*udpFlow),
+		done:   make(chan struct{}),
+	}
+}
+
+func (u *udpSession) writeFrame(frame protocol.Frame) error {
+	u.writeMu.Lock()
+	defer u.writeMu.Unlock()
+	_ = u.conn.SetWriteDeadline(time.Now().Add(30 * time.Second))
+	return u.conn.WriteMessage(websocket.BinaryMessage, protocol.EncodeFrame(frame))
+}
+
+func (u *udpSession) getFlow(requestID uint64, ip net.IP, port uint16) (*udpFlow, error) {
+	u.mu.Lock()
+	if existing, ok := u.flows[requestID]; ok {
+		u.mu.Unlock()
+		return existing, nil
+	}
+	if len(u.flows) >= udpMaxFlowsPerConn {
+		u.mu.Unlock()
+		return nil, fmt.Errorf("too many concurrent UDP flows on this connection (max %d)", udpMaxFlowsPerConn)
+	}
+	destination := &net.UDPAddr{IP: ip, Port: int(port)}
+	conn, err := net.DialUDP("udp", nil, destination)
+	if err != nil {
+		u.mu.Unlock()
+		return nil, err
+	}
+	flow := &udpFlow{requestID: requestID, destination: destination, conn: conn}
+	flow.touch()
+	u.flows[requestID] = flow
+	u.mu.Unlock()
+	u.server.incUDPFlows()
+	go u.readFlow(flow)
+	log.Printf("udp flow open id=%d destination=%s", requestID, destination)
+	return flow, nil
+}
+
+func (u *udpSession) dropFlow(requestID uint64) {
+	u.mu.Lock()
+	flow, ok := u.flows[requestID]
+	if ok {
+		delete(u.flows, requestID)
+	}
+	u.mu.Unlock()
+	if ok && flow.closed.Swap(true) == false {
+		_ = flow.conn.Close()
+		u.server.decUDPFlows()
+		log.Printf("udp flow closed id=%d destination=%s rx_datagrams=%d rx_bytes=%d", requestID, flow.destination, flow.rxDatagrams.Load(), flow.rxBytes.Load())
+	}
+}
+
+func (u *udpSession) readFlow(flow *udpFlow) {
+	defer u.dropFlow(flow.requestID)
+	buf := make([]byte, protocol.MaxFrame())
+	for {
+		_ = flow.conn.SetReadDeadline(time.Now().Add(udpIdleTimeout))
+		n, err := flow.conn.Read(buf)
+		if n > 0 {
+			flow.touch()
+			flow.rxDatagrams.Add(1)
+			flow.rxBytes.Add(uint64(n))
+			datagram := make([]byte, n)
+			copy(datagram, buf[:n])
+			ip, _ := netip.ParseAddr(flow.destination.IP.String())
+			if writeErr := u.writeFrame(protocol.Frame{
+				Version:   protocol.ProtocolVersion,
+				Type:      protocol.FrameUdpData,
+				RequestID: flow.requestID,
+				Payload:   protocol.EncodeUdpPayload(ip, uint16(flow.destination.Port), datagram),
+			}); writeErr != nil {
+				return
+			}
+		}
+		if err != nil {
+			var netErr net.Error
+			if errors.As(err, &netErr) && netErr.Timeout() {
+				log.Printf("udp flow idle timeout id=%d destination=%s idle=%s", flow.requestID, flow.destination, udpIdleTimeout)
+			}
+			return
+		}
+	}
+}
+
+func (u *udpSession) sweepIdleFlows() {
+	u.mu.Lock()
+	stale := make([]uint64, 0, len(u.flows))
+	for requestID, flow := range u.flows {
+		if flow.idleFor() > udpIdleTimeout {
+			stale = append(stale, requestID)
+		}
+	}
+	u.mu.Unlock()
+	for _, requestID := range stale {
+		u.dropFlow(requestID)
+	}
+}
+
+func (u *udpSession) startSweeper() {
+	go func() {
+		ticker := time.NewTicker(udpSweepInterval)
+		defer ticker.Stop()
+		for {
+			select {
+			case <-u.done:
+				return
+			case <-ticker.C:
+				u.sweepIdleFlows()
+			}
+		}
+	}()
+}
+
+func (u *udpSession) close() {
+	u.closeOnce.Do(func() {
+		close(u.done)
+		u.mu.Lock()
+		requestIDs := make([]uint64, 0, len(u.flows))
+		for requestID := range u.flows {
+			requestIDs = append(requestIDs, requestID)
+		}
+		u.mu.Unlock()
+		for _, requestID := range requestIDs {
+			u.dropFlow(requestID)
+		}
+	})
+}
+
 func (s *server) runConnection(conn *websocket.Conn) error {
 	conn.SetReadLimit(int64(protocol.MaxFrame()))
 	var connectionID uint64
 	var downstream net.Conn
-	udpConns := make(map[uint64]*net.UDPConn)
+	udp := newUDPSession(s, conn)
+	udp.startSweeper()
+	defer udp.close()
 
 	for {
 		messageType, message, err := conn.ReadMessage()
@@ -193,6 +382,9 @@ func (s *server) runConnection(conn *websocket.Conn) error {
 		frame, err := protocol.DecodeFrame(message)
 		if err != nil {
 			return err
+		}
+		if frame.Version < protocol.ProtocolVersion {
+			log.Printf("legacy protocol frame version=%d type=%s remote=%s", frame.Version, frame.Type, conn.RemoteAddr())
 		}
 
 		switch frame.Type {
@@ -218,7 +410,7 @@ func (s *server) runConnection(conn *websocket.Conn) error {
 				s.closeDownstream(downstream, &connectionID)
 				return err
 			}
-			go s.copyDownstream(conn, downstream, connectionID)
+			go s.copyDownstream(conn, downstream, connectionID, udp)
 
 		case protocol.FrameData:
 			if downstream == nil {
@@ -234,9 +426,11 @@ func (s *server) runConnection(conn *websocket.Conn) error {
 		case protocol.FrameUdpSend:
 			ip, port, datagram, err := protocol.DecodeUdpPayload(frame.Payload)
 			if err != nil {
+				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
 				return err
 			}
 			if !ip.IsValid() || port == 0 {
+				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(fmt.Sprintf("invalid UDP destination %s:%d", ip, port))})
 				return fmt.Errorf("invalid UDP destination %s:%d", ip, port)
 			}
 			udpIP := net.IP(ip.AsSlice())
@@ -244,48 +438,31 @@ func (s *server) runConnection(conn *websocket.Conn) error {
 				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte("private or invalid UDP destination rejected")})
 				return fmt.Errorf("private or invalid UDP destination rejected: %s:%d", ip, port)
 			}
-			destination := &net.UDPAddr{IP: udpIP, Port: int(port)}
-			udpConn, exists := udpConns[frame.RequestID]
-			if !exists {
-				udpConn, err = net.DialUDP("udp", nil, destination)
-				if err != nil {
-					_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
-					return fmt.Errorf("UDP dial %s failed: %w", destination, err)
-				}
-				udpConns[frame.RequestID] = udpConn
+			if len(datagram) == 0 {
+				continue
 			}
-			if _, err := udpConn.Write(datagram); err != nil {
-				closeUDPConn(udpConns, frame.RequestID)
-				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
-				return fmt.Errorf("UDP write %s failed: %w", destination, err)
-			}
-			_ = udpConn.SetReadDeadline(time.Now().Add(10 * time.Second))
-			reply := make([]byte, 32*1024)
-			n, err := udpConn.Read(reply)
+			flow, err := udp.getFlow(frame.RequestID, udpIP, port)
 			if err != nil {
-				closeUDPConn(udpConns, frame.RequestID)
 				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
-				return fmt.Errorf("UDP read %s failed: %w", destination, err)
+				return fmt.Errorf("UDP flow setup to %s:%d failed: %w", ip, port, err)
 			}
-			if err := writeFrame(conn, protocol.Frame{
-				Version:   protocol.ProtocolVersion,
-				Type:      protocol.FrameUdpData,
-				RequestID: frame.RequestID,
-				Payload:   protocol.EncodeUdpPayload(ip, port, reply[:n]),
-			}); err != nil {
-				return err
+			_ = flow.conn.SetWriteDeadline(time.Now().Add(udpIdleTimeout))
+			if _, err := flow.conn.Write(datagram); err != nil {
+				udp.dropFlow(frame.RequestID)
+				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
+				return fmt.Errorf("UDP write to %s:%d failed: %w", ip, port, err)
 			}
+			flow.touch()
 
 		case protocol.FramePing:
-			if err := writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FramePong, RequestID: frame.RequestID, Payload: frame.Payload}); err != nil {
+			if err := udp.writeFrame(protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FramePong, RequestID: frame.RequestID, Payload: frame.Payload}); err != nil {
 				return err
 			}
 
 		case protocol.FrameClose:
 			s.closeDownstream(downstream, &connectionID)
-			for requestID := range udpConns {
-				closeUDPConn(udpConns, requestID)
-			}
+			downstream = nil
+			udp.close()
 			_ = conn.WriteControl(websocket.CloseMessage, websocket.FormatCloseMessage(websocket.CloseNormalClosure, ""), time.Now().Add(time.Second))
 			return nil
 
@@ -309,14 +486,7 @@ func (s *server) udpAllowed(ip net.IP) bool {
 		ip.IsMulticast() || ip.IsUnspecified() || ip.IsPrivate())
 }
 
-func closeUDPConn(udpConns map[uint64]*net.UDPConn, requestID uint64) {
-	if conn, ok := udpConns[requestID]; ok {
-		_ = conn.Close()
-		delete(udpConns, requestID)
-	}
-}
-
-func (s *server) copyDownstream(ws *websocket.Conn, downstream net.Conn, connectionID uint64) {
+func (s *server) copyDownstream(ws *websocket.Conn, downstream net.Conn, connectionID uint64, udp *udpSession) {
 	defer s.closeDownstream(downstream, &connectionID)
 	buf := make([]byte, 24*1024)
 	for {
@@ -325,7 +495,7 @@ func (s *server) copyDownstream(ws *websocket.Conn, downstream net.Conn, connect
 			payload := make([]byte, n)
 			copy(payload, buf[:n])
 			frame := protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameData, RequestID: connectionID, Payload: payload}
-			if writeErr := writeFrame(ws, frame); writeErr != nil {
+			if writeErr := udp.writeFrame(frame); writeErr != nil {
 				return
 			}
 		}
@@ -350,7 +520,7 @@ func (s *server) closeDownstream(conn net.Conn, connectionID *uint64) {
 }
 
 func writeFrame(conn *websocket.Conn, frame protocol.Frame) error {
-	conn.SetWriteDeadline(time.Now().Add(30 * time.Second))
+	_ = conn.SetWriteDeadline(time.Now().Add(30 * time.Second))
 	return conn.WriteMessage(websocket.BinaryMessage, protocol.EncodeFrame(frame))
 }
 
@@ -390,7 +560,7 @@ func main() {
 		Handler:           mux,
 		ReadHeaderTimeout: readHeaderTimeout,
 	}
-	log.Printf("userspace gateway listening port=%s allowed_hosts=%d private_egress=%t", port, len(allowedHosts), s.allowPrivate)
+	log.Printf("userspace gateway listening port=%s allowed_hosts=%d private_egress=%t protocol_versions=%d-%d", port, len(allowedHosts), s.allowPrivate, protocol.MinProtocolVersion, protocol.ProtocolVersion)
 	if err := server.ListenAndServe(); err != nil && !errors.Is(err, http.ErrServerClosed) {
 		log.Fatalf("userspace gateway failed: %v", err)
 	}
