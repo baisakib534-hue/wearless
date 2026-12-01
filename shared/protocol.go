@@ -4,13 +4,18 @@ import (
 	"encoding/binary"
 	"errors"
 	"fmt"
+	"net/netip"
 )
 
 const (
-	ProtocolVersion byte = 1
-	HandshakePath   = "/wearless/v1"
-	maxFrame        = 32 * 1024
-	headerLength    = 10
+	ProtocolVersion  byte = 1
+	HandshakePath         = "/wearless/v1"
+	maxFrame              = 32 * 1024
+	headerLength          = 10
+	udpAddressLength      = 16
+	udpPortOffset         = 16
+	udpDataOffset         = 18
+	udpHeaderLength       = 18
 )
 
 type FrameType byte
@@ -24,6 +29,8 @@ const (
 	FramePing
 	FramePong
 	FrameError
+	FrameUdpSend
+	FrameUdpData
 )
 
 func (t FrameType) String() string {
@@ -42,6 +49,10 @@ func (t FrameType) String() string {
 		return "PONG"
 	case FrameError:
 		return "ERROR"
+	case FrameUdpSend:
+		return "UDP_SEND"
+	case FrameUdpData:
+		return "UDP_DATA"
 	default:
 		return fmt.Sprintf("INVALID_%d", byte(t))
 	}
@@ -88,6 +99,31 @@ func DecodeFrame(input []byte) (Frame, error) {
 		RequestID: binary.BigEndian.Uint64(input[2:headerLength]),
 		Payload:   payload,
 	}, nil
+}
+
+func EncodeUdpPayload(ip netip.Addr, port uint16, datagram []byte) []byte {
+	address := ip.As16()
+	payload := make([]byte, udpHeaderLength+len(datagram))
+	copy(payload, address[:])
+	binary.BigEndian.PutUint16(payload[udpPortOffset:], port)
+	copy(payload[udpDataOffset:], datagram)
+	return payload
+}
+
+func DecodeUdpPayload(payload []byte) (netip.Addr, uint16, []byte, error) {
+	if len(payload) < udpHeaderLength {
+		return netip.Addr{}, 0, nil, fmt.Errorf("protocol: short UDP payload: got %d bytes, want at least %d", len(payload), udpHeaderLength)
+	}
+	var address [16]byte
+	copy(address[:], payload[:udpAddressLength])
+	ip := netip.AddrFrom16(address)
+	if ip.Is4In6() {
+		ip = ip.Unmap()
+	}
+	port := binary.BigEndian.Uint16(payload[udpPortOffset:udpDataOffset])
+	datagram := make([]byte, len(payload)-udpHeaderLength)
+	copy(datagram, payload[udpDataOffset:])
+	return ip, port, datagram, nil
 }
 
 func MaxFrame() int { return maxFrame }

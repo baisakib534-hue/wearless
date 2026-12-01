@@ -177,6 +177,7 @@ func (s *server) runConnection(conn *websocket.Conn) error {
 	conn.SetReadLimit(int64(protocol.MaxFrame()))
 	var connectionID uint64
 	var downstream net.Conn
+	udpConns := make(map[uint64]*net.UDPConn)
 
 	for {
 		messageType, message, err := conn.ReadMessage()
@@ -230,6 +231,51 @@ func (s *server) runConnection(conn *websocket.Conn) error {
 				return fmt.Errorf("downstream write failed: %w", err)
 			}
 
+		case protocol.FrameUdpSend:
+			ip, port, datagram, err := protocol.DecodeUdpPayload(frame.Payload)
+			if err != nil {
+				return err
+			}
+			if !ip.IsValid() || port == 0 {
+				return fmt.Errorf("invalid UDP destination %s:%d", ip, port)
+			}
+			udpIP := net.IP(ip.AsSlice())
+			if !s.udpAllowed(udpIP) {
+				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte("private or invalid UDP destination rejected")})
+				return fmt.Errorf("private or invalid UDP destination rejected: %s:%d", ip, port)
+			}
+			destination := &net.UDPAddr{IP: udpIP, Port: int(port)}
+			udpConn, exists := udpConns[frame.RequestID]
+			if !exists {
+				udpConn, err = net.DialUDP("udp", nil, destination)
+				if err != nil {
+					_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
+					return fmt.Errorf("UDP dial %s failed: %w", destination, err)
+				}
+				udpConns[frame.RequestID] = udpConn
+			}
+			if _, err := udpConn.Write(datagram); err != nil {
+				closeUDPConn(udpConns, frame.RequestID)
+				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
+				return fmt.Errorf("UDP write %s failed: %w", destination, err)
+			}
+			_ = udpConn.SetReadDeadline(time.Now().Add(10 * time.Second))
+			reply := make([]byte, 32*1024)
+			n, err := udpConn.Read(reply)
+			if err != nil {
+				closeUDPConn(udpConns, frame.RequestID)
+				_ = writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FrameError, RequestID: frame.RequestID, Payload: []byte(err.Error())})
+				return fmt.Errorf("UDP read %s failed: %w", destination, err)
+			}
+			if err := writeFrame(conn, protocol.Frame{
+				Version:   protocol.ProtocolVersion,
+				Type:      protocol.FrameUdpData,
+				RequestID: frame.RequestID,
+				Payload:   protocol.EncodeUdpPayload(ip, port, reply[:n]),
+			}); err != nil {
+				return err
+			}
+
 		case protocol.FramePing:
 			if err := writeFrame(conn, protocol.Frame{Version: protocol.ProtocolVersion, Type: protocol.FramePong, RequestID: frame.RequestID, Payload: frame.Payload}); err != nil {
 				return err
@@ -237,12 +283,36 @@ func (s *server) runConnection(conn *websocket.Conn) error {
 
 		case protocol.FrameClose:
 			s.closeDownstream(downstream, &connectionID)
+			for requestID := range udpConns {
+				closeUDPConn(udpConns, requestID)
+			}
 			_ = conn.WriteControl(websocket.CloseMessage, websocket.FormatCloseMessage(websocket.CloseNormalClosure, ""), time.Now().Add(time.Second))
 			return nil
 
 		default:
 			return fmt.Errorf("unexpected frame type %s", frame.Type)
 		}
+	}
+}
+
+func (s *server) udpAllowed(ip net.IP) bool {
+	if ip == nil {
+		return false
+	}
+	if len(s.allowedHosts) > 0 {
+		return s.isAllowedIP(ip)
+	}
+	if s.allowPrivate {
+		return true
+	}
+	return !(ip.IsLoopback() || ip.IsLinkLocalUnicast() || ip.IsLinkLocalMulticast() ||
+		ip.IsMulticast() || ip.IsUnspecified() || ip.IsPrivate())
+}
+
+func closeUDPConn(udpConns map[uint64]*net.UDPConn, requestID uint64) {
+	if conn, ok := udpConns[requestID]; ok {
+		_ = conn.Close()
+		delete(udpConns, requestID)
 	}
 }
 
